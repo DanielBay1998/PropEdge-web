@@ -5,11 +5,11 @@
     "holdout_from": "20260201"
   },
   "validation_examples": 66750,
-  "holdout_examples": 71575,
+  "holdout_examples": 72015,
   "markets": {
     "PTS": {
       "validation_n": 13350,
-      "test_n": 14315,
+      "test_n": 14403,
       "selected_on_validation": "defense_0.45",
       "validation_mae": {
         "challenger": 4.8508,
@@ -20,20 +20,20 @@
         "role_0.5": 4.8566
       },
       "test_mae": {
-        "challenger": 4.9328,
-        "defense_0.15": 4.927,
-        "defense_0.3": 4.9224,
-        "defense_0.45": 4.9191,
-        "role_0.25": 4.9381,
-        "role_0.5": 4.9524
+        "challenger": 4.9321,
+        "defense_0.15": 4.9263,
+        "defense_0.3": 4.9218,
+        "defense_0.45": 4.9185,
+        "role_0.25": 4.9374,
+        "role_0.5": 4.9519
       },
-      "selected_test_mae": 4.9191,
-      "challenger_test_mae": 4.9328,
-      "improvement": 0.0137
+      "selected_test_mae": 4.9185,
+      "challenger_test_mae": 4.9321,
+      "improvement": 0.0136
     },
     "REB": {
       "validation_n": 13350,
-      "test_n": 14315,
+      "test_n": 14403,
       "selected_on_validation": "defense_0.45",
       "validation_mae": {
         "challenger": 1.9821,
@@ -44,20 +44,20 @@
         "role_0.5": 1.9852
       },
       "test_mae": {
-        "challenger": 1.9791,
-        "defense_0.15": 1.977,
-        "defense_0.3": 1.9754,
-        "defense_0.45": 1.9745,
-        "role_0.25": 1.9802,
-        "role_0.5": 1.9853
+        "challenger": 1.9787,
+        "defense_0.15": 1.9765,
+        "defense_0.3": 1.975,
+        "defense_0.45": 1.9741,
+        "role_0.25": 1.9798,
+        "role_0.5": 1.9848
       },
-      "selected_test_mae": 1.9745,
-      "challenger_test_mae": 1.9791,
+      "selected_test_mae": 1.9741,
+      "challenger_test_mae": 1.9787,
       "improvement": 0.0046
     },
     "AST": {
       "validation_n": 13350,
-      "test_n": 14315,
+      "test_n": 14403,
       "selected_on_validation": "defense_0.45",
       "validation_mae": {
         "challenger": 1.4096,
@@ -73,7 +73,7 @@
         "defense_0.3": 1.4531,
         "defense_0.45": 1.4522,
         "role_0.25": 1.4556,
-        "role_0.5": 1.4567
+        "role_0.5": 1.4566
       },
       "selected_test_mae": 1.4522,
       "challenger_test_mae": 1.4566,
@@ -81,7 +81,7 @@
     },
     "3PM": {
       "validation_n": 13350,
-      "test_n": 14315,
+      "test_n": 14403,
       "selected_on_validation": "defense_0.45",
       "validation_mae": {
         "challenger": 0.9531,
@@ -92,20 +92,20 @@
         "role_0.5": 0.9536
       },
       "test_mae": {
-        "challenger": 0.9556,
-        "defense_0.15": 0.9552,
-        "defense_0.3": 0.955,
-        "defense_0.45": 0.955,
-        "role_0.25": 0.9556,
-        "role_0.5": 0.9563
+        "challenger": 0.9562,
+        "defense_0.15": 0.9558,
+        "defense_0.3": 0.9557,
+        "defense_0.45": 0.9557,
+        "role_0.25": 0.9562,
+        "role_0.5": 0.9569
       },
-      "selected_test_mae": 0.955,
-      "challenger_test_mae": 0.9556,
-      "improvement": 0.0006
+      "selected_test_mae": 0.9557,
+      "challenger_test_mae": 0.9562,
+      "improvement": 0.0005
     },
     "PRA": {
       "validation_n": 13350,
-      "test_n": 14315,
+      "test_n": 14403,
       "selected_on_validation": "defense_0.45",
       "validation_mae": {
         "challenger": 6.3127,
@@ -116,16 +116,16 @@
         "role_0.5": 6.3233
       },
       "test_mae": {
-        "challenger": 6.4421,
-        "defense_0.15": 6.4311,
-        "defense_0.3": 6.4229,
-        "defense_0.45": 6.4173,
-        "role_0.25": 6.4476,
-        "role_0.5": 6.4757
+        "challenger": 6.4435,
+        "defense_0.15": 6.4326,
+        "defense_0.3": 6.4245,
+        "defense_0.45": 6.4189,
+        "role_0.25": 6.4491,
+        "role_0.5": 6.4774
       },
-      "selected_test_mae": 6.4173,
-      "challenger_test_mae": 6.4421,
-      "improvement": 0.0248
+      "selected_test_mae": 6.4189,
+      "challenger_test_mae": 6.4435,
+      "improvement": 0.0246
     }
   },
   "limitations": [
