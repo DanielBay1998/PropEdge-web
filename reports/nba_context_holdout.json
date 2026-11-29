@@ -9,105 +9,105 @@
   "markets": {
     "PTS": {
       "status": "holdout_evaluated",
-      "train_n": 52332,
-      "holdout_n": 23929,
-      "holdout_start": "20251211",
-      "baseline_mae": 4.7557,
-      "adjusted_mae": 4.714,
+      "train_n": 52416,
+      "holdout_n": 23946,
+      "holdout_start": "20251212",
+      "baseline_mae": 4.755,
+      "adjusted_mae": 4.7135,
       "improved": true,
       "weights": {
-        "intercept": -0.1580635939769184,
+        "intercept": -0.1579431662088057,
         "weights": {
-          "rest": -0.2964779240380421,
-          "b2b": -0.18334363355468966
+          "rest": -0.2946920449315343,
+          "b2b": -0.18138162060325455
         },
         "means": {
-          "rest": 1.474241381946037,
-          "b2b": 0.1544943820224719
+          "rest": 1.4771253052503053,
+          "b2b": 0.15424679487179488
         }
       },
       "production_promoted": false
     },
     "REB": {
       "status": "holdout_evaluated",
-      "train_n": 52332,
-      "holdout_n": 23929,
-      "holdout_start": "20251211",
-      "baseline_mae": 1.9533,
-      "adjusted_mae": 1.9333,
+      "train_n": 52416,
+      "holdout_n": 23946,
+      "holdout_start": "20251212",
+      "baseline_mae": 1.9527,
+      "adjusted_mae": 1.9328,
       "improved": true,
       "weights": {
-        "intercept": -0.10158757547963082,
+        "intercept": -0.10158795024420632,
         "weights": {
-          "rest": -0.12374542976144949,
-          "b2b": -0.08011513636291863
+          "rest": -0.12359445247865786,
+          "b2b": -0.0802456946373657
         },
         "means": {
-          "rest": 1.474241381946037,
-          "b2b": 0.1544943820224719
+          "rest": 1.4771253052503053,
+          "b2b": 0.15424679487179488
         }
       },
       "production_promoted": false
     },
     "AST": {
       "status": "holdout_evaluated",
-      "train_n": 52332,
-      "holdout_n": 23929,
-      "holdout_start": "20251211",
+      "train_n": 52416,
+      "holdout_n": 23946,
+      "holdout_start": "20251212",
       "baseline_mae": 1.3895,
-      "adjusted_mae": 1.3788,
+      "adjusted_mae": 1.379,
       "improved": true,
       "weights": {
-        "intercept": -0.030879996942597746,
+        "intercept": -0.030720314407818694,
         "weights": {
-          "rest": -0.08858604419630074,
-          "b2b": -0.10255182142801163
+          "rest": -0.08807027381785751,
+          "b2b": -0.10212437258949446
         },
         "means": {
-          "rest": 1.474241381946037,
-          "b2b": 0.1544943820224719
+          "rest": 1.4771253052503053,
+          "b2b": 0.15424679487179488
         }
       },
       "production_promoted": false
     },
     "3PM": {
       "status": "holdout_evaluated",
-      "train_n": 52332,
-      "holdout_n": 23929,
-      "holdout_start": "20251211",
-      "baseline_mae": 0.9179,
-      "adjusted_mae": 0.9125,
+      "train_n": 52416,
+      "holdout_n": 23946,
+      "holdout_start": "20251212",
+      "baseline_mae": 0.9182,
+      "adjusted_mae": 0.9127,
       "improved": true,
       "weights": {
-        "intercept": -0.01657943514484478,
+        "intercept": -0.01672033348596029,
         "weights": {
-          "rest": -0.0346723343615085,
-          "b2b": -0.03819251304176588
+          "rest": -0.034548026195138345,
+          "b2b": -0.037923721210178944
         },
         "means": {
-          "rest": 1.474241381946037,
-          "b2b": 0.1544943820224719
+          "rest": 1.4771253052503053,
+          "b2b": 0.15424679487179488
         }
       },
       "production_promoted": false
     },
     "PRA": {
       "status": "holdout_evaluated",
-      "train_n": 52332,
-      "holdout_n": 23929,
-      "holdout_start": "20251211",
-      "baseline_mae": 6.2954,
-      "adjusted_mae": 6.2258,
+      "train_n": 52416,
+      "holdout_n": 23946,
+      "holdout_start": "20251212",
+      "baseline_mae": 6.2961,
+      "adjusted_mae": 6.2266,
       "improved": true,
       "weights": {
-        "intercept": -0.2905311663991469,
+        "intercept": -0.2902514308608305,
         "weights": {
-          "rest": -0.5088093979957925,
-          "b2b": -0.36601059134562125
+          "rest": -0.506356771228051,
+          "b2b": -0.3637516878301177
         },
         "means": {
-          "rest": 1.474241381946037,
-          "b2b": 0.1544943820224719
+          "rest": 1.4771253052503053,
+          "b2b": 0.15424679487179488
         }
       },
       "production_promoted": false
