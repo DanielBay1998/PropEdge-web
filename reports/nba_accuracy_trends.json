@@ -1,6 +1,6 @@
 {
   "status": "PROSPECTIVE_CAPTURED_RESEARCH_ONLY",
-  "generated_at": "2026-12-02T15:55:52.014225+00:00",
+  "generated_at": "2026-12-03T17:40:09.716009+00:00",
   "eligible_paired_snapshots": 614,
   "independent_capture_dates": 9,
   "excluded": {
@@ -438,44 +438,44 @@
   },
   "last_30_days": {
     "primary": {
-      "n": 278,
-      "independent_capture_dates": 6,
-      "mae": 4.4317,
-      "bias": 0.1704,
-      "median_absolute_error": 3.02,
-      "within_1_pct": 17.27,
-      "within_2_pct": 35.61,
-      "within_5_pct": 67.99
+      "n": 234,
+      "independent_capture_dates": 5,
+      "mae": 4.4526,
+      "bias": -0.1797,
+      "median_absolute_error": 2.95,
+      "within_1_pct": 18.38,
+      "within_2_pct": 36.75,
+      "within_5_pct": 68.38
     },
     "challenger": {
-      "n": 278,
-      "independent_capture_dates": 6,
-      "mae": 4.4555,
-      "bias": 0.0162,
-      "median_absolute_error": 3.1615,
-      "within_1_pct": 18.71,
-      "within_2_pct": 35.97,
-      "within_5_pct": 68.71
+      "n": 234,
+      "independent_capture_dates": 5,
+      "mae": 4.5091,
+      "bias": -0.2766,
+      "median_absolute_error": 3.094,
+      "within_1_pct": 19.66,
+      "within_2_pct": 36.75,
+      "within_5_pct": 67.95
     },
     "v4": {
-      "n": 278,
-      "independent_capture_dates": 6,
-      "mae": 4.5997,
-      "bias": -0.0185,
-      "median_absolute_error": 3.2621,
-      "within_1_pct": 16.19,
-      "within_2_pct": 33.45,
-      "within_5_pct": 66.55
+      "n": 234,
+      "independent_capture_dates": 5,
+      "mae": 4.6482,
+      "bias": -0.3176,
+      "median_absolute_error": 3.2084,
+      "within_1_pct": 16.24,
+      "within_2_pct": 34.62,
+      "within_5_pct": 65.81
     },
     "consensus": {
-      "n": 278,
-      "independent_capture_dates": 6,
-      "mae": 4.4704,
-      "bias": 0.056,
-      "median_absolute_error": 3.1498,
-      "within_1_pct": 17.99,
-      "within_2_pct": 36.69,
-      "within_5_pct": 66.91
+      "n": 234,
+      "independent_capture_dates": 5,
+      "mae": 4.5079,
+      "bias": -0.258,
+      "median_absolute_error": 3.0502,
+      "within_1_pct": 19.23,
+      "within_2_pct": 37.61,
+      "within_5_pct": 66.67
     }
   },
   "by_capture_date": {
