@@ -1,8 +1,8 @@
 {
   "audit": "capture_identity_research_v1",
-  "total": 696,
+  "total": 731,
   "counts": {
-    "verified_from_available_logs": 696
+    "verified_from_available_logs": 731
   },
   "limitations": [
     "Verified means only consistency with available prior-season logs, not independently verified scheduled event or pregame eligibility.",
@@ -6273,6 +6273,321 @@
       "status": "verified_from_available_logs",
       "issues": [],
       "latest_prior_team": "miamiheat"
+    },
+    {
+      "id": "20261205|919107|paulreed|PRA|OVER|18.5",
+      "player": "Paul Reed",
+      "game": "Boston Celtics @ Detroit Pistons",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "detroitpistons"
+    },
+    {
+      "id": "20261205|919251|julianchampagnie|PRA|OVER|15.5",
+      "player": "Julian Champagnie",
+      "game": "San Antonio Spurs @ Dallas Mavericks",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "sanantoniospurs"
+    },
+    {
+      "id": "20261205|919251|stephoncastle|AST|OVER|6.5",
+      "player": "Stephon Castle",
+      "game": "San Antonio Spurs @ Dallas Mavericks",
+      "market": "AST",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "sanantoniospurs"
+    },
+    {
+      "id": "20261205|919251|devinvassell|AST|OVER|2.5",
+      "player": "Devin Vassell",
+      "game": "San Antonio Spurs @ Dallas Mavericks",
+      "market": "AST",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "sanantoniospurs"
+    },
+    {
+      "id": "20261205|919222|sidycissoko|PRA|OVER|10.5",
+      "player": "Sidy Cissoko",
+      "game": "Memphis Grizzlies @ Portland Trail Blazers",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "portlandtrailblazers"
+    },
+    {
+      "id": "20261205|919107|duncanrobinson|PRA|OVER|16.5",
+      "player": "Duncan Robinson",
+      "game": "Boston Celtics @ Detroit Pistons",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "detroitpistons"
+    },
+    {
+      "id": "20261205|919107|samhauser|PRA|OVER|10.5",
+      "player": "Sam Hauser",
+      "game": "Boston Celtics @ Detroit Pistons",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "bostonceltics"
+    },
+    {
+      "id": "20261205|919107|neemiasqueta|PRA|OVER|18.0",
+      "player": "Neemias Queta",
+      "game": "Boston Celtics @ Detroit Pistons",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "bostonceltics"
+    },
+    {
+      "id": "20261205|919222|scoothenderson|PRA|OVER|16.5",
+      "player": "Scoot Henderson",
+      "game": "Memphis Grizzlies @ Portland Trail Blazers",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "portlandtrailblazers"
+    },
+    {
+      "id": "20261205|919251|keldonjohnson|PRA|OVER|13.5",
+      "player": "Keldon Johnson",
+      "game": "San Antonio Spurs @ Dallas Mavericks",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "sanantoniospurs"
+    },
+    {
+      "id": "20261205|919251|stephoncastle|PRA|OVER|29.0",
+      "player": "Stephon Castle",
+      "game": "San Antonio Spurs @ Dallas Mavericks",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "sanantoniospurs"
+    },
+    {
+      "id": "20261205|919222|jrueholiday|PRA|OVER|22.5",
+      "player": "Jrue Holiday",
+      "game": "Memphis Grizzlies @ Portland Trail Blazers",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "portlandtrailblazers"
+    },
+    {
+      "id": "20261205|919251|devinvassell|PRA|OVER|18.0",
+      "player": "Devin Vassell",
+      "game": "San Antonio Spurs @ Dallas Mavericks",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "sanantoniospurs"
+    },
+    {
+      "id": "20261205|919222|taylorhendricks|PRA|OVER|13.5",
+      "player": "Taylor Hendricks",
+      "game": "Memphis Grizzlies @ Portland Trail Blazers",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "memphisgrizzlies"
+    },
+    {
+      "id": "20261205|919107|paulreed|PTS|OVER|9.5",
+      "player": "Paul Reed",
+      "game": "Boston Celtics @ Detroit Pistons",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "detroitpistons"
+    },
+    {
+      "id": "20261205|919222|sidycissoko|REB|OVER|2.5",
+      "player": "Sidy Cissoko",
+      "game": "Memphis Grizzlies @ Portland Trail Blazers",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "portlandtrailblazers"
+    },
+    {
+      "id": "20261205|919107|johncollins|PTS|OVER|10.5",
+      "player": "John Collins",
+      "game": "Boston Celtics @ Detroit Pistons",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "detroitpistons"
+    },
+    {
+      "id": "20261205|919107|duncanrobinson|PTS|OVER|11.5",
+      "player": "Duncan Robinson",
+      "game": "Boston Celtics @ Detroit Pistons",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "detroitpistons"
+    },
+    {
+      "id": "20261205|919107|neemiasqueta|PTS|OVER|8.5",
+      "player": "Neemias Queta",
+      "game": "Boston Celtics @ Detroit Pistons",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "bostonceltics"
+    },
+    {
+      "id": "20261205|919107|duncanrobinson|3PM|OVER|2.5",
+      "player": "Duncan Robinson",
+      "game": "Boston Celtics @ Detroit Pistons",
+      "market": "3PM",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "detroitpistons"
+    },
+    {
+      "id": "20261205|919251|julianchampagnie|PTS|OVER|9.5",
+      "player": "Julian Champagnie",
+      "game": "San Antonio Spurs @ Dallas Mavericks",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "sanantoniospurs"
+    },
+    {
+      "id": "20261205|919222|zachedey|PTS|OVER|7.5",
+      "player": "Zach Edey",
+      "game": "Memphis Grizzlies @ Portland Trail Blazers",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "memphisgrizzlies"
+    },
+    {
+      "id": "20261205|919107|samhauser|PTS|OVER|6.5",
+      "player": "Sam Hauser",
+      "game": "Boston Celtics @ Detroit Pistons",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "bostonceltics"
+    },
+    {
+      "id": "20261205|919107|paulgeorge|3PM|OVER|2.5",
+      "player": "Paul George",
+      "game": "Boston Celtics @ Detroit Pistons",
+      "market": "3PM",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "bostonceltics"
+    },
+    {
+      "id": "20261205|919222|scoothenderson|REB|OVER|2.5",
+      "player": "Scoot Henderson",
+      "game": "Memphis Grizzlies @ Portland Trail Blazers",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "portlandtrailblazers"
+    },
+    {
+      "id": "20261205|919251|keldonjohnson|REB|OVER|4.0",
+      "player": "Keldon Johnson",
+      "game": "San Antonio Spurs @ Dallas Mavericks",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "sanantoniospurs"
+    },
+    {
+      "id": "20261205|919222|scoothenderson|PTS|OVER|11.5",
+      "player": "Scoot Henderson",
+      "game": "Memphis Grizzlies @ Portland Trail Blazers",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "portlandtrailblazers"
+    },
+    {
+      "id": "20261205|919107|neemiasqueta|REB|OVER|6.5",
+      "player": "Neemias Queta",
+      "game": "Boston Celtics @ Detroit Pistons",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "bostonceltics"
+    },
+    {
+      "id": "20261205|919251|julianchampagnie|REB|OVER|4.5",
+      "player": "Julian Champagnie",
+      "game": "San Antonio Spurs @ Dallas Mavericks",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "sanantoniospurs"
+    },
+    {
+      "id": "20261205|919222|taylorhendricks|PTS|OVER|8.5",
+      "player": "Taylor Hendricks",
+      "game": "Memphis Grizzlies @ Portland Trail Blazers",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "memphisgrizzlies"
+    },
+    {
+      "id": "20261205|919222|taylorhendricks|REB|UNDER|4.5",
+      "player": "Taylor Hendricks",
+      "game": "Memphis Grizzlies @ Portland Trail Blazers",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "memphisgrizzlies"
+    },
+    {
+      "id": "20261205|919222|isaiahstewart|PTS|OVER|8.5",
+      "player": "Isaiah Stewart",
+      "game": "Memphis Grizzlies @ Portland Trail Blazers",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "memphisgrizzlies"
+    },
+    {
+      "id": "20261205|919251|stephoncastle|PTS|OVER|17.5",
+      "player": "Stephon Castle",
+      "game": "San Antonio Spurs @ Dallas Mavericks",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "sanantoniospurs"
+    },
+    {
+      "id": "20261205|919251|devinvassell|PTS|OVER|11.5",
+      "player": "Devin Vassell",
+      "game": "San Antonio Spurs @ Dallas Mavericks",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "sanantoniospurs"
+    },
+    {
+      "id": "20261205|919251|pjwashington|PTS|UNDER|13.5",
+      "player": "P.J. Washington",
+      "game": "San Antonio Spurs @ Dallas Mavericks",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "dallasmavericks"
     }
   ]
 }

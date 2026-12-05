@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T18:06:32.497614+00:00",
+  "generated_at": "2026-12-05T00:52:33.465019+00:00",
   "source": "saved pregame predictions with settled outcomes",
   "production_unchanged": true,
-  "total_records": 1181,
+  "total_records": 1216,
   "settled_records": 1152,
   "deduplicated_settled": 986,
-  "pending": 29,
+  "pending": 64,
   "overall": {
     "bets": 986,
     "wins": 519,
