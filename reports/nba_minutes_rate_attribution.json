@@ -1,6 +1,6 @@
 {
   "status": "RESEARCH_ONLY_NO_PRODUCTION_CHANGE",
-  "eligible": 868,
+  "eligible": 890,
   "capture_dates": [
     "20261028",
     "20261029",
@@ -9,53 +9,54 @@
     "20261112",
     "20261115",
     "20261118",
-    "20261122"
+    "20261122",
+    "20261205"
   ],
   "excluded": {
     "identity_review": 36,
     "missing_or_ambiguous_actual_minutes": 207,
-    "pending": 52,
+    "pending": 30,
     "duplicate_same_line": 53
   },
   "overall": {
-    "n": 868,
-    "wins": 455,
-    "losses": 409,
-    "roi_pct": -1.32,
-    "average_losing_margin": 4.15,
-    "large_losses_over_5": 127,
-    "mean_absolute_minutes_error": 4.66,
-    "mean_abs_minutes_component": 2.02,
-    "mean_abs_rate_component": 3.81,
-    "minutes_dominant_losses": 90,
-    "rate_dominant_losses": 319
+    "n": 890,
+    "wins": 463,
+    "losses": 422,
+    "roi_pct": -1.85,
+    "average_losing_margin": 4.13,
+    "large_losses_over_5": 130,
+    "mean_absolute_minutes_error": 4.68,
+    "mean_abs_minutes_component": 2.04,
+    "mean_abs_rate_component": 3.78,
+    "minutes_dominant_losses": 96,
+    "rate_dominant_losses": 326
   },
   "by_market": {
     "PTS": {
-      "n": 279,
-      "wins": 135,
-      "losses": 144,
-      "roi_pct": -6.64,
-      "average_losing_margin": 4.9,
-      "large_losses_over_5": 63,
+      "n": 288,
+      "wins": 140,
+      "losses": 148,
+      "roi_pct": -6.09,
+      "average_losing_margin": 4.86,
+      "large_losses_over_5": 64,
       "mean_absolute_minutes_error": 4.86,
       "mean_abs_minutes_component": 2.31,
-      "mean_abs_rate_component": 4.77,
-      "minutes_dominant_losses": 39,
-      "rate_dominant_losses": 105
+      "mean_abs_rate_component": 4.7,
+      "minutes_dominant_losses": 41,
+      "rate_dominant_losses": 107
     },
     "REB": {
-      "n": 169,
-      "wins": 96,
-      "losses": 72,
-      "roi_pct": 4.52,
-      "average_losing_margin": 2.56,
+      "n": 173,
+      "wins": 98,
+      "losses": 74,
+      "roi_pct": 4.41,
+      "average_losing_margin": 2.51,
       "large_losses_over_5": 6,
-      "mean_absolute_minutes_error": 4.58,
-      "mean_abs_minutes_component": 0.94,
-      "mean_abs_rate_component": 2.12,
-      "minutes_dominant_losses": 12,
-      "rate_dominant_losses": 60
+      "mean_absolute_minutes_error": 4.62,
+      "mean_abs_minutes_component": 0.95,
+      "mean_abs_rate_component": 2.1,
+      "minutes_dominant_losses": 13,
+      "rate_dominant_losses": 61
     },
     "AST": {
       "n": 130,
@@ -71,70 +72,70 @@
       "rate_dominant_losses": 54
     },
     "3PM": {
-      "n": 55,
+      "n": 57,
       "wins": 27,
-      "losses": 28,
-      "roi_pct": -18.09,
-      "average_losing_margin": 0.82,
+      "losses": 30,
+      "roi_pct": -20.96,
+      "average_losing_margin": 0.9,
       "large_losses_over_5": 0,
-      "mean_absolute_minutes_error": 4.51,
+      "mean_absolute_minutes_error": 4.42,
       "mean_abs_minutes_component": 0.32,
-      "mean_abs_rate_component": 1.18,
+      "mean_abs_rate_component": 1.24,
       "minutes_dominant_losses": 2,
-      "rate_dominant_losses": 26
+      "rate_dominant_losses": 28
     },
     "PRA": {
-      "n": 235,
-      "wins": 129,
-      "losses": 106,
-      "roi_pct": 5.78,
-      "average_losing_margin": 6.59,
-      "large_losses_over_5": 58,
-      "mean_absolute_minutes_error": 4.8,
-      "mean_abs_minutes_component": 3.63,
-      "mean_abs_rate_component": 5.68,
-      "minutes_dominant_losses": 32,
-      "rate_dominant_losses": 74
+      "n": 242,
+      "wins": 130,
+      "losses": 111,
+      "roi_pct": 3.96,
+      "average_losing_margin": 6.51,
+      "large_losses_over_5": 60,
+      "mean_absolute_minutes_error": 4.85,
+      "mean_abs_minutes_component": 3.66,
+      "mean_abs_rate_component": 5.61,
+      "minutes_dominant_losses": 35,
+      "rate_dominant_losses": 76
     }
   },
   "by_cause": {
     "minutes_dominant": {
-      "n": 242,
-      "wins": 149,
-      "losses": 90,
-      "roi_pct": 17.05,
+      "n": 254,
+      "wins": 154,
+      "losses": 96,
+      "roi_pct": 15.85,
       "average_losing_margin": 4.02,
-      "large_losses_over_5": 28,
+      "large_losses_over_5": 30,
       "mean_absolute_minutes_error": 6.93,
-      "mean_abs_minutes_component": 3.42,
-      "mean_abs_rate_component": 1.77,
-      "minutes_dominant_losses": 90,
+      "mean_abs_minutes_component": 3.43,
+      "mean_abs_rate_component": 1.76,
+      "minutes_dominant_losses": 96,
       "rate_dominant_losses": 0
     },
     "production_rate_dominant": {
-      "n": 626,
-      "wins": 306,
-      "losses": 319,
-      "roi_pct": -8.42,
-      "average_losing_margin": 4.19,
-      "large_losses_over_5": 99,
+      "n": 636,
+      "wins": 309,
+      "losses": 326,
+      "roi_pct": -8.91,
+      "average_losing_margin": 4.16,
+      "large_losses_over_5": 100,
       "mean_absolute_minutes_error": 3.78,
       "mean_abs_minutes_component": 1.48,
-      "mean_abs_rate_component": 4.61,
+      "mean_abs_rate_component": 4.59,
       "minutes_dominant_losses": 0,
-      "rate_dominant_losses": 319
+      "rate_dominant_losses": 326
     }
   },
   "points_and_pra_large_losses": {
     "PTS": {
-      "n": 63,
-      "minutes_dominant": 12,
+      "n": 64,
+      "minutes_dominant": 13,
       "rate_dominant": 51
     },
     "PRA": {
-      "n": 58,
-      "minutes_dominant": 14,
-      "rate_dominant": 44
+      "n": 60,
+      "minutes_dominant": 15,
+      "rate_dominant": 45
     }
   },
   "largest_losses": [
@@ -321,6 +322,20 @@
       "dominant_cause": "production_rate_dominant"
     },
     {
+      "player": "Paul Reed",
+      "game": "Boston Celtics @ Detroit Pistons",
+      "market": "PRA",
+      "side": "OVER",
+      "line": 18.5,
+      "actual": 5.0,
+      "loss_margin": 13.5,
+      "projected_minutes": 24.84,
+      "actual_minutes": 12.0,
+      "minutes_component": -10.71,
+      "rate_component": -5.01,
+      "dominant_cause": "minutes_dominant"
+    },
+    {
       "player": "De'Andre Hunter",
       "game": "Sacramento Kings @ New Orleans Pelicans",
       "market": "PTS",
@@ -472,20 +487,6 @@
       "actual_minutes": 16.0,
       "minutes_component": -4.09,
       "rate_component": -7.48,
-      "dominant_cause": "production_rate_dominant"
-    },
-    {
-      "player": "Joel Embiid",
-      "game": "New York Knicks @ Philadelphia 76ers",
-      "market": "PRA",
-      "side": "OVER",
-      "line": 35.5,
-      "actual": 24.0,
-      "loss_margin": 11.5,
-      "projected_minutes": 35.28,
-      "actual_minutes": 33.0,
-      "minutes_component": -2.64,
-      "rate_component": -14.14,
       "dominant_cause": "production_rate_dominant"
     }
   ],
