@@ -69,7 +69,7 @@
     "eligible": 650,
     "independent_capture_dates": 9,
     "consensus_mae": 4.6614,
-    "adjusted_mae": 4.6292,
+    "adjusted_mae": 4.6295,
     "note": "Historical challenger-trained weights; not independently fitted to consensus. Requires separate validation before promotion.",
     "production_promoted": false
   },
