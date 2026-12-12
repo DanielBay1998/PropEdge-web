@@ -1399,11 +1399,11 @@ Ausar Thompson,player_rebounds,REB,5.3,7.292,7.292,ResearchAutoNameMatch,1.992,3
 Ausar Thompson,player_assists,AST,3.4,5.426,5.426,ResearchAutoNameMatch,2.0260000000000002,59.58823529411765,72,22,31.18,MODELED
 Ausar Thompson,player_threes,3PM,0.0,0.008,0.008,ResearchAutoNameMatch,0.008,0,72,22,31.18,MODELED
 Ausar Thompson,player_points_rebounds_assists,PRA,17.9,24.118,24.118,ResearchAutoNameMatch,6.218,34.737430167597765,72,22,31.18,MODELED
-Baylor Scheierman,player_points,PTS,9.8,6.014,6.014,ResearchAutoNameMatch,-3.7860000000000005,-38.63265306122449,71,24,18.22,MODELED
-Baylor Scheierman,player_rebounds,REB,2.9,3.58,3.58,ResearchAutoNameMatch,0.6800000000000002,23.44827586206897,71,24,18.22,MODELED
-Baylor Scheierman,player_assists,AST,2.1,1.471,1.471,ResearchAutoNameMatch,-0.629,-29.95238095238095,71,24,18.22,MODELED
-Baylor Scheierman,player_threes,3PM,2.3,1.056,1.056,ResearchAutoNameMatch,-1.2439999999999998,-54.086956521739125,71,24,18.22,MODELED
-Baylor Scheierman,player_points_rebounds_assists,PRA,14.8,11.064,11.064,ResearchAutoNameMatch,-3.7360000000000007,-25.243243243243246,71,24,18.22,MODELED
+Baylor Scheierman,player_points,PTS,9.8,7.183,7.183,ResearchAutoNameMatch,-2.617000000000001,-26.704081632653068,71,25,19.42,MODELED
+Baylor Scheierman,player_rebounds,REB,2.9,4.331,4.331,ResearchAutoNameMatch,1.4310000000000005,49.34482758620692,71,25,19.42,MODELED
+Baylor Scheierman,player_assists,AST,2.1,1.553,1.553,ResearchAutoNameMatch,-0.5470000000000002,-26.047619047619055,71,25,19.42,MODELED
+Baylor Scheierman,player_threes,3PM,2.3,1.398,1.398,ResearchAutoNameMatch,-0.9019999999999999,-39.21739130434782,71,25,19.42,MODELED
+Baylor Scheierman,player_points_rebounds_assists,PRA,14.8,13.067,13.067,ResearchAutoNameMatch,-1.7330000000000005,-11.709459459459463,71,25,19.42,MODELED
 Ben Saraf,player_points,PTS,12.1,8.621,8.621,ResearchAutoNameMatch,-3.478999999999999,-28.752066115702473,41,2,21.36,MODELED
 Ben Saraf,player_rebounds,REB,3.2,3.028,3.028,ResearchAutoNameMatch,-0.17200000000000015,-5.375000000000005,41,2,21.36,MODELED
 Ben Saraf,player_assists,AST,3.4,3.391,3.391,ResearchAutoNameMatch,-0.008999999999999897,-0.2647058823529381,41,2,21.36,MODELED
@@ -1494,11 +1494,11 @@ Caris LeVert,player_rebounds,REB,1.6,1.628,1.628,ResearchAutoNameMatch,0.0279999
 Caris LeVert,player_assists,AST,3.0,1.262,1.262,ResearchAutoNameMatch,-1.738,-57.93333333333334,60,8,12.35,MODELED
 Caris LeVert,player_threes,3PM,1.0,0.329,0.329,ResearchAutoNameMatch,-0.671,-67.10000000000001,60,8,12.35,MODELED
 Caris LeVert,player_points_rebounds_assists,PRA,12.6,6.857,6.857,ResearchAutoNameMatch,-5.742999999999999,-45.579365079365076,60,8,12.35,MODELED
-Carter Bryant,player_points,PTS,6.8,4.622,4.622,ResearchAutoNameMatch,-2.178,-32.029411764705884,62,24,17.38,MODELED
-Carter Bryant,player_rebounds,REB,2.6,3.746,3.746,ResearchAutoNameMatch,1.146,44.07692307692307,62,24,17.38,MODELED
-Carter Bryant,player_assists,AST,1.7,1.063,1.063,ResearchAutoNameMatch,-0.637,-37.47058823529412,62,24,17.38,MODELED
-Carter Bryant,player_threes,3PM,1.4,1.096,1.096,ResearchAutoNameMatch,-0.3039999999999998,-21.714285714285705,62,24,17.38,MODELED
-Carter Bryant,player_points_rebounds_assists,PRA,11.1,9.431,9.431,ResearchAutoNameMatch,-1.6690000000000005,-15.03603603603604,62,24,17.38,MODELED
+Carter Bryant,player_points,PTS,6.8,4.959,4.959,ResearchAutoNameMatch,-1.8410000000000002,-27.07352941176471,62,25,18.1,MODELED
+Carter Bryant,player_rebounds,REB,2.6,3.907,3.907,ResearchAutoNameMatch,1.307,50.26923076923077,62,25,18.1,MODELED
+Carter Bryant,player_assists,AST,1.7,1.068,1.068,ResearchAutoNameMatch,-0.6319999999999999,-37.17647058823529,62,25,18.1,MODELED
+Carter Bryant,player_threes,3PM,1.4,1.098,1.098,ResearchAutoNameMatch,-0.3019999999999998,-21.57142857142856,62,25,18.1,MODELED
+Carter Bryant,player_points_rebounds_assists,PRA,11.1,9.934,9.934,ResearchAutoNameMatch,-1.1660000000000004,-10.504504504504508,62,25,18.1,MODELED
 Charles Bassey,player_points,PTS,7.9,10.468,10.468,ResearchAutoNameMatch,2.5679999999999996,32.506329113924046,10,21,19.8,MODELED
 Charles Bassey,player_rebounds,REB,5.3,7.288,7.288,ResearchAutoNameMatch,1.9880000000000004,37.50943396226416,10,21,19.8,MODELED
 Charles Bassey,player_assists,AST,0.7,0.98,0.98,ResearchAutoNameMatch,0.28,40.00000000000001,10,21,19.8,MODELED
@@ -1584,16 +1584,16 @@ Dariq Whitehead,player_rebounds,REB,4.0,3.8688524590163937,3.9344262295081966,Hi
 Dariq Whitehead,player_assists,AST,1.5,1.4508196721311475,1.4754098360655736,HistoricalMinutesCoverageRepair,-0.024590163934426368,-1.6393442622950911,6,0,29.5,MODELED
 Dariq Whitehead,player_threes,3PM,3.1666666666666665,3.0628415300546448,3.1147540983606556,HistoricalMinutesCoverageRepair,-0.051912568306010876,-1.6393442622950805,6,0,29.5,MODELED
 Dariq Whitehead,player_points_rebounds_assists,PRA,21.833333333333332,21.117486338797814,21.475409836065573,HistoricalMinutesCoverageRepair,-0.35792349726775896,-1.6393442622950793,6,0,29.5,MODELED
-David Jones Garcia,player_points,PTS,1.9,1.786,1.786,ResearchAutoNameMatch,-0.11399999999999988,-5.999999999999994,6,7,5.0,MODELED
-David Jones Garcia,player_rebounds,REB,0.6,0.804,0.804,ResearchAutoNameMatch,0.20400000000000007,34.000000000000014,6,7,5.0,MODELED
-David Jones Garcia,player_assists,AST,1.1,0.536,0.536,ResearchAutoNameMatch,-0.5640000000000001,-51.27272727272727,6,7,5.0,MODELED
-David Jones Garcia,player_threes,3PM,0.3,0.089,0.089,ResearchAutoNameMatch,-0.211,-70.33333333333333,6,7,5.0,MODELED
-David Jones Garcia,player_points_rebounds_assists,PRA,3.6,3.125,3.125,ResearchAutoNameMatch,-0.4750000000000001,-13.194444444444446,6,7,5.0,MODELED
-De'Aaron Fox,player_points,PTS,19.8,12.211,12.211,ResearchAutoNameMatch,-7.589,-38.32828282828283,74,22,29.64,MODELED
-De'Aaron Fox,player_rebounds,REB,3.6,3.667,3.667,ResearchAutoNameMatch,0.06699999999999973,1.8611111111111034,74,22,29.64,MODELED
-De'Aaron Fox,player_assists,AST,5.6,5.441,5.441,ResearchAutoNameMatch,-0.1589999999999998,-2.839285714285711,74,22,29.64,MODELED
-De'Aaron Fox,player_threes,3PM,2.5,0.787,0.787,ResearchAutoNameMatch,-1.713,-68.52000000000001,74,22,29.64,MODELED
-De'Aaron Fox,player_points_rebounds_assists,PRA,29.0,21.319,21.319,ResearchAutoNameMatch,-7.681000000000001,-26.486206896551728,74,22,29.64,MODELED
+David Jones Garcia,player_points,PTS,1.9,1.758,1.758,ResearchAutoNameMatch,-0.1419999999999999,-7.4736842105263115,6,8,5.0,MODELED
+David Jones Garcia,player_rebounds,REB,0.6,0.797,0.797,ResearchAutoNameMatch,0.19700000000000006,32.83333333333334,6,8,5.0,MODELED
+David Jones Garcia,player_assists,AST,1.1,0.495,0.495,ResearchAutoNameMatch,-0.6050000000000001,-55.0,6,8,5.0,MODELED
+David Jones Garcia,player_threes,3PM,0.3,0.082,0.082,ResearchAutoNameMatch,-0.21799999999999997,-72.66666666666666,6,8,5.0,MODELED
+David Jones Garcia,player_points_rebounds_assists,PRA,3.6,3.049,3.049,ResearchAutoNameMatch,-0.5510000000000002,-15.305555555555559,6,8,5.0,MODELED
+De'Aaron Fox,player_points,PTS,19.8,11.904,11.904,ResearchAutoNameMatch,-7.896000000000001,-39.87878787878788,74,23,29.88,MODELED
+De'Aaron Fox,player_rebounds,REB,3.6,3.667,3.667,ResearchAutoNameMatch,0.06699999999999973,1.8611111111111034,74,23,29.88,MODELED
+De'Aaron Fox,player_assists,AST,5.6,5.761,5.761,ResearchAutoNameMatch,0.16100000000000048,2.875000000000009,74,23,29.88,MODELED
+De'Aaron Fox,player_threes,3PM,2.5,0.868,0.868,ResearchAutoNameMatch,-1.6320000000000001,-65.28,74,23,29.88,MODELED
+De'Aaron Fox,player_points_rebounds_assists,PRA,29.0,21.331,21.331,ResearchAutoNameMatch,-7.6690000000000005,-26.444827586206898,74,23,29.88,MODELED
 Dean Wade,player_points,PTS,5.6,5.377,5.377,ResearchAutoNameMatch,-0.22299999999999986,-3.982142857142855,58,15,24.9,MODELED
 Dean Wade,player_rebounds,REB,4.1,4.857,4.857,ResearchAutoNameMatch,0.7570000000000006,18.463414634146357,58,15,24.9,MODELED
 Dean Wade,player_assists,AST,1.3,1.228,1.228,ResearchAutoNameMatch,-0.07200000000000006,-5.538461538461543,58,15,24.9,MODELED
@@ -1614,21 +1614,21 @@ Dereck Lively II,player_rebounds,REB,5.285714285714286,5.791304347826086,5.53850
 Dereck Lively II,player_assists,AST,1.8571428571428572,2.0347826086956524,1.9459627329192548,HistoricalMinutesCoverageRepair,0.0888198757763976,4.782608695652178,7,0,18.0,MODELED
 Dereck Lively II,player_threes,3PM,0.0,0.0,0.0,HistoricalMinutesCoverageRepair,0.0,0.0,7,0,18.0,MODELED
 Dereck Lively II,player_points_rebounds_assists,PRA,11.428571428571429,12.521739130434781,11.975155279503106,HistoricalMinutesCoverageRepair,0.5465838509316772,4.782608695652175,7,0,18.0,MODELED
-Derrick White,player_points,PTS,13.4,13.028,13.028,ResearchAutoNameMatch,-0.3719999999999999,-2.7761194029850738,77,23,31.32,MODELED
-Derrick White,player_rebounds,REB,3.5,3.585,3.585,ResearchAutoNameMatch,0.08499999999999996,2.4285714285714275,77,23,31.32,MODELED
-Derrick White,player_assists,AST,3.2,5.022,5.022,ResearchAutoNameMatch,1.822,56.9375,77,23,31.32,MODELED
-Derrick White,player_threes,3PM,2.5,2.006,2.006,ResearchAutoNameMatch,-0.4940000000000002,-19.76000000000001,77,23,31.32,MODELED
-Derrick White,player_points_rebounds_assists,PRA,20.1,21.634,21.634,ResearchAutoNameMatch,1.533999999999999,7.631840796019895,77,23,31.32,MODELED
+Derrick White,player_points,PTS,13.4,13.837,13.837,ResearchAutoNameMatch,0.4369999999999994,3.2611940298507416,77,24,31.64,MODELED
+Derrick White,player_rebounds,REB,3.5,3.666,3.666,ResearchAutoNameMatch,0.16599999999999993,4.742857142857141,77,24,31.64,MODELED
+Derrick White,player_assists,AST,3.2,5.021,5.021,ResearchAutoNameMatch,1.8209999999999997,56.906249999999986,77,24,31.64,MODELED
+Derrick White,player_threes,3PM,2.5,2.249,2.249,ResearchAutoNameMatch,-0.2509999999999999,-10.039999999999996,77,24,31.64,MODELED
+Derrick White,player_points_rebounds_assists,PRA,20.1,22.524,22.524,ResearchAutoNameMatch,2.4239999999999995,12.05970149253731,77,24,31.64,MODELED
 Devin Carter,player_points,PTS,11.5,8.24,8.24,ResearchAutoNameMatch,-3.26,-28.347826086956523,35,2,22.79,MODELED
 Devin Carter,player_rebounds,REB,3.9,4.519,4.519,ResearchAutoNameMatch,0.6190000000000002,15.871794871794878,35,2,22.79,MODELED
 Devin Carter,player_assists,AST,3.8,2.761,2.761,ResearchAutoNameMatch,-1.0389999999999997,-27.34210526315789,35,2,22.79,MODELED
 Devin Carter,player_threes,3PM,1.6,0.717,0.717,ResearchAutoNameMatch,-0.8830000000000001,-55.18750000000001,35,2,22.79,MODELED
 Devin Carter,player_points_rebounds_assists,PRA,19.2,15.521,15.521,ResearchAutoNameMatch,-3.6789999999999985,-19.16145833333333,35,2,22.79,MODELED
-Devin Vassell,player_points,PTS,13.0,13.006,13.006,ResearchAutoNameMatch,0.006000000000000227,0.046153846153847905,68,23,31.8,MODELED
-Devin Vassell,player_rebounds,REB,4.6,3.667,3.667,ResearchAutoNameMatch,-0.9329999999999998,-20.282608695652172,68,23,31.8,MODELED
-Devin Vassell,player_assists,AST,2.8,3.275,3.275,ResearchAutoNameMatch,0.4750000000000001,16.96428571428572,68,23,31.8,MODELED
-Devin Vassell,player_threes,3PM,2.2,2.41,2.41,ResearchAutoNameMatch,0.20999999999999996,9.545454545454543,68,23,31.8,MODELED
-Devin Vassell,player_points_rebounds_assists,PRA,20.4,19.949,19.949,ResearchAutoNameMatch,-0.45099999999999696,-2.2107843137254752,68,23,31.8,MODELED
+Devin Vassell,player_points,PTS,13.0,12.848,12.848,ResearchAutoNameMatch,-0.15199999999999925,-1.1692307692307635,68,24,31.8,MODELED
+Devin Vassell,player_rebounds,REB,4.6,3.825,3.825,ResearchAutoNameMatch,-0.7749999999999995,-16.84782608695651,68,24,31.8,MODELED
+Devin Vassell,player_assists,AST,2.8,3.197,3.197,ResearchAutoNameMatch,0.39700000000000024,14.178571428571438,68,24,31.8,MODELED
+Devin Vassell,player_threes,3PM,2.2,2.567,2.567,ResearchAutoNameMatch,0.367,16.681818181818183,68,24,31.8,MODELED
+Devin Vassell,player_points_rebounds_assists,PRA,20.4,19.87,19.87,ResearchAutoNameMatch,-0.5299999999999976,-2.598039215686263,68,24,31.8,MODELED
 Dominick Barlow,player_points,PTS,6.5,8.89,8.89,ResearchAutoNameMatch,2.3900000000000006,36.76923076923078,70,7,20.62,MODELED
 Dominick Barlow,player_rebounds,REB,5.7,5.168,5.168,ResearchAutoNameMatch,-0.532,-9.333333333333334,70,7,20.62,MODELED
 Dominick Barlow,player_assists,AST,1.0,0.871,0.871,ResearchAutoNameMatch,-0.129,-12.9,70,7,20.62,MODELED
@@ -1689,11 +1689,11 @@ Dylan Cardwell,player_rebounds,REB,6.1,4.967,4.967,ResearchAutoNameMatch,-1.133,
 Dylan Cardwell,player_assists,AST,1.2,0.45,0.45,ResearchAutoNameMatch,-0.75,-62.5,44,15,14.37,MODELED
 Dylan Cardwell,player_threes,3PM,0.3,0.011,0.011,ResearchAutoNameMatch,-0.289,-96.33333333333333,44,15,14.37,MODELED
 Dylan Cardwell,player_points_rebounds_assists,PRA,13.3,8.874,8.874,ResearchAutoNameMatch,-4.426,-33.278195488721806,44,15,14.37,MODELED
-Dylan Harper,player_points,PTS,12.2,18.296,18.296,ResearchAutoNameMatch,6.096,49.9672131147541,70,20,27.32,MODELED
-Dylan Harper,player_rebounds,REB,3.8,4.222,4.222,ResearchAutoNameMatch,0.4220000000000006,11.105263157894752,70,20,27.32,MODELED
-Dylan Harper,player_assists,AST,3.4,4.163,4.163,ResearchAutoNameMatch,0.7630000000000003,22.441176470588246,70,20,27.32,MODELED
-Dylan Harper,player_threes,3PM,0.8,1.049,1.049,ResearchAutoNameMatch,0.2489999999999999,31.124999999999982,70,20,27.32,MODELED
-Dylan Harper,player_points_rebounds_assists,PRA,19.4,26.681,26.681,ResearchAutoNameMatch,7.281000000000002,37.530927835051564,70,20,27.32,MODELED
+Dylan Harper,player_points,PTS,12.2,17.827,17.827,ResearchAutoNameMatch,5.6270000000000024,46.122950819672155,70,21,27.8,MODELED
+Dylan Harper,player_rebounds,REB,3.8,4.146,4.146,ResearchAutoNameMatch,0.3460000000000001,9.10526315789474,70,21,27.8,MODELED
+Dylan Harper,player_assists,AST,3.4,4.4,4.4,ResearchAutoNameMatch,1.0000000000000004,29.411764705882366,70,21,27.8,MODELED
+Dylan Harper,player_threes,3PM,0.8,1.051,1.051,ResearchAutoNameMatch,0.2509999999999999,31.374999999999982,70,21,27.8,MODELED
+Dylan Harper,player_points_rebounds_assists,PRA,19.4,26.373,26.373,ResearchAutoNameMatch,6.9730000000000025,35.94329896907218,70,21,27.8,MODELED
 E.J. Liddell,player_points,PTS,13.5,10.653249810845377,12.076624905422689,HistoricalMinutesCoverageRepair,-1.4233750945773114,-10.543519219091195,21,0,24.0,MODELED
 E.J. Liddell,player_rebounds,REB,4.6,4.30442436183519,4.452212180917595,HistoricalMinutesCoverageRepair,-0.14778781908240468,-3.21277867570445,21,0,24.0,MODELED
 E.J. Liddell,player_assists,AST,1.5,1.632298775967953,1.5661493879839765,HistoricalMinutesCoverageRepair,0.06614938798397652,4.409959198931768,21,0,24.0,MODELED
@@ -1744,11 +1744,11 @@ Guerschon Yabusele,player_rebounds,REB,4.5,5.871230666129182,5.185615333064591,H
 Guerschon Yabusele,player_assists,AST,1.0,1.4650696419919658,1.232534820995983,HistoricalMinutesCoverageRepair,0.232534820995983,23.2534820995983,57,0,25.0,MODELED
 Guerschon Yabusele,player_threes,3PM,0.9,1.5760371271358975,1.2380185635679488,HistoricalMinutesCoverageRepair,0.3380185635679488,37.55761817421653,57,0,25.0,MODELED
 Guerschon Yabusele,player_points_rebounds_assists,PRA,11.1,17.009435017974795,14.054717508987398,HistoricalMinutesCoverageRepair,2.9547175089873985,26.61907665754413,57,0,25.0,MODELED
-Harrison Barnes,player_points,PTS,10.2,4.823,4.823,ResearchAutoNameMatch,-5.376999999999999,-52.7156862745098,78,22,14.94,MODELED
-Harrison Barnes,player_rebounds,REB,2.3,1.883,1.883,ResearchAutoNameMatch,-0.4169999999999998,-18.13043478260869,78,22,14.94,MODELED
-Harrison Barnes,player_assists,AST,1.8,1.663,1.663,ResearchAutoNameMatch,-0.137,-7.611111111111112,78,22,14.94,MODELED
-Harrison Barnes,player_threes,3PM,1.6,0.784,0.784,ResearchAutoNameMatch,-0.8160000000000001,-51.0,78,22,14.94,MODELED
-Harrison Barnes,player_points_rebounds_assists,PRA,14.3,8.37,8.37,ResearchAutoNameMatch,-5.9300000000000015,-41.468531468531474,78,22,14.94,MODELED
+Harrison Barnes,player_points,PTS,10.2,4.818,4.818,ResearchAutoNameMatch,-5.382,-52.764705882352935,78,23,15.26,MODELED
+Harrison Barnes,player_rebounds,REB,2.3,1.788,1.788,ResearchAutoNameMatch,-0.5119999999999998,-22.260869565217384,78,23,15.26,MODELED
+Harrison Barnes,player_assists,AST,1.8,1.296,1.296,ResearchAutoNameMatch,-0.504,-28.0,78,23,15.26,MODELED
+Harrison Barnes,player_threes,3PM,1.6,0.785,0.785,ResearchAutoNameMatch,-0.8150000000000001,-50.9375,78,23,15.26,MODELED
+Harrison Barnes,player_points_rebounds_assists,PRA,14.3,7.901,7.901,ResearchAutoNameMatch,-6.399000000000001,-44.748251748251754,78,23,15.26,MODELED
 Haywood Highsmith,player_points,PTS,4.8,6.681318681318682,5.740659340659341,HistoricalMinutesCoverageRepair,0.9406593406593409,19.597069597069602,6,0,16.0,MODELED
 Haywood Highsmith,player_rebounds,REB,1.3,2.2857142857142856,1.7928571428571427,HistoricalMinutesCoverageRepair,0.49285714285714266,37.91208791208789,6,0,16.0,MODELED
 Haywood Highsmith,player_assists,AST,0.8,1.2307692307692308,1.0153846153846153,HistoricalMinutesCoverageRepair,0.21538461538461529,26.92307692307691,6,0,16.0,MODELED
@@ -1844,11 +1844,11 @@ Jay Huff,player_rebounds,REB,5.1,2.419,2.419,ResearchAutoNameMatch,-2.6809999999
 Jay Huff,player_assists,AST,2.0,0.609,0.609,ResearchAutoNameMatch,-1.391,-69.55,79,19,13.81,MODELED
 Jay Huff,player_threes,3PM,2.0,1.238,1.238,ResearchAutoNameMatch,-0.762,-38.1,79,19,13.81,MODELED
 Jay Huff,player_points_rebounds_assists,PRA,18.7,11.557,11.557,ResearchAutoNameMatch,-7.142999999999999,-38.197860962566835,79,19,13.81,MODELED
-Jayson Tatum,player_points,PTS,22.9,25.242,25.242,ResearchAutoNameMatch,2.3420000000000023,10.227074235807871,16,22,35.88,MODELED
-Jayson Tatum,player_rebounds,REB,11.3,9.019,9.019,ResearchAutoNameMatch,-2.2810000000000006,-20.185840707964605,16,22,35.88,MODELED
-Jayson Tatum,player_assists,AST,6.8,5.847,5.847,ResearchAutoNameMatch,-0.9529999999999994,-14.014705882352933,16,22,35.88,MODELED
-Jayson Tatum,player_threes,3PM,3.0,3.104,3.104,ResearchAutoNameMatch,0.10400000000000009,3.46666666666667,16,22,35.88,MODELED
-Jayson Tatum,player_points_rebounds_assists,PRA,41.0,40.107,40.107,ResearchAutoNameMatch,-0.8930000000000007,-2.1780487804878064,16,22,35.88,MODELED
+Jayson Tatum,player_points,PTS,22.9,24.45,24.45,ResearchAutoNameMatch,1.5500000000000007,6.768558951965068,16,23,36.28,MODELED
+Jayson Tatum,player_rebounds,REB,11.3,9.5,9.5,ResearchAutoNameMatch,-1.8000000000000007,-15.929203539823012,16,23,36.28,MODELED
+Jayson Tatum,player_assists,AST,6.8,6.085,6.085,ResearchAutoNameMatch,-0.7149999999999999,-10.51470588235294,16,23,36.28,MODELED
+Jayson Tatum,player_threes,3PM,3.0,2.868,2.868,ResearchAutoNameMatch,-0.13200000000000012,-4.400000000000004,16,23,36.28,MODELED
+Jayson Tatum,player_points_rebounds_assists,PRA,41.0,40.035,40.035,ResearchAutoNameMatch,-0.9650000000000034,-2.353658536585374,16,23,36.28,MODELED
 Jeff Green,player_points,PTS,0.9,2.654250841750842,1.777125420875421,HistoricalMinutesCoverageRepair,0.877125420875421,97.458380097269,14,0,8.0,MODELED
 Jeff Green,player_rebounds,REB,0.8,1.2700968013468015,1.0350484006734009,HistoricalMinutesCoverageRepair,0.23504840067340083,29.381050084175104,14,0,8.0,MODELED
 Jeff Green,player_assists,AST,0.2,0.3919402356902357,0.29597011784511784,HistoricalMinutesCoverageRepair,0.09597011784511783,47.98505892255891,14,0,8.0,MODELED
@@ -1919,21 +1919,21 @@ Jordan Hawkins,player_rebounds,REB,2.5,1.973,1.973,ResearchAutoNameMatch,-0.5269
 Jordan Hawkins,player_assists,AST,1.6,1.538,1.538,ResearchAutoNameMatch,-0.062000000000000055,-3.875000000000003,41,14,17.77,MODELED
 Jordan Hawkins,player_threes,3PM,1.3,1.563,1.563,ResearchAutoNameMatch,0.2629999999999999,20.230769230769223,41,14,17.77,MODELED
 Jordan Hawkins,player_points_rebounds_assists,PRA,13.9,11.39,11.39,ResearchAutoNameMatch,-2.51,-18.05755395683453,41,14,17.77,MODELED
-Jordan McLaughlin,player_points,PTS,1.2,3.235,3.235,ResearchAutoNameMatch,2.035,169.58333333333334,23,17,11.56,MODELED
-Jordan McLaughlin,player_rebounds,REB,0.8,1.569,1.569,ResearchAutoNameMatch,0.7689999999999999,96.12499999999999,23,17,11.56,MODELED
-Jordan McLaughlin,player_assists,AST,0.3,1.343,1.343,ResearchAutoNameMatch,1.043,347.6666666666667,23,17,11.56,MODELED
-Jordan McLaughlin,player_threes,3PM,0.2,0.433,0.433,ResearchAutoNameMatch,0.23299999999999998,116.49999999999999,23,17,11.56,MODELED
-Jordan McLaughlin,player_points_rebounds_assists,PRA,2.3,6.147,6.147,ResearchAutoNameMatch,3.8470000000000004,167.26086956521743,23,17,11.56,MODELED
+Jordan McLaughlin,player_points,PTS,1.2,2.95,2.95,ResearchAutoNameMatch,1.7500000000000002,145.83333333333337,23,18,10.99,MODELED
+Jordan McLaughlin,player_rebounds,REB,0.8,1.214,1.214,ResearchAutoNameMatch,0.4139999999999999,51.749999999999986,23,18,10.99,MODELED
+Jordan McLaughlin,player_assists,AST,0.3,1.192,1.192,ResearchAutoNameMatch,0.8919999999999999,297.3333333333333,23,18,10.99,MODELED
+Jordan McLaughlin,player_threes,3PM,0.2,0.427,0.427,ResearchAutoNameMatch,0.22699999999999998,113.49999999999999,23,18,10.99,MODELED
+Jordan McLaughlin,player_points_rebounds_assists,PRA,2.3,5.357,5.357,ResearchAutoNameMatch,3.0570000000000004,132.9130434782609,23,18,10.99,MODELED
 Jordan Miller,player_points,PTS,10.8,11.244922198432404,11.022461099216201,HistoricalMinutesCoverageRepair,0.2224610992162006,2.0598249927425982,57,0,24.5,MODELED
 Jordan Miller,player_rebounds,REB,3.3,2.9452108659812763,3.122605432990638,HistoricalMinutesCoverageRepair,-0.17739456700936174,-5.375592939677628,57,0,24.5,MODELED
 Jordan Miller,player_assists,AST,2.9,2.991716093791665,2.9458580468958324,HistoricalMinutesCoverageRepair,0.045858046895832505,1.581311961925259,57,0,24.5,MODELED
 Jordan Miller,player_threes,3PM,0.9,0.8905628957840576,0.8952814478920288,HistoricalMinutesCoverageRepair,-0.00471855210797123,-0.5242835675523588,57,0,24.5,MODELED
 Jordan Miller,player_points_rebounds_assists,PRA,17.0,17.181849158205345,17.090924579102673,HistoricalMinutesCoverageRepair,0.09092457910267271,0.5348504653098395,57,0,24.5,MODELED
-Jordan Walsh,player_points,PTS,8.0,6.068,6.068,ResearchAutoNameMatch,-1.9320000000000004,-24.150000000000006,63,22,14.72,MODELED
-Jordan Walsh,player_rebounds,REB,4.3,2.565,2.565,ResearchAutoNameMatch,-1.7349999999999999,-40.348837209302324,63,22,14.72,MODELED
-Jordan Walsh,player_assists,AST,1.0,0.223,0.223,ResearchAutoNameMatch,-0.777,-77.7,63,22,14.72,MODELED
-Jordan Walsh,player_threes,3PM,1.3,0.93,0.93,ResearchAutoNameMatch,-0.37,-28.46153846153846,63,22,14.72,MODELED
-Jordan Walsh,player_points_rebounds_assists,PRA,13.3,8.856,8.856,ResearchAutoNameMatch,-4.444000000000001,-33.413533834586474,63,22,14.72,MODELED
+Jordan Walsh,player_points,PTS,8.0,5.424,5.424,ResearchAutoNameMatch,-2.5759999999999996,-32.199999999999996,63,23,13.76,MODELED
+Jordan Walsh,player_rebounds,REB,4.3,2.492,2.492,ResearchAutoNameMatch,-1.8079999999999998,-42.04651162790697,63,23,13.76,MODELED
+Jordan Walsh,player_assists,AST,1.0,0.31,0.31,ResearchAutoNameMatch,-0.69,-69.0,63,23,13.76,MODELED
+Jordan Walsh,player_threes,3PM,1.3,0.853,0.853,ResearchAutoNameMatch,-0.44700000000000006,-34.38461538461539,63,23,13.76,MODELED
+Jordan Walsh,player_points_rebounds_assists,PRA,13.3,8.225,8.225,ResearchAutoNameMatch,-5.075000000000001,-38.15789473684211,63,23,13.76,MODELED
 Jose Alvarado,player_points,PTS,6.3,6.434,6.434,ResearchAutoNameMatch,0.13400000000000034,2.1269841269841323,68,17,14.71,MODELED
 Jose Alvarado,player_rebounds,REB,2.7,1.447,1.447,ResearchAutoNameMatch,-1.2530000000000001,-46.40740740740741,68,17,14.71,MODELED
 Jose Alvarado,player_assists,AST,3.6,2.239,2.239,ResearchAutoNameMatch,-1.3610000000000002,-37.805555555555564,68,17,14.71,MODELED
@@ -1954,11 +1954,11 @@ Josh Minott,player_rebounds,REB,1.6,1.392,1.392,ResearchAutoNameMatch,-0.2080000
 Josh Minott,player_assists,AST,0.5,0.417,0.417,ResearchAutoNameMatch,-0.08300000000000002,-16.600000000000005,45,14,9.59,MODELED
 Josh Minott,player_threes,3PM,1.2,0.679,0.679,ResearchAutoNameMatch,-0.5209999999999999,-43.416666666666664,45,14,9.59,MODELED
 Josh Minott,player_points_rebounds_assists,PRA,9.6,4.966,4.966,ResearchAutoNameMatch,-4.6339999999999995,-48.27083333333333,45,14,9.59,MODELED
-Julian Champagnie,player_points,PTS,9.4,11.901,11.901,ResearchAutoNameMatch,2.5009999999999994,26.606382978723396,83,25,29.24,MODELED
-Julian Champagnie,player_rebounds,REB,6.0,5.173,5.173,ResearchAutoNameMatch,-0.827,-13.783333333333331,83,25,29.24,MODELED
-Julian Champagnie,player_assists,AST,1.9,2.036,2.036,ResearchAutoNameMatch,0.13600000000000012,7.1578947368421115,83,25,29.24,MODELED
-Julian Champagnie,player_threes,3PM,1.5,2.688,2.688,ResearchAutoNameMatch,1.1880000000000002,79.2,83,25,29.24,MODELED
-Julian Champagnie,player_points_rebounds_assists,PRA,17.3,19.11,19.11,ResearchAutoNameMatch,1.8099999999999987,10.462427745664733,83,25,29.24,MODELED
+Julian Champagnie,player_points,PTS,9.4,10.725,10.725,ResearchAutoNameMatch,1.3249999999999993,14.095744680851057,83,26,29.32,MODELED
+Julian Champagnie,player_rebounds,REB,6.0,5.252,5.252,ResearchAutoNameMatch,-0.7480000000000002,-12.46666666666667,83,26,29.32,MODELED
+Julian Champagnie,player_assists,AST,1.9,2.193,2.193,ResearchAutoNameMatch,0.29300000000000015,15.421052631578956,83,26,29.32,MODELED
+Julian Champagnie,player_threes,3PM,1.5,2.452,2.452,ResearchAutoNameMatch,0.952,63.46666666666666,83,26,29.32,MODELED
+Julian Champagnie,player_points_rebounds_assists,PRA,17.3,18.17,18.17,ResearchAutoNameMatch,0.870000000000001,5.028901734104052,83,26,29.32,MODELED
 Julian Phillips,player_points,PTS,3.2,3.3112347216651536,3.255617360832577,HistoricalMinutesCoverageRepair,0.055617360832576956,1.7380425260180299,30,0,9.0,MODELED
 Julian Phillips,player_rebounds,REB,0.4,0.8440290473074242,0.6220145236537121,HistoricalMinutesCoverageRepair,0.2220145236537121,55.503630913428026,30,0,9.0,MODELED
 Julian Phillips,player_assists,AST,0.2,0.1545565852525807,0.17727829262629036,HistoricalMinutesCoverageRepair,-0.022721707373709654,-11.360853686854826,30,0,9.0,MODELED
@@ -2209,11 +2209,11 @@ Miles McBride,player_rebounds,REB,1.9,1.964,1.964,ResearchAutoNameMatch,0.064000
 Miles McBride,player_assists,AST,2.1,1.007,1.007,ResearchAutoNameMatch,-1.0930000000000002,-52.04761904761906,41,21,17.64,MODELED
 Miles McBride,player_threes,3PM,2.2,1.544,1.544,ResearchAutoNameMatch,-0.6560000000000001,-29.81818181818182,41,21,17.64,MODELED
 Miles McBride,player_points_rebounds_assists,PRA,13.4,9.024,9.024,ResearchAutoNameMatch,-4.376000000000001,-32.65671641791046,41,21,17.64,MODELED
-Mitchell Robinson,player_points,PTS,7.3,4.865,4.865,ResearchAutoNameMatch,-2.4349999999999996,-33.35616438356164,61,18,18.19,MODELED
-Mitchell Robinson,player_rebounds,REB,8.4,6.828,6.828,ResearchAutoNameMatch,-1.572,-18.714285714285715,61,18,18.19,MODELED
-Mitchell Robinson,player_assists,AST,0.9,0.854,0.854,ResearchAutoNameMatch,-0.04600000000000004,-5.111111111111115,61,18,18.19,MODELED
-Mitchell Robinson,player_threes,3PM,0.0,0.0,0.0,ResearchAutoNameMatch,0.0,0,61,18,18.19,MODELED
-Mitchell Robinson,player_points_rebounds_assists,PRA,16.6,12.547,12.547,ResearchAutoNameMatch,-4.053000000000001,-24.41566265060241,61,18,18.19,MODELED
+Mitchell Robinson,player_points,PTS,7.3,4.367,4.367,ResearchAutoNameMatch,-2.933,-40.17808219178082,61,19,18.8,MODELED
+Mitchell Robinson,player_rebounds,REB,8.4,6.731,6.731,ResearchAutoNameMatch,-1.6690000000000005,-19.869047619047624,61,19,18.8,MODELED
+Mitchell Robinson,player_assists,AST,0.9,0.691,0.691,ResearchAutoNameMatch,-0.20900000000000007,-23.22222222222223,61,19,18.8,MODELED
+Mitchell Robinson,player_threes,3PM,0.0,0.0,0.0,ResearchAutoNameMatch,0.0,0,61,19,18.8,MODELED
+Mitchell Robinson,player_points_rebounds_assists,PRA,16.6,11.789,11.789,ResearchAutoNameMatch,-4.811000000000002,-28.981927710843383,61,19,18.8,MODELED
 Mohamed Diawara,player_points,PTS,2.1,4.029,4.029,ResearchAutoNameMatch,1.9289999999999998,91.85714285714285,42,14,12.02,MODELED
 Mohamed Diawara,player_rebounds,REB,1.0,1.842,1.842,ResearchAutoNameMatch,0.8420000000000001,84.2,42,14,12.02,MODELED
 Mohamed Diawara,player_assists,AST,1.2,0.936,0.936,ResearchAutoNameMatch,-0.2639999999999999,-21.999999999999993,42,14,12.02,MODELED
@@ -2244,11 +2244,11 @@ Nate Williams,player_rebounds,REB,2.3,1.4881915702845643,1.894095785142282,Histo
 Nate Williams,player_assists,AST,0.9,0.6775397257976604,0.7887698628988302,HistoricalMinutesCoverageRepair,-0.1112301371011698,-12.3589041223522,13,0,12.0,MODELED
 Nate Williams,player_threes,3PM,1.0,0.6185544780991512,0.8092772390495756,HistoricalMinutesCoverageRepair,-0.1907227609504244,-19.07227609504244,13,0,12.0,MODELED
 Nate Williams,player_points_rebounds_assists,PRA,11.1,7.771366279940343,9.435683139970171,HistoricalMinutesCoverageRepair,-1.6643168600298281,-14.993845585854308,13,0,12.0,MODELED
-Neemias Queta,player_points,PTS,8.0,12.125,12.125,ResearchAutoNameMatch,4.125,51.5625,76,23,26.0,MODELED
-Neemias Queta,player_rebounds,REB,7.3,8.404,8.404,ResearchAutoNameMatch,1.104,15.123287671232879,76,23,26.0,MODELED
-Neemias Queta,player_assists,AST,1.4,2.002,2.002,ResearchAutoNameMatch,0.6019999999999999,42.99999999999999,76,23,26.0,MODELED
-Neemias Queta,player_threes,3PM,0.1,0.25,0.25,ResearchAutoNameMatch,0.15,150.0,76,23,26.0,MODELED
-Neemias Queta,player_points_rebounds_assists,PRA,16.7,22.53,22.53,ResearchAutoNameMatch,5.830000000000002,34.910179640718574,76,23,26.0,MODELED
+Neemias Queta,player_points,PTS,8.0,11.322,11.322,ResearchAutoNameMatch,3.321999999999999,41.52499999999999,76,24,25.6,MODELED
+Neemias Queta,player_rebounds,REB,7.3,7.998,7.998,ResearchAutoNameMatch,0.6980000000000004,9.561643835616444,76,24,25.6,MODELED
+Neemias Queta,player_assists,AST,1.4,2.002,2.002,ResearchAutoNameMatch,0.6019999999999999,42.99999999999999,76,24,25.6,MODELED
+Neemias Queta,player_threes,3PM,0.1,0.332,0.332,ResearchAutoNameMatch,0.232,232.00000000000003,76,24,25.6,MODELED
+Neemias Queta,player_points_rebounds_assists,PRA,16.7,21.322,21.322,ResearchAutoNameMatch,4.622,27.676646706586826,76,24,25.6,MODELED
 Nic Claxton,player_points,PTS,6.3,8.266,8.266,ResearchAutoNameMatch,1.9660000000000002,31.20634920634921,69,13,21.59,MODELED
 Nic Claxton,player_rebounds,REB,3.5,4.35,4.35,ResearchAutoNameMatch,0.8499999999999996,24.285714285714278,69,13,21.59,MODELED
 Nic Claxton,player_assists,AST,1.7,1.389,1.389,ResearchAutoNameMatch,-0.31099999999999994,-18.29411764705882,69,13,21.59,MODELED
@@ -2319,21 +2319,21 @@ Patrick Williams,player_rebounds,REB,4.4,2.729,2.729,ResearchAutoNameMatch,-1.67
 Patrick Williams,player_assists,AST,2.3,1.297,1.297,ResearchAutoNameMatch,-1.003,-43.60869565217391,71,16,19.53,MODELED
 Patrick Williams,player_threes,3PM,2.0,1.109,1.109,ResearchAutoNameMatch,-0.891,-44.55,71,16,19.53,MODELED
 Patrick Williams,player_points_rebounds_assists,PRA,16.9,9.894,9.894,ResearchAutoNameMatch,-7.0059999999999985,-41.45562130177514,71,16,19.53,MODELED
-Paul George,player_points,PTS,19.4,15.605,15.605,ResearchAutoNameMatch,-3.794999999999998,-19.561855670103085,37,20,30.98,MODELED
-Paul George,player_rebounds,REB,4.6,5.273,5.273,ResearchAutoNameMatch,0.673,14.630434782608699,37,20,30.98,MODELED
-Paul George,player_assists,AST,2.9,3.908,3.908,ResearchAutoNameMatch,1.008,34.758620689655174,37,20,30.98,MODELED
-Paul George,player_threes,3PM,3.1,2.309,2.309,ResearchAutoNameMatch,-0.7909999999999999,-25.51612903225806,37,20,30.98,MODELED
-Paul George,player_points_rebounds_assists,PRA,26.9,24.786,24.786,ResearchAutoNameMatch,-2.113999999999997,-7.858736059479544,37,20,30.98,MODELED
+Paul George,player_points,PTS,19.4,16.812,16.812,ResearchAutoNameMatch,-2.5879999999999974,-13.340206185566997,37,21,31.94,MODELED
+Paul George,player_rebounds,REB,4.6,5.194,5.194,ResearchAutoNameMatch,0.5940000000000003,12.913043478260878,37,21,31.94,MODELED
+Paul George,player_assists,AST,2.9,3.827,3.827,ResearchAutoNameMatch,0.927,31.965517241379313,37,21,31.94,MODELED
+Paul George,player_threes,3PM,3.1,2.551,2.551,ResearchAutoNameMatch,-0.5489999999999999,-17.709677419354836,37,21,31.94,MODELED
+Paul George,player_points_rebounds_assists,PRA,26.9,25.833,25.833,ResearchAutoNameMatch,-1.0670000000000002,-3.966542750929369,37,21,31.94,MODELED
 Paul Reed,player_points,PTS,9.2,11.116,11.116,ResearchAutoNameMatch,1.9160000000000004,20.826086956521742,58,21,22.02,MODELED
 Paul Reed,player_rebounds,REB,4.2,5.79,5.79,ResearchAutoNameMatch,1.5899999999999999,37.857142857142854,58,21,22.02,MODELED
 Paul Reed,player_assists,AST,1.1,1.875,1.875,ResearchAutoNameMatch,0.7749999999999999,70.45454545454544,58,21,22.02,MODELED
 Paul Reed,player_threes,3PM,0.1,0.281,0.281,ResearchAutoNameMatch,0.18100000000000002,181.0,58,21,22.02,MODELED
 Paul Reed,player_points_rebounds_assists,PRA,14.5,18.782,18.782,ResearchAutoNameMatch,4.282,29.53103448275862,58,21,22.02,MODELED
-Payton Pritchard,player_points,PTS,14.2,14.396,14.396,ResearchAutoNameMatch,0.1960000000000015,1.3802816901408557,79,24,30.36,MODELED
-Payton Pritchard,player_rebounds,REB,3.0,2.582,2.582,ResearchAutoNameMatch,-0.41800000000000015,-13.933333333333337,79,24,30.36,MODELED
-Payton Pritchard,player_assists,AST,5.0,4.649,4.649,ResearchAutoNameMatch,-0.351,-7.019999999999999,79,24,30.36,MODELED
-Payton Pritchard,player_threes,3PM,2.7,2.339,2.339,ResearchAutoNameMatch,-0.3610000000000002,-13.370370370370377,79,24,30.36,MODELED
-Payton Pritchard,player_points_rebounds_assists,PRA,22.2,21.627,21.627,ResearchAutoNameMatch,-0.5730000000000004,-2.581081081081083,79,24,30.36,MODELED
+Payton Pritchard,player_points,PTS,14.2,13.747,13.747,ResearchAutoNameMatch,-0.4529999999999994,-3.1901408450704185,79,25,30.12,MODELED
+Payton Pritchard,player_rebounds,REB,3.0,2.581,2.581,ResearchAutoNameMatch,-0.41900000000000004,-13.966666666666669,79,25,30.12,MODELED
+Payton Pritchard,player_assists,AST,5.0,4.649,4.649,ResearchAutoNameMatch,-0.351,-7.019999999999999,79,25,30.12,MODELED
+Payton Pritchard,player_threes,3PM,2.7,2.176,2.176,ResearchAutoNameMatch,-0.524,-19.40740740740741,79,25,30.12,MODELED
+Payton Pritchard,player_points_rebounds_assists,PRA,22.2,20.977,20.977,ResearchAutoNameMatch,-1.222999999999999,-5.509009009009005,79,25,30.12,MODELED
 Pete Nance,player_points,PTS,3.9,7.405,7.405,ResearchAutoNameMatch,3.5050000000000003,89.87179487179489,36,8,21.88,MODELED
 Pete Nance,player_rebounds,REB,2.4,3.581,3.581,ResearchAutoNameMatch,1.181,49.208333333333336,36,8,21.88,MODELED
 Pete Nance,player_assists,AST,1.3,1.841,1.841,ResearchAutoNameMatch,0.5409999999999999,41.615384615384606,36,8,21.88,MODELED
@@ -2369,11 +2369,11 @@ Russell Westbrook,player_rebounds,REB,4.9,4.916167111525989,4.908083555762994,Hi
 Russell Westbrook,player_assists,AST,8.2,7.8110432866427,8.00552164332135,HistoricalMinutesCoverageRepair,-0.19447835667864943,-2.371687276568896,64,0,29.0,MODELED
 Russell Westbrook,player_threes,3PM,1.3,1.8915940291316133,1.5957970145658067,HistoricalMinutesCoverageRepair,0.29579701456580665,22.75361650506205,64,0,29.0,MODELED
 Russell Westbrook,player_points_rebounds_assists,PRA,25.5,28.686280463090267,27.093140231545135,HistoricalMinutesCoverageRepair,1.593140231545135,6.247608751157393,64,0,29.0,MODELED
-Sam Hauser,player_points,PTS,7.1,7.164,7.164,ResearchAutoNameMatch,0.06400000000000006,0.9014084507042261,77,24,21.8,MODELED
-Sam Hauser,player_rebounds,REB,3.2,2.947,2.947,ResearchAutoNameMatch,-0.2530000000000001,-7.9062500000000036,77,24,21.8,MODELED
-Sam Hauser,player_assists,AST,1.5,1.269,1.269,ResearchAutoNameMatch,-0.2310000000000001,-15.400000000000006,77,24,21.8,MODELED
-Sam Hauser,player_threes,3PM,2.0,2.019,2.019,ResearchAutoNameMatch,0.019000000000000128,0.9500000000000064,77,24,21.8,MODELED
-Sam Hauser,player_points_rebounds_assists,PRA,11.8,11.38,11.38,ResearchAutoNameMatch,-0.41999999999999993,-3.5593220338983045,77,24,21.8,MODELED
+Sam Hauser,player_points,PTS,7.1,6.57,6.57,ResearchAutoNameMatch,-0.5299999999999994,-7.464788732394357,77,25,21.48,MODELED
+Sam Hauser,player_rebounds,REB,3.2,3.035,3.035,ResearchAutoNameMatch,-0.16500000000000004,-5.156250000000001,77,25,21.48,MODELED
+Sam Hauser,player_assists,AST,1.5,1.099,1.099,ResearchAutoNameMatch,-0.401,-26.733333333333334,77,25,21.48,MODELED
+Sam Hauser,player_threes,3PM,2.0,1.764,1.764,ResearchAutoNameMatch,-0.236,-11.799999999999999,77,25,21.48,MODELED
+Sam Hauser,player_points_rebounds_assists,PRA,11.8,10.704,10.704,ResearchAutoNameMatch,-1.096,-9.288135593220339,77,25,21.48,MODELED
 Santi Aldama,player_points,PTS,8.5,7.572,7.572,ResearchAutoNameMatch,-0.9279999999999999,-10.91764705882353,43,14,17.99,MODELED
 Santi Aldama,player_rebounds,REB,3.5,3.741,3.741,ResearchAutoNameMatch,0.2410000000000001,6.885714285714288,43,14,17.99,MODELED
 Santi Aldama,player_assists,AST,1.2,1.236,1.236,ResearchAutoNameMatch,0.03600000000000003,3.0000000000000027,43,14,17.99,MODELED
@@ -2399,11 +2399,11 @@ Spencer Jones,player_rebounds,REB,2.7,2.333,2.333,ResearchAutoNameMatch,-0.367,-
 Spencer Jones,player_assists,AST,0.5,0.662,0.662,ResearchAutoNameMatch,0.16200000000000003,32.400000000000006,60,11,18.15,MODELED
 Spencer Jones,player_threes,3PM,0.4,0.489,0.489,ResearchAutoNameMatch,0.08899999999999997,22.24999999999999,60,11,18.15,MODELED
 Spencer Jones,player_points_rebounds_assists,PRA,6.3,6.012,6.012,ResearchAutoNameMatch,-0.28800000000000026,-4.571428571428576,60,11,18.15,MODELED
-Stephon Castle,player_points,PTS,19.5,19.679,19.679,ResearchAutoNameMatch,0.1789999999999985,0.9179487179487102,69,24,32.66,MODELED
-Stephon Castle,player_rebounds,REB,7.7,5.782,5.782,ResearchAutoNameMatch,-1.9180000000000001,-24.90909090909091,69,24,32.66,MODELED
-Stephon Castle,player_assists,AST,8.1,8.003,8.003,ResearchAutoNameMatch,-0.09699999999999953,-1.197530864197525,69,24,32.66,MODELED
-Stephon Castle,player_threes,3PM,1.7,2.815,2.815,ResearchAutoNameMatch,1.115,65.58823529411765,69,24,32.66,MODELED
-Stephon Castle,player_points_rebounds_assists,PRA,35.3,33.463,33.463,ResearchAutoNameMatch,-1.8369999999999962,-5.203966005665712,69,24,32.66,MODELED
+Stephon Castle,player_points,PTS,19.5,20.074,20.074,ResearchAutoNameMatch,0.5740000000000016,2.943589743589752,69,25,33.06,MODELED
+Stephon Castle,player_rebounds,REB,7.7,6.02,6.02,ResearchAutoNameMatch,-1.6800000000000006,-21.818181818181824,69,25,33.06,MODELED
+Stephon Castle,player_assists,AST,8.1,7.852,7.852,ResearchAutoNameMatch,-0.24799999999999933,-3.0617283950617202,69,25,33.06,MODELED
+Stephon Castle,player_threes,3PM,1.7,2.89,2.89,ResearchAutoNameMatch,1.1900000000000002,70.00000000000001,69,25,33.06,MODELED
+Stephon Castle,player_points_rebounds_assists,PRA,35.3,33.946,33.946,ResearchAutoNameMatch,-1.3539999999999992,-3.8356940509914996,69,25,33.06,MODELED
 Steven Adams,player_points,PTS,4.0,5.066,5.066,ResearchAutoNameMatch,1.0659999999999998,26.649999999999995,32,9,17.79,MODELED
 Steven Adams,player_rebounds,REB,6.1,6.217,6.217,ResearchAutoNameMatch,0.11699999999999999,1.9180327868852458,32,9,17.79,MODELED
 Steven Adams,player_assists,AST,1.1,1.19,1.19,ResearchAutoNameMatch,0.08999999999999986,8.181818181818167,32,9,17.79,MODELED
@@ -2539,11 +2539,11 @@ TyTy Washington Jr.,player_rebounds,REB,0.4,0.547945205479452,0.473972602739726,
 TyTy Washington Jr.,player_assists,AST,0.5,1.4246575342465753,0.9623287671232876,HistoricalMinutesCoverageRepair,0.46232876712328763,92.46575342465752,9,0,8.0,MODELED
 TyTy Washington Jr.,player_threes,3PM,0.0,0.3287671232876712,0.1643835616438356,HistoricalMinutesCoverageRepair,0.1643835616438356,0.0,9,0,8.0,MODELED
 TyTy Washington Jr.,player_points_rebounds_assists,PRA,1.0,4.273972602739725,2.6369863013698627,HistoricalMinutesCoverageRepair,1.6369863013698627,163.69863013698625,9,0,8.0,MODELED
-Victor Wembanyama,player_points,PTS,29.4,33.179,33.179,ResearchAutoNameMatch,3.7790000000000035,12.853741496598651,67,23,33.02,MODELED
-Victor Wembanyama,player_rebounds,REB,12.7,12.83,12.83,ResearchAutoNameMatch,0.13000000000000078,1.0236220472441007,67,23,33.02,MODELED
-Victor Wembanyama,player_assists,AST,3.7,3.119,3.119,ResearchAutoNameMatch,-0.581,-15.7027027027027,67,23,33.02,MODELED
-Victor Wembanyama,player_threes,3PM,1.7,2.676,2.676,ResearchAutoNameMatch,0.9760000000000002,57.41176470588237,67,23,33.02,MODELED
-Victor Wembanyama,player_points_rebounds_assists,PRA,45.8,49.128,49.128,ResearchAutoNameMatch,3.328000000000003,7.2663755458515356,67,23,33.02,MODELED
+Victor Wembanyama,player_points,PTS,29.4,33.491,33.491,ResearchAutoNameMatch,4.091000000000001,13.914965986394563,67,24,33.34,MODELED
+Victor Wembanyama,player_rebounds,REB,12.7,13.145,13.145,ResearchAutoNameMatch,0.4450000000000003,3.503937007874018,67,24,33.34,MODELED
+Victor Wembanyama,player_assists,AST,3.7,2.736,2.736,ResearchAutoNameMatch,-0.964,-26.05405405405405,67,24,33.34,MODELED
+Victor Wembanyama,player_threes,3PM,1.7,2.522,2.522,ResearchAutoNameMatch,0.8219999999999998,48.35294117647058,67,24,33.34,MODELED
+Victor Wembanyama,player_points_rebounds_assists,PRA,45.8,49.372,49.372,ResearchAutoNameMatch,3.5720000000000027,7.799126637554592,67,24,33.34,MODELED
 Vince Williams Jr.,player_points,PTS,5.5,8.567138477046495,7.033569238523247,HistoricalMinutesCoverageRepair,1.5335692385232473,27.883077064059044,40,0,20.5,MODELED
 Vince Williams Jr.,player_rebounds,REB,2.8,3.7901479832556313,3.295073991627816,HistoricalMinutesCoverageRepair,0.49507399162781596,17.681213986707714,40,0,20.5,MODELED
 Vince Williams Jr.,player_assists,AST,2.1,3.468069497528946,2.7840347487644728,HistoricalMinutesCoverageRepair,0.6840347487644727,32.57308327449869,40,0,20.5,MODELED
