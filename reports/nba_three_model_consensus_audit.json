@@ -52,7 +52,7 @@
         "losses": 201,
         "pushes": 0,
         "flat_stake_roi_pct": -10.28,
-        "mean_absolute_error_on_all_matched": 5.5397
+        "mean_absolute_error_on_all_matched": 5.5396
       }
     },
     "REB": {
@@ -106,7 +106,7 @@
         "losses": 38,
         "pushes": 0,
         "flat_stake_roi_pct": -17.74,
-        "mean_absolute_error_on_all_matched": 1.2163
+        "mean_absolute_error_on_all_matched": 1.2164
       }
     },
     "PRA": {
@@ -124,7 +124,7 @@
         "losses": 147,
         "pushes": 1,
         "flat_stake_roi_pct": 1.7,
-        "mean_absolute_error_on_all_matched": 6.6953
+        "mean_absolute_error_on_all_matched": 6.6952
       }
     }
   },
@@ -144,7 +144,7 @@
         "losses": 130,
         "pushes": 0,
         "flat_stake_roi_pct": -7.74,
-        "mean_absolute_error_on_all_matched": 3.8959
+        "mean_absolute_error_on_all_matched": 3.8958
       }
     },
     "20261029": {
@@ -162,7 +162,7 @@
         "losses": 125,
         "pushes": 0,
         "flat_stake_roi_pct": -14.51,
-        "mean_absolute_error_on_all_matched": 4.5236
+        "mean_absolute_error_on_all_matched": 4.5235
       }
     },
     "20261030": {
@@ -216,7 +216,7 @@
         "losses": 21,
         "pushes": 0,
         "flat_stake_roi_pct": 4.55,
-        "mean_absolute_error_on_all_matched": 4.2685
+        "mean_absolute_error_on_all_matched": 4.2684
       }
     },
     "20261105": {
@@ -234,7 +234,7 @@
         "losses": 8,
         "pushes": 0,
         "flat_stake_roi_pct": -33.33,
-        "mean_absolute_error_on_all_matched": 4.8675
+        "mean_absolute_error_on_all_matched": 4.8673
       }
     },
     "20261112": {
@@ -270,7 +270,7 @@
         "losses": 20,
         "pushes": 1,
         "flat_stake_roi_pct": -24.24,
-        "mean_absolute_error_on_all_matched": 6.7609
+        "mean_absolute_error_on_all_matched": 6.761
       }
     },
     "20261118": {
@@ -288,7 +288,7 @@
         "losses": 50,
         "pushes": 2,
         "flat_stake_roi_pct": 6.42,
-        "mean_absolute_error_on_all_matched": 3.9782
+        "mean_absolute_error_on_all_matched": 3.9781
       }
     },
     "20261122": {
@@ -306,7 +306,7 @@
         "losses": 14,
         "pushes": 1,
         "flat_stake_roi_pct": 30.95,
-        "mean_absolute_error_on_all_matched": 3.6287
+        "mean_absolute_error_on_all_matched": 3.6288
       }
     },
     "20261205": {
@@ -324,7 +324,7 @@
         "losses": 23,
         "pushes": 1,
         "flat_stake_roi_pct": -38.24,
-        "mean_absolute_error_on_all_matched": 3.9986
+        "mean_absolute_error_on_all_matched": 3.9985
       }
     }
   },
@@ -743,8 +743,8 @@
         "line": 22.5,
         "actual": 39.0,
         "loss_margin": 16.5,
-        "consensus": 21.13,
-        "consensus_edge_on_pick": 1.37
+        "consensus": 21.12,
+        "consensus_edge_on_pick": 1.38
       },
       {
         "player": "Trey Murphy III",
@@ -1374,9 +1374,9 @@
         "mae": 4.41,
         "median_absolute_error": 3.078,
         "p75_absolute_error": 6.321,
-        "p90_absolute_error": 9.962,
-        "maximum_absolute_error": 35.711,
-        "mean_signed_error_projection_minus_actual": 0.55,
+        "p90_absolute_error": 9.963,
+        "maximum_absolute_error": 35.714,
+        "mean_signed_error_projection_minus_actual": 0.549,
         "within_0_5_pct": 9.48,
         "within_1_pct": 18.26,
         "within_2_pct": 36.43,
@@ -1387,9 +1387,9 @@
         "n": 1150,
         "mae": 4.426,
         "median_absolute_error": 3.017,
-        "p75_absolute_error": 6.44,
-        "p90_absolute_error": 10.278,
-        "maximum_absolute_error": 33.897,
+        "p75_absolute_error": 6.439,
+        "p90_absolute_error": 10.277,
+        "maximum_absolute_error": 33.898,
         "mean_signed_error_projection_minus_actual": 0.684,
         "within_0_5_pct": 10.17,
         "within_1_pct": 18.35,
@@ -1433,9 +1433,9 @@
           "mae": 5.537,
           "median_absolute_error": 4.876,
           "p75_absolute_error": 7.728,
-          "p90_absolute_error": 10.929,
+          "p90_absolute_error": 10.928,
           "maximum_absolute_error": 32.004,
-          "mean_signed_error_projection_minus_actual": 1.183,
+          "mean_signed_error_projection_minus_actual": 1.182,
           "within_0_5_pct": 4.26,
           "within_1_pct": 8.24,
           "within_2_pct": 22.34,
@@ -1447,7 +1447,7 @@
           "mae": 5.54,
           "median_absolute_error": 4.621,
           "p75_absolute_error": 7.755,
-          "p90_absolute_error": 11.529,
+          "p90_absolute_error": 11.528,
           "maximum_absolute_error": 31.061,
           "mean_signed_error_projection_minus_actual": 1.329,
           "within_0_5_pct": 4.52,
@@ -1489,11 +1489,11 @@
         "v4": {
           "n": 217,
           "mae": 2.346,
-          "median_absolute_error": 2.039,
-          "p75_absolute_error": 3.484,
-          "p90_absolute_error": 5.018,
-          "maximum_absolute_error": 8.858,
-          "mean_signed_error_projection_minus_actual": -0.197,
+          "median_absolute_error": 2.038,
+          "p75_absolute_error": 3.485,
+          "p90_absolute_error": 5.017,
+          "maximum_absolute_error": 8.859,
+          "mean_signed_error_projection_minus_actual": -0.198,
           "within_0_5_pct": 16.13,
           "within_1_pct": 30.41,
           "within_2_pct": 49.77,
@@ -1503,7 +1503,7 @@
         "consensus": {
           "n": 217,
           "mae": 2.31,
-          "median_absolute_error": 1.919,
+          "median_absolute_error": 1.92,
           "p75_absolute_error": 3.469,
           "p90_absolute_error": 5.099,
           "maximum_absolute_error": 8.588,
@@ -1549,7 +1549,7 @@
           "mae": 1.843,
           "median_absolute_error": 1.581,
           "p75_absolute_error": 2.576,
-          "p90_absolute_error": 3.681,
+          "p90_absolute_error": 3.682,
           "maximum_absolute_error": 14.165,
           "mean_signed_error_projection_minus_actual": 0.043,
           "within_0_5_pct": 18.6,
@@ -1605,11 +1605,11 @@
         "v4": {
           "n": 73,
           "mae": 1.175,
-          "median_absolute_error": 1.055,
-          "p75_absolute_error": 1.76,
-          "p90_absolute_error": 2.2,
+          "median_absolute_error": 1.056,
+          "p75_absolute_error": 1.761,
+          "p90_absolute_error": 2.199,
           "maximum_absolute_error": 4.355,
-          "mean_signed_error_projection_minus_actual": 0.319,
+          "mean_signed_error_projection_minus_actual": 0.32,
           "within_0_5_pct": 20.55,
           "within_1_pct": 46.58,
           "within_2_pct": 83.56,
@@ -1663,11 +1663,11 @@
         "v4": {
           "n": 312,
           "mae": 6.661,
-          "median_absolute_error": 5.954,
-          "p75_absolute_error": 8.808,
-          "p90_absolute_error": 13.346,
-          "maximum_absolute_error": 35.711,
-          "mean_signed_error_projection_minus_actual": 0.64,
+          "median_absolute_error": 5.951,
+          "p75_absolute_error": 8.806,
+          "p90_absolute_error": 13.344,
+          "maximum_absolute_error": 35.714,
+          "mean_signed_error_projection_minus_actual": 0.639,
           "within_0_5_pct": 3.53,
           "within_1_pct": 6.73,
           "within_2_pct": 19.23,
@@ -1678,9 +1678,9 @@
           "n": 312,
           "mae": 6.695,
           "median_absolute_error": 6.134,
-          "p75_absolute_error": 9.312,
+          "p75_absolute_error": 9.311,
           "p90_absolute_error": 13.448,
-          "maximum_absolute_error": 33.897,
+          "maximum_absolute_error": 33.898,
           "mean_signed_error_projection_minus_actual": 0.796,
           "within_0_5_pct": 5.45,
           "within_1_pct": 7.69,
@@ -1726,8 +1726,8 @@
           "median_absolute_error": 2.567,
           "p75_absolute_error": 5.9,
           "p90_absolute_error": 9.005,
-          "maximum_absolute_error": 16.663,
-          "mean_signed_error_projection_minus_actual": 0.684,
+          "maximum_absolute_error": 16.664,
+          "mean_signed_error_projection_minus_actual": 0.683,
           "within_0_5_pct": 11.19,
           "within_1_pct": 21.27,
           "within_2_pct": 41.79,
@@ -1737,7 +1737,7 @@
         "consensus": {
           "n": 268,
           "mae": 3.896,
-          "median_absolute_error": 2.587,
+          "median_absolute_error": 2.586,
           "p75_absolute_error": 5.764,
           "p90_absolute_error": 9.218,
           "maximum_absolute_error": 16.742,
@@ -1781,11 +1781,11 @@
         "v4": {
           "n": 232,
           "mae": 4.375,
-          "median_absolute_error": 2.984,
-          "p75_absolute_error": 6.668,
-          "p90_absolute_error": 9.893,
-          "maximum_absolute_error": 20.226,
-          "mean_signed_error_projection_minus_actual": 0.553,
+          "median_absolute_error": 2.985,
+          "p75_absolute_error": 6.667,
+          "p90_absolute_error": 9.89,
+          "maximum_absolute_error": 20.231,
+          "mean_signed_error_projection_minus_actual": 0.552,
           "within_0_5_pct": 7.33,
           "within_1_pct": 17.67,
           "within_2_pct": 34.91,
@@ -1796,9 +1796,9 @@
           "n": 232,
           "mae": 4.524,
           "median_absolute_error": 3.214,
-          "p75_absolute_error": 7.422,
-          "p90_absolute_error": 10.278,
-          "maximum_absolute_error": 17.862,
+          "p75_absolute_error": 7.421,
+          "p90_absolute_error": 10.277,
+          "maximum_absolute_error": 17.863,
           "mean_signed_error_projection_minus_actual": 0.776,
           "within_0_5_pct": 7.76,
           "within_1_pct": 15.52,
@@ -1840,10 +1840,10 @@
           "n": 264,
           "mae": 4.408,
           "median_absolute_error": 2.957,
-          "p75_absolute_error": 6.251,
-          "p90_absolute_error": 10.683,
+          "p75_absolute_error": 6.252,
+          "p90_absolute_error": 10.682,
           "maximum_absolute_error": 24.161,
-          "mean_signed_error_projection_minus_actual": 0.499,
+          "mean_signed_error_projection_minus_actual": 0.498,
           "within_0_5_pct": 10.61,
           "within_1_pct": 19.7,
           "within_2_pct": 37.5,
@@ -1854,8 +1854,8 @@
           "n": 264,
           "mae": 4.416,
           "median_absolute_error": 2.867,
-          "p75_absolute_error": 6.44,
-          "p90_absolute_error": 11.529,
+          "p75_absolute_error": 6.439,
+          "p90_absolute_error": 11.528,
           "maximum_absolute_error": 23.628,
           "mean_signed_error_projection_minus_actual": 0.68,
           "within_0_5_pct": 9.85,
@@ -1898,10 +1898,10 @@
           "n": 64,
           "mae": 6.269,
           "median_absolute_error": 5.504,
-          "p75_absolute_error": 8.975,
+          "p75_absolute_error": 8.974,
           "p90_absolute_error": 13.349,
-          "maximum_absolute_error": 19.563,
-          "mean_signed_error_projection_minus_actual": 1.062,
+          "maximum_absolute_error": 19.56,
+          "mean_signed_error_projection_minus_actual": 1.061,
           "within_0_5_pct": 9.38,
           "within_1_pct": 10.94,
           "within_2_pct": 28.12,
@@ -1914,7 +1914,7 @@
           "median_absolute_error": 5.512,
           "p75_absolute_error": 9.904,
           "p90_absolute_error": 13.094,
-          "maximum_absolute_error": 19.936,
+          "maximum_absolute_error": 19.935,
           "mean_signed_error_projection_minus_actual": 1.294,
           "within_0_5_pct": 10.94,
           "within_1_pct": 14.06,
@@ -1955,11 +1955,11 @@
         "v4": {
           "n": 44,
           "mae": 4.334,
-          "median_absolute_error": 3.907,
+          "median_absolute_error": 3.908,
           "p75_absolute_error": 5.808,
-          "p90_absolute_error": 8.508,
-          "maximum_absolute_error": 16.496,
-          "mean_signed_error_projection_minus_actual": 1.56,
+          "p90_absolute_error": 8.505,
+          "maximum_absolute_error": 16.495,
+          "mean_signed_error_projection_minus_actual": 1.559,
           "within_0_5_pct": 2.27,
           "within_1_pct": 13.64,
           "within_2_pct": 27.27,
@@ -1968,9 +1968,9 @@
         },
         "consensus": {
           "n": 44,
-          "mae": 4.269,
+          "mae": 4.268,
           "median_absolute_error": 3.695,
-          "p75_absolute_error": 5.16,
+          "p75_absolute_error": 5.159,
           "p90_absolute_error": 8.588,
           "maximum_absolute_error": 16.155,
           "mean_signed_error_projection_minus_actual": 1.722,
@@ -2013,10 +2013,10 @@
         "v4": {
           "n": 12,
           "mae": 5.031,
-          "median_absolute_error": 5.191,
-          "p75_absolute_error": 7.867,
+          "median_absolute_error": 5.19,
+          "p75_absolute_error": 7.866,
           "p90_absolute_error": 8.242,
-          "maximum_absolute_error": 8.876,
+          "maximum_absolute_error": 8.874,
           "mean_signed_error_projection_minus_actual": 4.619,
           "within_0_5_pct": 0.0,
           "within_1_pct": 8.33,
@@ -2027,11 +2027,11 @@
         "consensus": {
           "n": 12,
           "mae": 4.867,
-          "median_absolute_error": 4.995,
-          "p75_absolute_error": 8.269,
+          "median_absolute_error": 4.994,
+          "p75_absolute_error": 8.268,
           "p90_absolute_error": 8.572,
-          "maximum_absolute_error": 9.121,
-          "mean_signed_error_projection_minus_actual": 4.595,
+          "maximum_absolute_error": 9.12,
+          "mean_signed_error_projection_minus_actual": 4.594,
           "within_0_5_pct": 8.33,
           "within_1_pct": 8.33,
           "within_2_pct": 33.33,
@@ -2072,9 +2072,9 @@
           "n": 48,
           "mae": 5.013,
           "median_absolute_error": 3.078,
-          "p75_absolute_error": 5.23,
-          "p90_absolute_error": 11.013,
-          "maximum_absolute_error": 35.711,
+          "p75_absolute_error": 5.229,
+          "p90_absolute_error": 11.011,
+          "maximum_absolute_error": 35.714,
           "mean_signed_error_projection_minus_actual": -2.198,
           "within_0_5_pct": 12.5,
           "within_1_pct": 22.92,
@@ -2086,9 +2086,9 @@
           "n": 48,
           "mae": 4.869,
           "median_absolute_error": 2.972,
-          "p75_absolute_error": 4.726,
+          "p75_absolute_error": 4.727,
           "p90_absolute_error": 10.978,
-          "maximum_absolute_error": 33.897,
+          "maximum_absolute_error": 33.898,
           "mean_signed_error_projection_minus_actual": -2.17,
           "within_0_5_pct": 12.5,
           "within_1_pct": 20.83,
@@ -2129,10 +2129,10 @@
         "v4": {
           "n": 33,
           "mae": 6.687,
-          "median_absolute_error": 4.926,
-          "p75_absolute_error": 9.486,
-          "p90_absolute_error": 15.248,
-          "maximum_absolute_error": 19.171,
+          "median_absolute_error": 4.924,
+          "p75_absolute_error": 9.487,
+          "p90_absolute_error": 15.249,
+          "maximum_absolute_error": 19.173,
           "mean_signed_error_projection_minus_actual": -2.17,
           "within_0_5_pct": 3.03,
           "within_1_pct": 3.03,
@@ -2143,11 +2143,11 @@
         "consensus": {
           "n": 33,
           "mae": 6.761,
-          "median_absolute_error": 4.828,
+          "median_absolute_error": 4.827,
           "p75_absolute_error": 10.605,
           "p90_absolute_error": 15.016,
-          "maximum_absolute_error": 18.369,
-          "mean_signed_error_projection_minus_actual": -2.053,
+          "maximum_absolute_error": 18.37,
+          "mean_signed_error_projection_minus_actual": -2.054,
           "within_0_5_pct": 0.0,
           "within_1_pct": 6.06,
           "within_2_pct": 18.18,
@@ -2189,8 +2189,8 @@
           "mae": 4.111,
           "median_absolute_error": 3.29,
           "p75_absolute_error": 6.326,
-          "p90_absolute_error": 8.507,
-          "maximum_absolute_error": 18.483,
+          "p90_absolute_error": 8.506,
+          "maximum_absolute_error": 18.481,
           "mean_signed_error_projection_minus_actual": 1.228,
           "within_0_5_pct": 9.17,
           "within_1_pct": 16.51,
@@ -2246,10 +2246,10 @@
           "n": 42,
           "mae": 3.8,
           "median_absolute_error": 2.755,
-          "p75_absolute_error": 5.734,
-          "p90_absolute_error": 7.364,
+          "p75_absolute_error": 5.733,
+          "p90_absolute_error": 7.363,
           "maximum_absolute_error": 15.256,
-          "mean_signed_error_projection_minus_actual": -1.572,
+          "mean_signed_error_projection_minus_actual": -1.573,
           "within_0_5_pct": 14.29,
           "within_1_pct": 21.43,
           "within_2_pct": 38.1,
@@ -2260,7 +2260,7 @@
           "n": 42,
           "mae": 3.629,
           "median_absolute_error": 2.608,
-          "p75_absolute_error": 5.486,
+          "p75_absolute_error": 5.487,
           "p90_absolute_error": 7.073,
           "maximum_absolute_error": 14.68,
           "mean_signed_error_projection_minus_actual": -1.287,
@@ -2304,9 +2304,9 @@
           "n": 34,
           "mae": 3.83,
           "median_absolute_error": 2.972,
-          "p75_absolute_error": 5.405,
+          "p75_absolute_error": 5.404,
           "p90_absolute_error": 8.639,
-          "maximum_absolute_error": 15.493,
+          "maximum_absolute_error": 15.492,
           "mean_signed_error_projection_minus_actual": 3.129,
           "within_0_5_pct": 11.76,
           "within_1_pct": 20.59,
@@ -2320,7 +2320,7 @@
           "median_absolute_error": 3.128,
           "p75_absolute_error": 5.512,
           "p90_absolute_error": 8.536,
-          "maximum_absolute_error": 16.73,
+          "maximum_absolute_error": 16.729,
           "mean_signed_error_projection_minus_actual": 3.367,
           "within_0_5_pct": 17.65,
           "within_1_pct": 20.59,
@@ -2462,8 +2462,8 @@
         "primary": 20.52,
         "challenger": 21.24,
         "v4": 21.61,
-        "consensus": 21.13,
-        "absolute_miss": 17.87
+        "consensus": 21.12,
+        "absolute_miss": 17.88
       },
       {
         "player": "Giannis Antetokounmpo",
