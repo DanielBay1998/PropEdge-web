@@ -1,12 +1,12 @@
 {
   "status": "PROSPECTIVE_CAPTURED_RESEARCH_ONLY",
-  "generated_at": "2026-12-16T09:50:42.827564+00:00",
+  "generated_at": "2026-12-16T19:40:53.553260+00:00",
   "eligible_paired_snapshots": 648,
   "independent_capture_dates": 10,
   "excluded": {
     "incomplete_pregame_model_snapshot": 445,
     "identity_review": 36,
-    "ungraded": 30,
+    "ungraded": 142,
     "duplicate_event_player_market_date": 57
   },
   "overall": {
