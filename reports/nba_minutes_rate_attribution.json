@@ -1,6 +1,6 @@
 {
   "status": "RESEARCH_ONLY_NO_PRODUCTION_CHANGE",
-  "eligible": 890,
+  "eligible": 999,
   "capture_dates": [
     "20261028",
     "20261029",
@@ -10,132 +10,133 @@
     "20261115",
     "20261118",
     "20261122",
-    "20261205"
+    "20261205",
+    "20261216"
   ],
   "excluded": {
     "identity_review": 36,
     "missing_or_ambiguous_actual_minutes": 207,
-    "pending": 142,
+    "pending": 33,
     "duplicate_same_line": 53
   },
   "overall": {
-    "n": 890,
-    "wins": 463,
-    "losses": 422,
-    "roi_pct": -1.85,
-    "average_losing_margin": 4.13,
-    "large_losses_over_5": 130,
-    "mean_absolute_minutes_error": 4.68,
-    "mean_abs_minutes_component": 2.04,
-    "mean_abs_rate_component": 3.78,
-    "minutes_dominant_losses": 96,
-    "rate_dominant_losses": 326
+    "n": 999,
+    "wins": 527,
+    "losses": 467,
+    "roi_pct": 0.26,
+    "average_losing_margin": 4.09,
+    "large_losses_over_5": 142,
+    "mean_absolute_minutes_error": 4.65,
+    "mean_abs_minutes_component": 2.05,
+    "mean_abs_rate_component": 3.74,
+    "minutes_dominant_losses": 111,
+    "rate_dominant_losses": 356
   },
   "by_market": {
     "PTS": {
-      "n": 288,
-      "wins": 140,
-      "losses": 148,
-      "roi_pct": -6.09,
-      "average_losing_margin": 4.86,
-      "large_losses_over_5": 64,
-      "mean_absolute_minutes_error": 4.86,
-      "mean_abs_minutes_component": 2.31,
-      "mean_abs_rate_component": 4.7,
-      "minutes_dominant_losses": 41,
-      "rate_dominant_losses": 107
+      "n": 338,
+      "wins": 169,
+      "losses": 169,
+      "roi_pct": -2.82,
+      "average_losing_margin": 4.72,
+      "large_losses_over_5": 71,
+      "mean_absolute_minutes_error": 4.77,
+      "mean_abs_minutes_component": 2.25,
+      "mean_abs_rate_component": 4.49,
+      "minutes_dominant_losses": 49,
+      "rate_dominant_losses": 120
     },
     "REB": {
-      "n": 173,
-      "wins": 98,
-      "losses": 74,
-      "roi_pct": 4.41,
-      "average_losing_margin": 2.51,
+      "n": 188,
+      "wins": 106,
+      "losses": 81,
+      "roi_pct": 4.59,
+      "average_losing_margin": 2.48,
       "large_losses_over_5": 6,
-      "mean_absolute_minutes_error": 4.62,
-      "mean_abs_minutes_component": 0.95,
-      "mean_abs_rate_component": 2.1,
+      "mean_absolute_minutes_error": 4.65,
+      "mean_abs_minutes_component": 0.97,
+      "mean_abs_rate_component": 2.15,
       "minutes_dominant_losses": 13,
-      "rate_dominant_losses": 61
+      "rate_dominant_losses": 68
     },
     "AST": {
-      "n": 130,
-      "wins": 68,
-      "losses": 59,
-      "roi_pct": -3.21,
-      "average_losing_margin": 1.47,
+      "n": 134,
+      "wins": 70,
+      "losses": 61,
+      "roi_pct": -3.11,
+      "average_losing_margin": 1.52,
       "large_losses_over_5": 0,
-      "mean_absolute_minutes_error": 4.13,
-      "mean_abs_minutes_component": 0.61,
-      "mean_abs_rate_component": 1.7,
-      "minutes_dominant_losses": 5,
-      "rate_dominant_losses": 54
+      "mean_absolute_minutes_error": 4.18,
+      "mean_abs_minutes_component": 0.62,
+      "mean_abs_rate_component": 1.71,
+      "minutes_dominant_losses": 6,
+      "rate_dominant_losses": 55
     },
     "3PM": {
-      "n": 57,
-      "wins": 27,
-      "losses": 30,
-      "roi_pct": -20.96,
-      "average_losing_margin": 0.9,
+      "n": 62,
+      "wins": 30,
+      "losses": 32,
+      "roi_pct": -17.66,
+      "average_losing_margin": 0.92,
       "large_losses_over_5": 0,
-      "mean_absolute_minutes_error": 4.42,
-      "mean_abs_minutes_component": 0.32,
-      "mean_abs_rate_component": 1.24,
+      "mean_absolute_minutes_error": 4.46,
+      "mean_abs_minutes_component": 0.33,
+      "mean_abs_rate_component": 1.25,
       "minutes_dominant_losses": 2,
-      "rate_dominant_losses": 28
+      "rate_dominant_losses": 30
     },
     "PRA": {
-      "n": 242,
-      "wins": 130,
-      "losses": 111,
-      "roi_pct": 3.96,
-      "average_losing_margin": 6.51,
-      "large_losses_over_5": 60,
-      "mean_absolute_minutes_error": 4.85,
-      "mean_abs_minutes_component": 3.66,
-      "mean_abs_rate_component": 5.61,
-      "minutes_dominant_losses": 35,
-      "rate_dominant_losses": 76
+      "n": 277,
+      "wins": 152,
+      "losses": 124,
+      "roi_pct": 6.71,
+      "average_losing_margin": 6.37,
+      "large_losses_over_5": 65,
+      "mean_absolute_minutes_error": 4.77,
+      "mean_abs_minutes_component": 3.61,
+      "mean_abs_rate_component": 5.43,
+      "minutes_dominant_losses": 41,
+      "rate_dominant_losses": 83
     }
   },
   "by_cause": {
     "minutes_dominant": {
-      "n": 254,
-      "wins": 154,
-      "losses": 96,
-      "roi_pct": 15.85,
-      "average_losing_margin": 4.02,
-      "large_losses_over_5": 30,
-      "mean_absolute_minutes_error": 6.93,
-      "mean_abs_minutes_component": 3.43,
-      "mean_abs_rate_component": 1.76,
-      "minutes_dominant_losses": 96,
+      "n": 287,
+      "wins": 172,
+      "losses": 111,
+      "roi_pct": 15.07,
+      "average_losing_margin": 4.0,
+      "large_losses_over_5": 34,
+      "mean_absolute_minutes_error": 6.92,
+      "mean_abs_minutes_component": 3.49,
+      "mean_abs_rate_component": 1.73,
+      "minutes_dominant_losses": 111,
       "rate_dominant_losses": 0
     },
     "production_rate_dominant": {
-      "n": 636,
-      "wins": 309,
-      "losses": 326,
-      "roi_pct": -8.91,
-      "average_losing_margin": 4.16,
-      "large_losses_over_5": 100,
-      "mean_absolute_minutes_error": 3.78,
-      "mean_abs_minutes_component": 1.48,
-      "mean_abs_rate_component": 4.59,
+      "n": 712,
+      "wins": 355,
+      "losses": 356,
+      "roi_pct": -5.72,
+      "average_losing_margin": 4.12,
+      "large_losses_over_5": 108,
+      "mean_absolute_minutes_error": 3.74,
+      "mean_abs_minutes_component": 1.47,
+      "mean_abs_rate_component": 4.54,
       "minutes_dominant_losses": 0,
-      "rate_dominant_losses": 326
+      "rate_dominant_losses": 356
     }
   },
   "points_and_pra_large_losses": {
     "PTS": {
-      "n": 64,
-      "minutes_dominant": 13,
-      "rate_dominant": 51
+      "n": 71,
+      "minutes_dominant": 15,
+      "rate_dominant": 56
     },
     "PRA": {
-      "n": 60,
-      "minutes_dominant": 15,
-      "rate_dominant": 45
+      "n": 65,
+      "minutes_dominant": 17,
+      "rate_dominant": 48
     }
   },
   "largest_losses": [
@@ -490,7 +491,7 @@
       "dominant_cause": "production_rate_dominant"
     }
   ],
-  "decision": "INSUFFICIENT_INDEPENDENT_DATES",
+  "decision": "REQUIRES_CHRONOLOGICAL_HOLDOUT",
   "limitations": [
     "This decomposes a separate historical minutes-times-rate proxy, not the production model projection.",
     "Actual game minutes and rates are postgame diagnostic facts only, never pregame selection inputs.",
