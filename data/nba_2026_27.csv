@@ -9353,3 +9353,305 @@ Game ID,Date,Player,Team,PTS,REB,AST,3PM,MIN
 401910116,20261215,Scoot Henderson,Portland Trail Blazers,11,4,2,2,29
 401910116,20261215,Chris Youngblood,Portland Trail Blazers,3,0,1,1,1
 401910116,20261215,Sidy Cissoko,Portland Trail Blazers,9,5,0,1,24
+401910117,20261216,Anthony Davis,Washington Wizards,31,19,3,1,38
+401910117,20261216,AJ Dybantsa,Washington Wizards,19,5,4,1,32
+401910117,20261216,Kyshawn George,Washington Wizards,9,2,1,0,29
+401910117,20261216,Alex Sarr,Washington Wizards,5,8,1,0,18
+401910117,20261216,Trae Young,Washington Wizards,17,2,12,0,36
+401910117,20261216,Khris Middleton,Washington Wizards,3,0,1,1,13
+401910117,20261216,John Ukomadu,Washington Wizards,0,0,0,0,0
+401910117,20261216,Bub Carrington,Washington Wizards,9,4,1,3,14
+401910117,20261216,Bilal Coulibaly,Washington Wizards,6,3,1,0,24
+401910117,20261216,Will Riley,Washington Wizards,15,1,0,1,28
+401910117,20261216,Tre Johnson,Washington Wizards,0,0,0,0,6
+401910117,20261216,Jayson Tatum,Boston Celtics,36,7,6,4,40
+401910117,20261216,Sam Hauser,Boston Celtics,13,4,1,3,34
+401910117,20261216,Neemias Queta,Boston Celtics,18,11,6,0,28
+401910117,20261216,Devin Carter,Boston Celtics,0,2,0,0,6
+401910117,20261216,Jordan Walsh,Boston Celtics,12,4,0,2,25
+401910117,20261216,Mitchell Robinson,Boston Celtics,9,5,2,0,20
+401910117,20261216,Mike Conley,Boston Celtics,12,4,8,0,28
+401910117,20261216,Ron Harper Jr.,Boston Celtics,5,1,2,1,17
+401910117,20261216,Baylor Scheierman,Boston Celtics,14,7,2,2,30
+401910117,20261216,Hugo Gonzalez,Boston Celtics,0,2,0,0,11
+401910118,20261216,Brandon Ingram,LA Clippers,12,4,1,1,26
+401910118,20261216,Derrick Jones Jr.,LA Clippers,8,3,0,0,20
+401910118,20261216,Rui Hachimura,LA Clippers,6,6,0,2,19
+401910118,20261216,Brook Lopez,LA Clippers,7,3,0,1,22
+401910118,20261216,Darius Garland,LA Clippers,10,1,6,2,23
+401910118,20261216,Isaiah Jackson,LA Clippers,4,7,3,0,17
+401910118,20261216,Baba Miller,LA Clippers,4,2,1,0,16
+401910118,20261216,Nick Martinelli,LA Clippers,0,1,0,0,3
+401910118,20261216,Kris Dunn,LA Clippers,0,2,3,0,16
+401910118,20261216,Max Strus,LA Clippers,3,3,0,1,20
+401910118,20261216,Kobe Sanders,LA Clippers,9,3,2,3,24
+401910118,20261216,Gradey Dick,LA Clippers,9,2,0,1,9
+401910118,20261216,Keaton Wagler,LA Clippers,14,3,2,1,26
+401910118,20261216,Moussa Diabate,Charlotte Hornets,10,10,0,0,25
+401910118,20261216,Brandon Miller,Charlotte Hornets,23,13,6,1,32
+401910118,20261216,Naz Reid,Charlotte Hornets,7,6,3,1,32
+401910118,20261216,Grayson Allen,Charlotte Hornets,7,3,5,1,28
+401910118,20261216,Coby White,Charlotte Hornets,21,5,2,3,28
+401910118,20261216,Grant Williams,Charlotte Hornets,6,2,1,2,20
+401910118,20261216,Tidjane Salaun,Charlotte Hornets,9,5,0,3,14
+401910118,20261216,Ryan Kalkbrenner,Charlotte Hornets,7,10,0,0,21
+401910118,20261216,Dennis Schroder,Charlotte Hornets,5,2,2,0,18
+401910118,20261216,Sion James,Charlotte Hornets,0,0,0,0,3
+401910118,20261216,Christian Anderson,Charlotte Hornets,14,2,1,4,19
+401910119,20261216,Dillon Brooks,Phoenix Suns,28,3,1,2,33
+401910119,20261216,Miles Bridges,Phoenix Suns,12,5,3,3,25
+401910119,20261216,Khaman Maluach,Phoenix Suns,15,7,0,0,21
+401910119,20261216,Devin Booker,Phoenix Suns,40,4,4,2,36
+401910119,20261216,Dejounte Murray,Phoenix Suns,7,4,1,1,25
+401910119,20261216,Oso Ighodaro,Phoenix Suns,4,4,5,0,25
+401910119,20261216,Ryan Dunn,Phoenix Suns,2,4,2,0,16
+401910119,20261216,Rasheer Fleming,Phoenix Suns,0,0,0,0,2
+401910119,20261216,Duop Reath,Phoenix Suns,0,0,0,0,2
+401910119,20261216,Jordan Goodwin,Phoenix Suns,6,8,7,2,30
+401910119,20261216,Jamaree Bouyea,Phoenix Suns,6,5,4,0,23
+401910119,20261216,Pat Spencer,Phoenix Suns,0,1,0,0,2
+401910119,20261216,Duncan Robinson,Detroit Pistons,17,3,4,3,30
+401910119,20261216,John Collins,Detroit Pistons,15,5,2,3,30
+401910119,20261216,Jalen Duren,Detroit Pistons,11,6,3,2,17
+401910119,20261216,Ausar Thompson,Detroit Pistons,12,11,5,0,28
+401910119,20261216,Daniss Jenkins,Detroit Pistons,14,5,5,2,31
+401910119,20261216,Tolu Smith,Detroit Pistons,0,6,1,0,16
+401910119,20261216,Ronald Holland II,Detroit Pistons,11,3,2,1,21
+401910119,20261216,Kevin Huerter,Detroit Pistons,10,3,3,1,22
+401910119,20261216,Elijah Harkless,Detroit Pistons,0,0,0,0,2
+401910119,20261216,Chaz Lanier,Detroit Pistons,14,1,3,4,23
+401910119,20261216,Ebuka Okorie,Detroit Pistons,4,0,2,0,19
+401910120,20261216,Draymond Green,Golden State Warriors,0,2,5,0,25
+401910120,20261216,Gui Santos,Golden State Warriors,16,2,2,2,25
+401910120,20261216,Yaxel Lendeborg,Golden State Warriors,15,5,4,1,29
+401910120,20261216,Charles Bassey,Golden State Warriors,4,6,2,0,19
+401910120,20261216,Brandin Podziemski,Golden State Warriors,26,4,4,2,31
+401910120,20261216,Georges Niang,Golden State Warriors,2,3,0,0,14
+401910120,20261216,Graham Ike,Golden State Warriors,1,1,2,0,6
+401910120,20261216,Malevy Leons,Golden State Warriors,6,0,1,1,7
+401910120,20261216,Al Horford,Golden State Warriors,5,0,1,1,15
+401910120,20261216,Gary Payton II,Golden State Warriors,4,4,1,0,17
+401910120,20261216,Brandon Williams,Golden State Warriors,11,3,1,1,17
+401910120,20261216,LJ Cryer,Golden State Warriors,10,4,0,2,15
+401910120,20261216,Will Richard,Golden State Warriors,6,3,0,0,21
+401910120,20261216,Pascal Siakam,Indiana Pacers,14,2,2,1,23
+401910120,20261216,Ivica Zubac,Indiana Pacers,7,8,2,0,24
+401910120,20261216,Andrew Nembhard,Indiana Pacers,8,2,6,0,29
+401910120,20261216,Aaron Nesmith,Indiana Pacers,13,1,2,3,23
+401910120,20261216,Tyrese Haliburton,Indiana Pacers,13,2,7,2,19
+401910120,20261216,Larry Nance Jr.,Indiana Pacers,2,1,1,0,10
+401910120,20261216,Obi Toppin,Indiana Pacers,15,4,2,3,24
+401910120,20261216,Jalen Slawson,Indiana Pacers,5,7,4,1,21
+401910120,20261216,Jarace Walker,Indiana Pacers,6,2,2,0,10
+401910120,20261216,Jay Huff,Indiana Pacers,5,3,0,0,10
+401910120,20261216,T.J. McConnell,Indiana Pacers,8,3,7,0,16
+401910120,20261216,Kelly Oubre Jr.,Indiana Pacers,33,2,1,8,30
+401910121,20261216,Jarrett Allen,Cleveland Cavaliers,14,7,3,0,28
+401910121,20261216,Evan Mobley,Cleveland Cavaliers,24,12,2,3,35
+401910121,20261216,James Harden,Cleveland Cavaliers,26,4,7,4,33
+401910121,20261216,Donovan Mitchell,Cleveland Cavaliers,18,3,7,3,34
+401910121,20261216,Sam Merrill,Cleveland Cavaliers,12,3,2,4,30
+401910121,20261216,Mario Hezonja,Cleveland Cavaliers,3,0,0,0,3
+401910121,20261216,Thomas Bryant,Cleveland Cavaliers,5,2,2,1,15
+401910121,20261216,Norchad Omier,Cleveland Cavaliers,2,0,1,0,3
+401910121,20261216,Peyton Watson,Cleveland Cavaliers,7,4,1,1,18
+401910121,20261216,Jaylon Tyson,Cleveland Cavaliers,0,0,0,0,3
+401910121,20261216,Craig Porter Jr.,Cleveland Cavaliers,11,3,3,1,17
+401910121,20261216,Tyrese Proctor,Cleveland Cavaliers,0,2,0,0,3
+401910121,20261216,Meleek Thomas,Cleveland Cavaliers,8,2,0,2,18
+401910121,20261216,Tristan da Silva,Orlando Magic,7,1,0,1,25
+401910121,20261216,Wendell Carter Jr.,Orlando Magic,11,8,0,3,21
+401910121,20261216,Goga Bitadze,Orlando Magic,9,9,0,0,32
+401910121,20261216,Desmond Bane,Orlando Magic,22,3,3,7,31
+401910121,20261216,Jalen Suggs,Orlando Magic,11,3,7,1,26
+401910121,20261216,Jamal Cain,Orlando Magic,1,0,0,0,7
+401910121,20261216,Nikola Vucevic,Orlando Magic,13,6,2,1,12
+401910121,20261216,Colin Castleton,Orlando Magic,3,1,0,0,3
+401910121,20261216,Jevon Carter,Orlando Magic,9,0,3,2,19
+401910121,20261216,Kevin Porter Jr.,Orlando Magic,15,4,6,2,21
+401910121,20261216,Alex Morales,Orlando Magic,0,0,1,0,4
+401910121,20261216,Anthony Black,Orlando Magic,7,3,1,0,31
+401910121,20261216,Jase Richardson,Orlando Magic,4,2,2,0,8
+401910122,20261216,Caleb Martin,Dallas Mavericks,11,4,2,2,36
+401910122,20261216,Daniel Gafford,Dallas Mavericks,9,7,3,0,30
+401910122,20261216,Morez Johnson Jr.,Dallas Mavericks,12,9,1,0,30
+401910122,20261216,Cooper Flagg,Dallas Mavericks,35,7,13,1,41
+401910122,20261216,Kyrie Irving,Dallas Mavericks,5,2,4,1,20
+401910122,20261216,Naji Marshall,Dallas Mavericks,24,0,1,3,29
+401910122,20261216,Santi Aldama,Dallas Mavericks,10,1,0,1,15
+401910122,20261216,Zaccharie Risacher,Dallas Mavericks,13,3,1,1,26
+401910122,20261216,Max Christie,Dallas Mavericks,0,1,0,0,4
+401910122,20261216,Walter Clayton Jr.,Dallas Mavericks,5,0,2,1,9
+401910122,20261216,Julius Randle,Brooklyn Nets,28,5,3,2,35
+401910122,20261216,Trey Murphy III,Brooklyn Nets,19,5,3,4,33
+401910122,20261216,Danny Wolf,Brooklyn Nets,10,4,2,2,32
+401910122,20261216,Day'Ron Sharpe,Brooklyn Nets,9,11,6,0,34
+401910122,20261216,Mikel Brown Jr.,Brooklyn Nets,21,2,1,5,31
+401910122,20261216,Grant Nelson,Brooklyn Nets,2,6,4,0,14
+401910122,20261216,Noah Clowney,Brooklyn Nets,3,3,0,1,19
+401910122,20261216,Chaney Johnson,Brooklyn Nets,0,0,0,0,0
+401910122,20261216,Jordan Poole,Brooklyn Nets,8,2,0,2,16
+401910122,20261216,Keon Ellis,Brooklyn Nets,2,0,0,0,4
+401910122,20261216,Egor Demin,Brooklyn Nets,16,0,2,4,21
+401910123,20261216,Julian Champagnie,San Antonio Spurs,6,7,2,2,31
+401910123,20261216,Victor Wembanyama,San Antonio Spurs,26,16,3,2,27
+401910123,20261216,Devin Vassell,San Antonio Spurs,13,2,3,2,27
+401910123,20261216,Stephon Castle,San Antonio Spurs,21,2,8,0,28
+401910123,20261216,Dylan Harper,San Antonio Spurs,17,4,7,1,32
+401910123,20261216,Harrison Barnes,San Antonio Spurs,0,0,0,0,14
+401910123,20261216,David Jones Garcia,San Antonio Spurs,0,1,0,0,2
+401910123,20261216,Carter Bryant,San Antonio Spurs,10,2,0,2,28
+401910123,20261216,Maliq Brown,San Antonio Spurs,0,1,0,0,2
+401910123,20261216,Tarris Reed Jr.,San Antonio Spurs,6,8,0,0,20
+401910123,20261216,Jordan McLaughlin,San Antonio Spurs,4,6,2,0,17
+401910123,20261216,Ja'Kobi Gillespie,San Antonio Spurs,3,0,0,1,11
+401910123,20261216,RJ Barrett,Toronto Raptors,17,4,2,2,33
+401910123,20261216,Scottie Barnes,Toronto Raptors,15,4,3,0,27
+401910123,20261216,Allen Graves,Toronto Raptors,4,7,0,0,32
+401910123,20261216,Jakob Poeltl,Toronto Raptors,24,4,1,0,30
+401910123,20261216,Immanuel Quickley,Toronto Raptors,9,5,6,1,28
+401910123,20261216,Kyle Anderson,Toronto Raptors,0,1,0,0,2
+401910123,20261216,Nate Bittle,Toronto Raptors,0,3,1,0,7
+401910123,20261216,Malachi Smith,Toronto Raptors,6,1,0,1,13
+401910123,20261216,Jamal Shead,Toronto Raptors,3,3,8,0,20
+401910123,20261216,Ja'Kobe Walter,Toronto Raptors,12,2,4,3,32
+401910123,20261216,Alijah Martin,Toronto Raptors,3,4,0,0,16
+401910124,20261216,Lauri Markkanen,Utah Jazz,11,6,2,3,26
+401910124,20261216,Jusuf Nurkic,Utah Jazz,6,5,2,0,22
+401910124,20261216,Svi Mykhailiuk,Utah Jazz,3,1,2,1,21
+401910124,20261216,Keyonte George,Utah Jazz,17,2,2,4,28
+401910124,20261216,Ace Bailey,Utah Jazz,14,1,1,1,30
+401910124,20261216,Jaren Jackson Jr.,Utah Jazz,12,1,1,1,16
+401910124,20261216,Kyle Filipowski,Utah Jazz,1,0,0,0,7
+401910124,20261216,Brice Sensabaugh,Utah Jazz,13,13,0,1,25
+401910124,20261216,Mo Bamba,Utah Jazz,0,0,0,0,6
+401910124,20261216,Jaxson Hayes,Utah Jazz,2,2,1,0,16
+401910124,20261216,Josh Okogie,Utah Jazz,5,2,0,1,11
+401910124,20261216,Cam Thomas,Utah Jazz,7,2,7,0,16
+401910124,20261216,Isaiah Collier,Utah Jazz,5,1,4,0,16
+401910124,20261216,Jalen Smith,Chicago Bulls,12,8,4,2,24
+401910124,20261216,Isaac Okoro,Chicago Bulls,15,2,1,2,26
+401910124,20261216,Matas Buzelis,Chicago Bulls,19,3,4,3,28
+401910124,20261216,Norman Powell,Chicago Bulls,14,2,2,2,25
+401910124,20261216,Josh Giddey,Chicago Bulls,9,10,6,1,26
+401910124,20261216,Zach Collins,Chicago Bulls,2,5,0,0,6
+401910124,20261216,Drew Peterson,Chicago Bulls,2,2,0,0,5
+401910124,20261216,Patrick Williams,Chicago Bulls,11,3,0,2,21
+401910124,20261216,Leonard Miller,Chicago Bulls,7,3,0,0,7
+401910124,20261216,Noa Essengue,Chicago Bulls,3,1,0,0,8
+401910124,20261216,Nic Claxton,Chicago Bulls,6,5,1,0,18
+401910124,20261216,Buddy Hield,Chicago Bulls,16,5,3,4,16
+401910124,20261216,Tre Jones,Chicago Bulls,13,0,11,0,17
+401910124,20261216,Dailyn Swain,Chicago Bulls,2,3,5,0,13
+401910125,20261216,Giannis Antetokounmpo,Miami Heat,12,20,3,0,34
+401910125,20261216,Bam Adebayo,Miami Heat,30,5,1,2,38
+401910125,20261216,Klay Thompson,Miami Heat,11,2,2,3,22
+401910125,20261216,Davion Mitchell,Miami Heat,16,6,10,1,37
+401910125,20261216,Pelle Larsson,Miami Heat,8,4,5,2,30
+401910125,20261216,Andrew Wiggins,Miami Heat,3,2,0,1,16
+401910125,20261216,Bobby Portis,Miami Heat,6,4,1,2,16
+401910125,20261216,Nikola Jovic,Miami Heat,6,0,1,2,9
+401910125,20261216,Dru Smith,Miami Heat,0,1,4,0,10
+401910125,20261216,Ryan Conwell,Miami Heat,14,0,1,4,27
+401910125,20261216,Kris Murray,Memphis Grizzlies,7,6,2,1,31
+401910125,20261216,Cedric Coward,Memphis Grizzlies,27,10,4,2,33
+401910125,20261216,Jaylen Wells,Memphis Grizzlies,11,5,2,2,24
+401910125,20261216,Zach Edey,Memphis Grizzlies,6,6,0,0,26
+401910125,20261216,Cam Spencer,Memphis Grizzlies,20,4,11,3,32
+401910125,20261216,Jerami Grant,Memphis Grizzlies,11,0,3,1,21
+401910125,20261216,Taylor Hendricks,Memphis Grizzlies,2,2,0,0,12
+401910125,20261216,Isaiah Stewart,Memphis Grizzlies,11,5,0,2,20
+401910125,20261216,Scotty Pippen Jr.,Memphis Grizzlies,3,4,2,1,12
+401910125,20261216,Jahmai Mashack,Memphis Grizzlies,4,2,1,0,12
+401910125,20261216,Javon Small,Memphis Grizzlies,11,1,6,3,17
+401910126,20261216,OG Anunoby,New York Knicks,20,10,2,2,34
+401910126,20261216,Karl-Anthony Towns,New York Knicks,16,11,4,1,36
+401910126,20261216,Josh Hart,New York Knicks,18,4,2,5,35
+401910126,20261216,Mikal Bridges,New York Knicks,5,1,3,1,32
+401910126,20261216,Jalen Brunson,New York Knicks,25,1,12,1,39
+401910126,20261216,Tyler Nickel,New York Knicks,0,0,0,0,1
+401910126,20261216,Dalton Knecht,New York Knicks,7,1,0,1,12
+401910126,20261216,James Wiseman,New York Knicks,4,6,0,0,12
+401910126,20261216,Landry Shamet,New York Knicks,17,3,1,4,29
+401910126,20261216,Jose Alvarado,New York Knicks,0,0,0,0,1
+401910126,20261216,Tyler Kolek,New York Knicks,2,0,3,0,9
+401910126,20261216,Michael Porter Jr.,New Orleans Pelicans,15,5,1,3,31
+401910126,20261216,Zion Williamson,New Orleans Pelicans,28,5,2,0,36
+401910126,20261216,Yves Missi,New Orleans Pelicans,4,1,0,0,20
+401910126,20261216,Jalen Green,New Orleans Pelicans,18,2,6,3,29
+401910126,20261216,Jeremiah Fears,New Orleans Pelicans,12,5,5,1,29
+401910126,20261216,Herbert Jones,New Orleans Pelicans,9,3,0,1,29
+401910126,20261216,Saddiq Bey,New Orleans Pelicans,15,5,1,2,24
+401910126,20261216,Trendon Watford,New Orleans Pelicans,6,3,1,2,15
+401910126,20261216,Derik Queen,New Orleans Pelicans,6,5,1,0,18
+401910126,20261216,Bryce McGowens,New Orleans Pelicans,0,1,2,0,7
+401910127,20261216,Domantas Sabonis,Sacramento Kings,12,10,2,0,21
+401910127,20261216,De'Andre Hunter,Sacramento Kings,14,7,1,4,33
+401910127,20261216,Keegan Murray,Sacramento Kings,0,0,0,0,12
+401910127,20261216,Zach LaVine,Sacramento Kings,14,3,2,4,29
+401910127,20261216,Darius Acuff Jr.,Sacramento Kings,10,3,7,0,34
+401910127,20261216,Leaky Black,Sacramento Kings,0,1,1,0,3
+401910127,20261216,Precious Achiuwa,Sacramento Kings,12,8,1,0,17
+401910127,20261216,Alex Karaban,Sacramento Kings,0,1,0,0,3
+401910127,20261216,Dylan Cardwell,Sacramento Kings,0,1,0,0,4
+401910127,20261216,Maxime Raynaud,Sacramento Kings,10,9,0,0,23
+401910127,20261216,Gabe Vincent,Sacramento Kings,8,0,2,1,16
+401910127,20261216,Malik Monk,Sacramento Kings,12,2,2,1,19
+401910127,20261216,Daeqwon Plowden,Sacramento Kings,3,0,1,1,7
+401910127,20261216,Emanuel Sharp,Sacramento Kings,7,1,1,1,19
+401910127,20261216,Aday Mara,Oklahoma City Thunder,21,8,2,0,31
+401910127,20261216,Alex Caruso,Oklahoma City Thunder,4,3,1,0,8
+401910127,20261216,Shai Gilgeous-Alexander,Oklahoma City Thunder,27,5,5,2,30
+401910127,20261216,Jared McCain,Oklahoma City Thunder,16,1,1,2,29
+401910127,20261216,Ajay Mitchell,Oklahoma City Thunder,16,3,5,1,26
+401910127,20261216,Jaylin Williams,Oklahoma City Thunder,0,8,2,0,21
+401910127,20261216,Brooks Barnhizer,Oklahoma City Thunder,0,1,0,0,3
+401910127,20261216,Kenrich Williams,Oklahoma City Thunder,6,3,3,0,29
+401910127,20261216,Nique Clifford,Oklahoma City Thunder,11,7,1,1,23
+401910127,20261216,Josh Dix,Oklahoma City Thunder,0,0,0,0,3
+401910127,20261216,Nikola Topic,Oklahoma City Thunder,6,3,2,0,14
+401910127,20261216,Bennett Stirtz,Oklahoma City Thunder,6,3,4,2,24
+401910128,20261216,Pete Nance,Milwaukee Bucks,7,5,0,2,30
+401910128,20261216,Kel'el Ware,Milwaukee Bucks,7,9,3,0,28
+401910128,20261216,Caris LeVert,Milwaukee Bucks,5,3,1,0,21
+401910128,20261216,Tyler Herro,Milwaukee Bucks,15,2,1,3,28
+401910128,20261216,Ryan Rollins,Milwaukee Bucks,16,3,4,1,23
+401910128,20261216,Ousmane Dieng,Milwaukee Bucks,12,5,4,2,27
+401910128,20261216,Jericho Sims,Milwaukee Bucks,4,7,3,0,21
+401910128,20261216,Gary Trent Jr.,Milwaukee Bucks,12,0,2,3,12
+401910128,20261216,Cormac Ryan,Milwaukee Bucks,7,0,0,2,7
+401910128,20261216,AJ Green,Milwaukee Bucks,8,5,1,2,16
+401910128,20261216,Brayden Burries,Milwaukee Bucks,18,3,6,1,27
+401910128,20261216,Kevin Durant,Houston Rockets,21,1,3,0,30
+401910128,20261216,Jabari Smith Jr.,Houston Rockets,14,10,2,0,24
+401910128,20261216,Alperen Sengun,Houston Rockets,15,6,5,0,26
+401910128,20261216,Fred VanVleet,Houston Rockets,11,3,5,3,24
+401910128,20261216,Amen Thompson,Houston Rockets,10,4,5,1,21
+401910128,20261216,Jae'Sean Tate,Houston Rockets,0,1,0,0,6
+401910128,20261216,Tari Eason,Houston Rockets,15,5,3,1,20
+401910128,20261216,Isaiah Crawford,Houston Rockets,0,1,0,0,9
+401910128,20261216,Steven Adams,Houston Rockets,2,5,1,0,9
+401910128,20261216,Clint Capela,Houston Rockets,4,6,0,0,14
+401910128,20261216,Marcus Smart,Houston Rockets,7,1,5,2,19
+401910128,20261216,Bogdan Bogdanovic,Houston Rockets,0,0,0,0,10
+401910128,20261216,Reed Sheppard,Houston Rockets,13,3,4,2,21
+401910128,20261216,Bruce Thornton,Houston Rockets,10,0,0,1,9
+401910129,20261216,Jake LaRavia,Los Angeles Lakers,6,4,4,0,28
+401910129,20261216,Walker Kessler,Los Angeles Lakers,7,12,4,0,34
+401910129,20261216,Matisse Thybulle,Los Angeles Lakers,0,4,2,0,25
+401910129,20261216,Luka Doncic,Los Angeles Lakers,42,4,4,8,35
+401910129,20261216,Austin Reaves,Los Angeles Lakers,35,10,4,5,39
+401910129,20261216,Sandro Mamukelashvili,Los Angeles Lakers,4,0,3,0,17
+401910129,20261216,Ziaire Williams,Los Angeles Lakers,3,3,0,1,13
+401910129,20261216,Adou Thiero,Los Angeles Lakers,4,1,0,0,8
+401910129,20261216,Collin Sexton,Los Angeles Lakers,6,1,1,0,11
+401910129,20261216,Quentin Grimes,Los Angeles Lakers,14,4,1,3,32
+401910129,20261216,Jaden McDaniels,Minnesota Timberwolves,15,5,4,1,39
+401910129,20261216,Jonathan Kuminga,Minnesota Timberwolves,18,5,2,3,34
+401910129,20261216,Rudy Gobert,Minnesota Timberwolves,5,5,3,0,18
+401910129,20261216,Ayo Dosunmu,Minnesota Timberwolves,28,10,3,1,42
+401910129,20261216,LaMelo Ball,Minnesota Timberwolves,22,5,17,5,39
+401910129,20261216,Trey Lyles,Minnesota Timberwolves,21,7,2,4,26
+401910129,20261216,Johni Broome,Minnesota Timberwolves,2,3,0,0,5
+401910129,20261216,Jaylen Clark,Minnesota Timberwolves,5,0,3,1,17
+401910129,20261216,Zyon Pullin,Minnesota Timberwolves,2,2,2,0,18
