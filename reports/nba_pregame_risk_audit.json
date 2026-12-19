@@ -14,29 +14,29 @@
     "20261205",
     "20261216"
   ],
-  "eligible": 1206,
+  "eligible": 1207,
   "excluded": {
     "identity_review": 36,
-    "pending": 33,
+    "pending": 32,
     "duplicate_same_line": 53
   },
   "overall": {
-    "n": 1206,
+    "n": 1207,
     "wins": 619,
-    "losses": 582,
-    "win_rate_pct": 51.54,
-    "flat_roi_pct": -2.22,
-    "avg_loss_margin": 4.07,
+    "losses": 583,
+    "win_rate_pct": 51.5,
+    "flat_roi_pct": -2.3,
+    "avg_loss_margin": 4.06,
     "losses_more_than_5": 177
   },
   "by_market": {
     "PTS": {
-      "n": 410,
+      "n": 411,
       "wins": 198,
-      "losses": 212,
-      "win_rate_pct": 48.29,
-      "flat_roi_pct": -6.05,
-      "avg_loss_margin": 4.69,
+      "losses": 213,
+      "win_rate_pct": 48.18,
+      "flat_roi_pct": -6.28,
+      "avg_loss_margin": 4.68,
       "losses_more_than_5": 86
     },
     "PRA": {
@@ -87,12 +87,12 @@
       "losses_more_than_5": 8
     },
     "recent_minutes_increase_at_least_4": {
-      "n": 182,
+      "n": 183,
       "wins": 106,
-      "losses": 76,
-      "win_rate_pct": 58.24,
-      "flat_roi_pct": 10.41,
-      "avg_loss_margin": 4.34,
+      "losses": 77,
+      "win_rate_pct": 57.92,
+      "flat_roi_pct": 9.81,
+      "avg_loss_margin": 4.32,
       "losses_more_than_5": 24
     },
     "stable_recent_minutes": {
@@ -114,11 +114,11 @@
       "losses_more_than_5": 23
     },
     "stable_minutes_std_below_7": {
-      "n": 1030,
+      "n": 1031,
       "wins": 515,
-      "losses": 510,
-      "win_rate_pct": 50.24,
-      "flat_roi_pct": -4.45,
+      "losses": 511,
+      "win_rate_pct": 50.19,
+      "flat_roi_pct": -4.55,
       "avg_loss_margin": 4.09,
       "losses_more_than_5": 154
     },
@@ -132,11 +132,11 @@
       "losses_more_than_5": 12
     },
     "projected_minutes_22_plus": {
-      "n": 1017,
+      "n": 1018,
       "wins": 509,
-      "losses": 503,
-      "win_rate_pct": 50.3,
-      "flat_roi_pct": -4.48,
+      "losses": 504,
+      "win_rate_pct": 50.25,
+      "flat_roi_pct": -4.57,
       "avg_loss_margin": 4.27,
       "losses_more_than_5": 165
     }
@@ -162,11 +162,11 @@
         "losses_more_than_5": 8
       },
       "other": {
-        "n": 324,
+        "n": 325,
         "wins": 155,
-        "losses": 169,
-        "win_rate_pct": 47.84,
-        "flat_roi_pct": -6.69,
+        "losses": 170,
+        "win_rate_pct": 47.69,
+        "flat_roi_pct": -6.98,
         "avg_loss_margin": 4.96,
         "losses_more_than_5": 74
       }
