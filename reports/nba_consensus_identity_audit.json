@@ -1,8 +1,8 @@
 {
   "audit": "capture_identity_research_v1",
-  "total": 843,
+  "total": 888,
   "counts": {
-    "verified_from_available_logs": 843
+    "verified_from_available_logs": 888
   },
   "limitations": [
     "Verified means only consistency with available prior-season logs, not independently verified scheduled event or pregame eligibility.",
@@ -7596,6 +7596,411 @@
       "status": "verified_from_available_logs",
       "issues": [],
       "latest_prior_team": "phoenixsuns"
+    },
+    {
+      "id": "20261220|994067|baylorscheierman|PRA|OVER|11.5",
+      "player": "Baylor Scheierman",
+      "game": "Detroit Pistons @ Boston Celtics",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "bostonceltics"
+    },
+    {
+      "id": "20261220|991645|svimykhailiuk|PRA|OVER|10.5",
+      "player": "Svi Mykhailiuk",
+      "game": "Utah Jazz @ Cleveland Cavaliers",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "utahjazz"
+    },
+    {
+      "id": "20261220|991645|jarenjackson|PRA|OVER|16.5",
+      "player": "Jaren Jackson Jr.",
+      "game": "Utah Jazz @ Cleveland Cavaliers",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "utahjazz"
+    },
+    {
+      "id": "20261220|991645|jaxsonhayes|PRA|OVER|13.5",
+      "player": "Jaxson Hayes",
+      "game": "Utah Jazz @ Cleveland Cavaliers",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "utahjazz"
+    },
+    {
+      "id": "20261220|994067|jaysontatum|AST|OVER|6.0",
+      "player": "Jayson Tatum",
+      "game": "Detroit Pistons @ Boston Celtics",
+      "market": "AST",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "bostonceltics"
+    },
+    {
+      "id": "20261220|994066|isaiahhartenstein|AST|UNDER|4.0",
+      "player": "Isaiah Hartenstein",
+      "game": "Oklahoma City Thunder @ Atlanta Hawks",
+      "market": "AST",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "oklahomacitythunder"
+    },
+    {
+      "id": "20261220|994055|ryandunn|PRA|UNDER|12.5",
+      "player": "Ryan Dunn",
+      "game": "Phoenix Suns @ Memphis Grizzlies",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "phoenixsuns"
+    },
+    {
+      "id": "20261220|991646|julianchampagnie|PRA|UNDER|18.5",
+      "player": "Julian Champagnie",
+      "game": "San Antonio Spurs @ New Orleans Pelicans",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "sanantoniospurs"
+    },
+    {
+      "id": "20261220|991646|carterbryant|PRA|UNDER|12.5",
+      "player": "Carter Bryant",
+      "game": "San Antonio Spurs @ New Orleans Pelicans",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "sanantoniospurs"
+    },
+    {
+      "id": "20261220|991646|michaelporter|PRA|OVER|25.5",
+      "player": "Michael Porter Jr.",
+      "game": "San Antonio Spurs @ New Orleans Pelicans",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "neworleanspelicans"
+    },
+    {
+      "id": "20261220|991646|zionwilliamson|PRA|OVER|29.5",
+      "player": "Zion Williamson",
+      "game": "San Antonio Spurs @ New Orleans Pelicans",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "neworleanspelicans"
+    },
+    {
+      "id": "20261220|991645|peytonwatson|PRA|OVER|14.5",
+      "player": "Peyton Watson",
+      "game": "Utah Jazz @ Cleveland Cavaliers",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "clevelandcavaliers"
+    },
+    {
+      "id": "20261220|994055|jordangoodwin|PRA|UNDER|16.5",
+      "player": "Jordan Goodwin",
+      "game": "Phoenix Suns @ Memphis Grizzlies",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "phoenixsuns"
+    },
+    {
+      "id": "20261220|994078|deanthonymelton|PRA|OVER|16.5",
+      "player": "De'Anthony Melton",
+      "game": "Golden State Warriors @ Milwaukee Bucks",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "goldenstatewarriors"
+    },
+    {
+      "id": "20261220|994066|nickeilalexanderwalker|PRA|UNDER|30.5",
+      "player": "Nickeil Alexander-Walker",
+      "game": "Oklahoma City Thunder @ Atlanta Hawks",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "atlantahawks"
+    },
+    {
+      "id": "20261220|994066|coreykispert|PRA|UNDER|19.5",
+      "player": "Corey Kispert",
+      "game": "Oklahoma City Thunder @ Atlanta Hawks",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "atlantahawks"
+    },
+    {
+      "id": "20261220|994066|luguentzdort|PRA|UNDER|17.5",
+      "player": "Luguentz Dort",
+      "game": "Oklahoma City Thunder @ Atlanta Hawks",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "atlantahawks"
+    },
+    {
+      "id": "20261220|994055|zachedey|PRA|UNDER|20.5",
+      "player": "Zach Edey",
+      "game": "Phoenix Suns @ Memphis Grizzlies",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "memphisgrizzlies"
+    },
+    {
+      "id": "20261220|994066|isaiahhartenstein|PRA|UNDER|25.5",
+      "player": "Isaiah Hartenstein",
+      "game": "Oklahoma City Thunder @ Atlanta Hawks",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "oklahomacitythunder"
+    },
+    {
+      "id": "20261220|991646|saddiqbey|PRA|OVER|16.5",
+      "player": "Saddiq Bey",
+      "game": "San Antonio Spurs @ New Orleans Pelicans",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "neworleanspelicans"
+    },
+    {
+      "id": "20261220|994067|baylorscheierman|REB|OVER|3.5",
+      "player": "Baylor Scheierman",
+      "game": "Detroit Pistons @ Boston Celtics",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "bostonceltics"
+    },
+    {
+      "id": "20261220|994067|baylorscheierman|PTS|OVER|6.5",
+      "player": "Baylor Scheierman",
+      "game": "Detroit Pistons @ Boston Celtics",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "bostonceltics"
+    },
+    {
+      "id": "20261220|991645|jarenjackson|PTS|OVER|11.5",
+      "player": "Jaren Jackson Jr.",
+      "game": "Utah Jazz @ Cleveland Cavaliers",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "utahjazz"
+    },
+    {
+      "id": "20261220|991645|jaxsonhayes|PTS|OVER|7.5",
+      "player": "Jaxson Hayes",
+      "game": "Utah Jazz @ Cleveland Cavaliers",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "utahjazz"
+    },
+    {
+      "id": "20261220|991645|bricesensabaugh|PTS|OVER|11.5",
+      "player": "Brice Sensabaugh",
+      "game": "Utah Jazz @ Cleveland Cavaliers",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "utahjazz"
+    },
+    {
+      "id": "20261220|991646|lukekornet|REB|UNDER|4.5",
+      "player": "Luke Kornet",
+      "game": "San Antonio Spurs @ New Orleans Pelicans",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "sanantoniospurs"
+    },
+    {
+      "id": "20261220|994078|guisantos|PTS|OVER|9.5",
+      "player": "Gui Santos",
+      "game": "Golden State Warriors @ Milwaukee Bucks",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "goldenstatewarriors"
+    },
+    {
+      "id": "20261220|994067|johncollins|PTS|OVER|12.5",
+      "player": "John Collins",
+      "game": "Detroit Pistons @ Boston Celtics",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "detroitpistons"
+    },
+    {
+      "id": "20261220|994055|ryandunn|PTS|UNDER|5.5",
+      "player": "Ryan Dunn",
+      "game": "Phoenix Suns @ Memphis Grizzlies",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "phoenixsuns"
+    },
+    {
+      "id": "20261220|991646|zionwilliamson|PTS|OVER|20.5",
+      "player": "Zion Williamson",
+      "game": "San Antonio Spurs @ New Orleans Pelicans",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "neworleanspelicans"
+    },
+    {
+      "id": "20261220|991646|michaelporter|PTS|OVER|17.5",
+      "player": "Michael Porter Jr.",
+      "game": "San Antonio Spurs @ New Orleans Pelicans",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "neworleanspelicans"
+    },
+    {
+      "id": "20261220|994055|jordangoodwin|PTS|UNDER|8.5",
+      "player": "Jordan Goodwin",
+      "game": "Phoenix Suns @ Memphis Grizzlies",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "phoenixsuns"
+    },
+    {
+      "id": "20261220|991646|jeremiahfears|PTS|OVER|12.5",
+      "player": "Jeremiah Fears",
+      "game": "San Antonio Spurs @ New Orleans Pelicans",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "neworleanspelicans"
+    },
+    {
+      "id": "20261220|991646|julianchampagnie|PTS|UNDER|10.5",
+      "player": "Julian Champagnie",
+      "game": "San Antonio Spurs @ New Orleans Pelicans",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "sanantoniospurs"
+    },
+    {
+      "id": "20261220|991644|preciousachiuwa|PTS|OVER|10.5",
+      "player": "Precious Achiuwa",
+      "game": "Sacramento Kings @ Miami Heat",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "sacramentokings"
+    },
+    {
+      "id": "20261220|991645|bricesensabaugh|REB|OVER|3.5",
+      "player": "Brice Sensabaugh",
+      "game": "Utah Jazz @ Cleveland Cavaliers",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "utahjazz"
+    },
+    {
+      "id": "20261220|991645|peytonwatson|PTS|OVER|9.5",
+      "player": "Peyton Watson",
+      "game": "Utah Jazz @ Cleveland Cavaliers",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "clevelandcavaliers"
+    },
+    {
+      "id": "20261220|991646|saddiqbey|PTS|OVER|10.5",
+      "player": "Saddiq Bey",
+      "game": "San Antonio Spurs @ New Orleans Pelicans",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "neworleanspelicans"
+    },
+    {
+      "id": "20261220|991645|acebailey|PTS|OVER|13.0",
+      "player": "Ace Bailey",
+      "game": "Utah Jazz @ Cleveland Cavaliers",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "utahjazz"
+    },
+    {
+      "id": "20261220|991646|devinvassell|PTS|OVER|11.5",
+      "player": "Devin Vassell",
+      "game": "San Antonio Spurs @ New Orleans Pelicans",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "sanantoniospurs"
+    },
+    {
+      "id": "20261220|994066|isaiahhartenstein|PTS|UNDER|9.5",
+      "player": "Isaiah Hartenstein",
+      "game": "Oklahoma City Thunder @ Atlanta Hawks",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "oklahomacitythunder"
+    },
+    {
+      "id": "20261220|994066|coreykispert|PTS|UNDER|13.5",
+      "player": "Corey Kispert",
+      "game": "Oklahoma City Thunder @ Atlanta Hawks",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "atlantahawks"
+    },
+    {
+      "id": "20261220|994067|derrickwhite|PTS|OVER|13.5",
+      "player": "Derrick White",
+      "game": "Detroit Pistons @ Boston Celtics",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "bostonceltics"
+    },
+    {
+      "id": "20261220|994066|luguentzdort|PTS|UNDER|12.5",
+      "player": "Luguentz Dort",
+      "game": "Oklahoma City Thunder @ Atlanta Hawks",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "atlantahawks"
+    },
+    {
+      "id": "20261220|994078|deanthonymelton|PTS|OVER|9.5",
+      "player": "De'Anthony Melton",
+      "game": "Golden State Warriors @ Milwaukee Bucks",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "goldenstatewarriors"
     }
   ]
 }
