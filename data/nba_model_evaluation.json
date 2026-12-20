@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-20T20:48:00.571287+00:00",
+  "generated_at": "2026-12-20T23:57:21.088045+00:00",
   "source": "saved pregame predictions with settled outcomes",
   "production_unchanged": true,
   "total_records": 1373,
-  "settled_records": 1296,
-  "deduplicated_settled": 1130,
-  "pending": 77,
+  "settled_records": 1301,
+  "deduplicated_settled": 1135,
+  "pending": 72,
   "overall": {
-    "bets": 1130,
-    "wins": 593,
-    "losses": 532,
+    "bets": 1135,
+    "wins": 597,
+    "losses": 533,
     "pushes": 5,
-    "win_rate": 0.5271,
-    "priced_bets": 1130,
-    "net_units": -1.3329,
-    "roi": -0.0012,
-    "projection_bias": 0.8485,
-    "mae": 4.481
+    "win_rate": 0.5283,
+    "priced_bets": 1135,
+    "net_units": 1.6671,
+    "roi": 0.0015,
+    "projection_bias": 0.8421,
+    "mae": 4.471
   },
   "by_market": {
     "3PM": {
@@ -44,28 +44,28 @@
       "mae": 1.9516
     },
     "PRA": {
-      "bets": 318,
-      "wins": 174,
+      "bets": 321,
+      "wins": 177,
       "losses": 143,
       "pushes": 1,
-      "win_rate": 0.5489,
-      "priced_bets": 318,
-      "net_units": 20.0529,
-      "roi": 0.0631,
-      "projection_bias": 1.036,
-      "mae": 6.5837
+      "win_rate": 0.5531,
+      "priced_bets": 321,
+      "net_units": 23.0529,
+      "roi": 0.0718,
+      "projection_bias": 1.0263,
+      "mae": 6.5331
     },
     "PTS": {
-      "bets": 390,
-      "wins": 191,
-      "losses": 199,
+      "bets": 392,
+      "wins": 192,
+      "losses": 200,
       "pushes": 0,
-      "win_rate": 0.4897,
-      "priced_bets": 390,
+      "win_rate": 0.4898,
+      "priced_bets": 392,
       "net_units": -18.8596,
-      "roi": -0.0484,
-      "projection_bias": 1.4966,
-      "mae": 5.4265
+      "roi": -0.0481,
+      "projection_bias": 1.4813,
+      "mae": 5.4179
     },
     "REB": {
       "bets": 210,
@@ -94,16 +94,16 @@
       "mae": 4.4234
     },
     "UNDER": {
-      "bets": 411,
-      "wins": 254,
-      "losses": 156,
+      "bets": 416,
+      "wins": 258,
+      "losses": 157,
       "pushes": 1,
-      "win_rate": 0.6195,
-      "priced_bets": 411,
-      "net_units": 65.7169,
-      "roi": 0.1599,
-      "projection_bias": -1.3429,
-      "mae": 4.5818
+      "win_rate": 0.6217,
+      "priced_bets": 416,
+      "net_units": 68.7169,
+      "roi": 0.1652,
+      "projection_bias": -1.334,
+      "mae": 4.5531
     }
   },
   "by_book": {
@@ -288,16 +288,16 @@
       "mae": 4.78
     },
     "prizepicks": {
-      "bets": 432,
-      "wins": 228,
-      "losses": 199,
+      "bets": 437,
+      "wins": 232,
+      "losses": 200,
       "pushes": 5,
-      "win_rate": 0.534,
-      "priced_bets": 432,
-      "net_units": 29.0,
-      "roi": 0.0671,
-      "projection_bias": 0.7572,
-      "mae": 4.3925
+      "win_rate": 0.537,
+      "priced_bets": 437,
+      "net_units": 32.0,
+      "roi": 0.0732,
+      "projection_bias": 0.7416,
+      "mae": 4.3674
     },
     "prophetx": {
       "bets": 1,
@@ -1057,6 +1057,18 @@
       "projection_bias": -1.3971,
       "mae": 3.0943
     },
+    "Phoenix Suns @ Memphis Grizzlies": {
+      "bets": 5,
+      "wins": 4,
+      "losses": 1,
+      "pushes": 0,
+      "win_rate": 0.8,
+      "priced_bets": 5,
+      "net_units": 3.0,
+      "roi": 0.6,
+      "projection_bias": -0.606,
+      "mae": 2.198
+    },
     "Phoenix Suns @ Sacramento Kings": {
       "bets": 10,
       "wins": 4,
@@ -1216,16 +1228,16 @@
       "mae": 1.9459
     },
     "1\u20132.99": {
-      "bets": 559,
-      "wins": 276,
-      "losses": 281,
+      "bets": 564,
+      "wins": 280,
+      "losses": 282,
       "pushes": 2,
-      "win_rate": 0.4955,
-      "priced_bets": 559,
-      "net_units": -32.2305,
-      "roi": -0.0577,
-      "projection_bias": 0.7487,
-      "mae": 4.6301
+      "win_rate": 0.4982,
+      "priced_bets": 564,
+      "net_units": -29.2305,
+      "roi": -0.0518,
+      "projection_bias": 0.7366,
+      "mae": 4.6086
     },
     "3+": {
       "bets": 293,
@@ -1242,54 +1254,54 @@
   },
   "exploratory_challenger": {
     "method": "train-only profitable markets, minimum 20 train bets",
-    "train_count": 791,
-    "test_count": 339,
+    "train_count": 794,
+    "test_count": 341,
     "candidate_markets": [
       "PRA",
       "REB"
     ],
     "train": {
-      "bets": 791,
-      "wins": 417,
-      "losses": 374,
+      "bets": 794,
+      "wins": 418,
+      "losses": 376,
       "pushes": 0,
-      "win_rate": 0.5272,
-      "priced_bets": 791,
-      "net_units": -19.3329,
-      "roi": -0.0244,
-      "projection_bias": 0.8903,
-      "mae": 4.5336
+      "win_rate": 0.5264,
+      "priced_bets": 794,
+      "net_units": -20.3329,
+      "roi": -0.0256,
+      "projection_bias": 0.8482,
+      "mae": 4.5586
     },
     "holdout_baseline": {
-      "bets": 339,
-      "wins": 176,
-      "losses": 158,
+      "bets": 341,
+      "wins": 179,
+      "losses": 157,
       "pushes": 5,
-      "win_rate": 0.5269,
-      "priced_bets": 339,
-      "net_units": 18.0,
-      "roi": 0.0531,
-      "projection_bias": 0.7509,
-      "mae": 4.3584
+      "win_rate": 0.5327,
+      "priced_bets": 341,
+      "net_units": 22.0,
+      "roi": 0.0645,
+      "projection_bias": 0.8278,
+      "mae": 4.2669
     },
     "holdout_filtered": {
-      "bets": 163,
-      "wins": 87,
-      "losses": 74,
+      "bets": 165,
+      "wins": 90,
+      "losses": 73,
       "pushes": 2,
-      "win_rate": 0.5404,
-      "priced_bets": 163,
-      "net_units": 13.0,
-      "roi": 0.0798,
-      "projection_bias": 0.7747,
-      "mae": 4.6096
+      "win_rate": 0.5521,
+      "priced_bets": 165,
+      "net_units": 17.0,
+      "roi": 0.103,
+      "projection_bias": 0.7724,
+      "mae": 4.5678
     },
     "validated": false,
     "limitations": "Overlapping players/games and a short historical period; forward holdout required before deployment."
   },
   "minutes_shadow": {
     "status": "CAPTURE_TIME_PAIRED_AUDIT",
-    "paired_total": 685,
+    "paired_total": 690,
     "by_market": {
       "3PM": {
         "paired_predictions": 27,
@@ -1304,16 +1316,16 @@
         "mae_improvement": 0.0309
       },
       "PRA": {
-        "paired_predictions": 215,
-        "production_mae": 6.61447,
-        "minutes_shadow_mae": 6.61289,
-        "mae_improvement": 0.00157
+        "paired_predictions": 218,
+        "production_mae": 6.53959,
+        "minutes_shadow_mae": 6.53761,
+        "mae_improvement": 0.00198
       },
       "PTS": {
-        "paired_predictions": 248,
-        "production_mae": 5.15073,
-        "minutes_shadow_mae": 5.11831,
-        "mae_improvement": 0.03241
+        "paired_predictions": 250,
+        "production_mae": 5.1394,
+        "minutes_shadow_mae": 5.10723,
+        "mae_improvement": 0.03217
       },
       "REB": {
         "paired_predictions": 114,
