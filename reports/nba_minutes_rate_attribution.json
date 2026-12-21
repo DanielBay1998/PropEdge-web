@@ -1,6 +1,6 @@
 {
   "status": "RESEARCH_ONLY_NO_PRODUCTION_CHANGE",
-  "eligible": 999,
+  "eligible": 1042,
   "capture_dates": [
     "20261028",
     "20261029",
@@ -11,66 +11,67 @@
     "20261118",
     "20261122",
     "20261205",
-    "20261216"
+    "20261216",
+    "20261220"
   ],
   "excluded": {
     "identity_review": 36,
     "missing_or_ambiguous_actual_minutes": 208,
-    "pending": 32,
+    "pending": 34,
     "duplicate_same_line": 53
   },
   "overall": {
-    "n": 999,
-    "wins": 527,
-    "losses": 467,
-    "roi_pct": 0.26,
-    "average_losing_margin": 4.09,
-    "large_losses_over_5": 142,
-    "mean_absolute_minutes_error": 4.65,
+    "n": 1042,
+    "wins": 548,
+    "losses": 489,
+    "roi_pct": 0.15,
+    "average_losing_margin": 4.1,
+    "large_losses_over_5": 148,
+    "mean_absolute_minutes_error": 4.62,
     "mean_abs_minutes_component": 2.05,
-    "mean_abs_rate_component": 3.74,
-    "minutes_dominant_losses": 111,
-    "rate_dominant_losses": 356
+    "mean_abs_rate_component": 3.79,
+    "minutes_dominant_losses": 117,
+    "rate_dominant_losses": 372
   },
   "by_market": {
     "PTS": {
-      "n": 338,
-      "wins": 169,
-      "losses": 169,
-      "roi_pct": -2.82,
-      "average_losing_margin": 4.72,
-      "large_losses_over_5": 71,
-      "mean_absolute_minutes_error": 4.77,
-      "mean_abs_minutes_component": 2.25,
-      "mean_abs_rate_component": 4.49,
-      "minutes_dominant_losses": 49,
-      "rate_dominant_losses": 120
+      "n": 359,
+      "wins": 177,
+      "losses": 182,
+      "roi_pct": -4.05,
+      "average_losing_margin": 4.66,
+      "large_losses_over_5": 74,
+      "mean_absolute_minutes_error": 4.73,
+      "mean_abs_minutes_component": 2.23,
+      "mean_abs_rate_component": 4.56,
+      "minutes_dominant_losses": 52,
+      "rate_dominant_losses": 130
     },
     "REB": {
-      "n": 188,
-      "wins": 106,
-      "losses": 81,
-      "roi_pct": 4.59,
-      "average_losing_margin": 2.48,
+      "n": 191,
+      "wins": 108,
+      "losses": 82,
+      "roi_pct": 5.04,
+      "average_losing_margin": 2.46,
       "large_losses_over_5": 6,
       "mean_absolute_minutes_error": 4.65,
       "mean_abs_minutes_component": 0.97,
       "mean_abs_rate_component": 2.15,
       "minutes_dominant_losses": 13,
-      "rate_dominant_losses": 68
+      "rate_dominant_losses": 69
     },
     "AST": {
-      "n": 134,
-      "wins": 70,
-      "losses": 61,
-      "roi_pct": -3.11,
-      "average_losing_margin": 1.52,
+      "n": 136,
+      "wins": 71,
+      "losses": 62,
+      "roi_pct": -3.06,
+      "average_losing_margin": 1.53,
       "large_losses_over_5": 0,
-      "mean_absolute_minutes_error": 4.18,
-      "mean_abs_minutes_component": 0.62,
+      "mean_absolute_minutes_error": 4.13,
+      "mean_abs_minutes_component": 0.61,
       "mean_abs_rate_component": 1.71,
       "minutes_dominant_losses": 6,
-      "rate_dominant_losses": 55
+      "rate_dominant_losses": 56
     },
     "3PM": {
       "n": 62,
@@ -86,57 +87,57 @@
       "rate_dominant_losses": 30
     },
     "PRA": {
-      "n": 277,
-      "wins": 152,
-      "losses": 124,
-      "roi_pct": 6.71,
-      "average_losing_margin": 6.37,
-      "large_losses_over_5": 65,
-      "mean_absolute_minutes_error": 4.77,
-      "mean_abs_minutes_component": 3.61,
-      "mean_abs_rate_component": 5.43,
-      "minutes_dominant_losses": 41,
-      "rate_dominant_losses": 83
+      "n": 294,
+      "wins": 162,
+      "losses": 131,
+      "roi_pct": 7.34,
+      "average_losing_margin": 6.32,
+      "large_losses_over_5": 68,
+      "mean_absolute_minutes_error": 4.71,
+      "mean_abs_minutes_component": 3.55,
+      "mean_abs_rate_component": 5.41,
+      "minutes_dominant_losses": 44,
+      "rate_dominant_losses": 87
     }
   },
   "by_cause": {
     "minutes_dominant": {
-      "n": 287,
-      "wins": 172,
-      "losses": 111,
-      "roi_pct": 15.07,
-      "average_losing_margin": 4.0,
-      "large_losses_over_5": 34,
-      "mean_absolute_minutes_error": 6.92,
-      "mean_abs_minutes_component": 3.49,
-      "mean_abs_rate_component": 1.73,
-      "minutes_dominant_losses": 111,
+      "n": 297,
+      "wins": 176,
+      "losses": 117,
+      "roi_pct": 13.89,
+      "average_losing_margin": 3.97,
+      "large_losses_over_5": 35,
+      "mean_absolute_minutes_error": 6.89,
+      "mean_abs_minutes_component": 3.48,
+      "mean_abs_rate_component": 1.72,
+      "minutes_dominant_losses": 117,
       "rate_dominant_losses": 0
     },
     "production_rate_dominant": {
-      "n": 712,
-      "wins": 355,
-      "losses": 356,
-      "roi_pct": -5.72,
-      "average_losing_margin": 4.12,
-      "large_losses_over_5": 108,
-      "mean_absolute_minutes_error": 3.74,
-      "mean_abs_minutes_component": 1.47,
-      "mean_abs_rate_component": 4.54,
+      "n": 745,
+      "wins": 372,
+      "losses": 372,
+      "roi_pct": -5.33,
+      "average_losing_margin": 4.14,
+      "large_losses_over_5": 113,
+      "mean_absolute_minutes_error": 3.71,
+      "mean_abs_minutes_component": 1.48,
+      "mean_abs_rate_component": 4.61,
       "minutes_dominant_losses": 0,
-      "rate_dominant_losses": 356
+      "rate_dominant_losses": 372
     }
   },
   "points_and_pra_large_losses": {
     "PTS": {
-      "n": 71,
+      "n": 74,
       "minutes_dominant": 15,
-      "rate_dominant": 56
+      "rate_dominant": 59
     },
     "PRA": {
-      "n": 65,
-      "minutes_dominant": 17,
-      "rate_dominant": 48
+      "n": 68,
+      "minutes_dominant": 18,
+      "rate_dominant": 50
     }
   },
   "largest_losses": [
@@ -281,6 +282,20 @@
       "dominant_cause": "minutes_dominant"
     },
     {
+      "player": "Julian Champagnie",
+      "game": "San Antonio Spurs @ New Orleans Pelicans",
+      "market": "PRA",
+      "side": "UNDER",
+      "line": 18.5,
+      "actual": 34.0,
+      "loss_margin": 15.5,
+      "projected_minutes": 30.75,
+      "actual_minutes": 33.0,
+      "minutes_component": 1.15,
+      "rate_component": 17.08,
+      "dominant_cause": "production_rate_dominant"
+    },
+    {
       "player": "Aaron Wiggins",
       "game": "Cleveland Cavaliers @ Atlanta Hawks",
       "market": "PRA",
@@ -335,6 +350,20 @@
       "minutes_component": -10.71,
       "rate_component": -5.01,
       "dominant_cause": "minutes_dominant"
+    },
+    {
+      "player": "Julian Champagnie",
+      "game": "San Antonio Spurs @ New Orleans Pelicans",
+      "market": "PTS",
+      "side": "UNDER",
+      "line": 10.5,
+      "actual": 24.0,
+      "loss_margin": 13.5,
+      "projected_minutes": 30.75,
+      "actual_minutes": 33.0,
+      "minutes_component": 0.62,
+      "rate_component": 14.83,
+      "dominant_cause": "production_rate_dominant"
     },
     {
       "player": "De'Andre Hunter",
@@ -460,34 +489,6 @@
       "actual_minutes": 37.0,
       "minutes_component": 5.04,
       "rate_component": 7.57,
-      "dominant_cause": "production_rate_dominant"
-    },
-    {
-      "player": "Giannis Antetokounmpo",
-      "game": "Indiana Pacers @ Miami Heat",
-      "market": "PRA",
-      "side": "UNDER",
-      "line": 47.5,
-      "actual": 59.0,
-      "loss_margin": 11.5,
-      "projected_minutes": 30.81,
-      "actual_minutes": 31.0,
-      "minutes_component": 0.28,
-      "rate_component": 14.63,
-      "dominant_cause": "production_rate_dominant"
-    },
-    {
-      "player": "Landry Shamet",
-      "game": "New York Knicks @ Philadelphia 76ers",
-      "market": "PRA",
-      "side": "OVER",
-      "line": 11.5,
-      "actual": 0.0,
-      "loss_margin": 11.5,
-      "projected_minutes": 24.75,
-      "actual_minutes": 16.0,
-      "minutes_component": -4.09,
-      "rate_component": -7.48,
       "dominant_cause": "production_rate_dominant"
     }
   ],
