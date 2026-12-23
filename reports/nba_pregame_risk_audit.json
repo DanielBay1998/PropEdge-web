@@ -18,7 +18,7 @@
   "eligible": 1250,
   "excluded": {
     "identity_review": 36,
-    "pending": 34,
+    "pending": 122,
     "duplicate_same_line": 53
   },
   "overall": {
