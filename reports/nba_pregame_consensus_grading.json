@@ -1,9 +1,9 @@
 {
   "status": "RESEARCH_ONLY_PENDING_MORE_GRADED_DATES",
-  "total_complete_pregame_snapshots": 888,
+  "total_complete_pregame_snapshots": 976,
   "graded_eligible": 858,
   "excluded": {
-    "pending": 30
+    "pending": 118
   },
   "points_graded": 312,
   "points_capture_dates": [
@@ -71,7 +71,7 @@
     "eligible": 803,
     "independent_capture_dates": 11,
     "consensus_mae": 4.6275,
-    "adjusted_mae": 4.5994,
+    "adjusted_mae": 4.5993,
     "note": "Historical challenger-trained weights; not independently fitted to consensus. Requires separate validation before promotion.",
     "production_promoted": false
   },

@@ -1,8 +1,8 @@
 {
   "audit": "capture_identity_research_v1",
-  "total": 888,
+  "total": 976,
   "counts": {
-    "verified_from_available_logs": 888
+    "verified_from_available_logs": 976
   },
   "limitations": [
     "Verified means only consistency with available prior-season logs, not independently verified scheduled event or pregame eligibility.",
@@ -8001,6 +8001,798 @@
       "status": "verified_from_available_logs",
       "issues": [],
       "latest_prior_team": "goldenstatewarriors"
+    },
+    {
+      "id": "20261223|1014110|demarderozan|PRA|OVER|10.5",
+      "player": "DeMar DeRozan",
+      "game": "Denver Nuggets @ Los Angeles Lakers",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "denvernuggets"
+    },
+    {
+      "id": "20261223|1014110|derrickjones|PRA|OVER|10.5",
+      "player": "Derrick Jones Jr.",
+      "game": "Denver Nuggets @ Los Angeles Lakers",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "denvernuggets"
+    },
+    {
+      "id": "20261223|1013356|matasbuzelis|AST|OVER|1.5",
+      "player": "Matas Buzelis",
+      "game": "Chicago Bulls @ Miami Heat",
+      "market": "AST",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "chicagobulls"
+    },
+    {
+      "id": "20261223|1014110|quentingrimes|PRA|OVER|14.5",
+      "player": "Quentin Grimes",
+      "game": "Denver Nuggets @ Los Angeles Lakers",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "losangeleslakers"
+    },
+    {
+      "id": "20261223|1013355|carterbryant|PRA|OVER|9.5",
+      "player": "Carter Bryant",
+      "game": "San Antonio Spurs @ Brooklyn Nets",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "sanantoniospurs"
+    },
+    {
+      "id": "20261223|1013836|baylorscheierman|PRA|OVER|12.5",
+      "player": "Baylor Scheierman",
+      "game": "Portland Trail Blazers @ Boston Celtics",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "bostonceltics"
+    },
+    {
+      "id": "20261223|1015432|anferneesimons|PRA|UNDER|14.5",
+      "player": "Anfernee Simons",
+      "game": "Houston Rockets @ Philadelphia 76ers",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "philadelphia76ers"
+    },
+    {
+      "id": "20261223|1013354|svimykhailiuk|PRA|OVER|10.5",
+      "player": "Svi Mykhailiuk",
+      "game": "Utah Jazz @ New York Knicks",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "utahjazz"
+    },
+    {
+      "id": "20261223|1013355|noahclowney|PRA|OVER|10.5",
+      "player": "Noah Clowney",
+      "game": "San Antonio Spurs @ Brooklyn Nets",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "brooklynnets"
+    },
+    {
+      "id": "20261223|1015432|adembona|PRA|UNDER|13.5",
+      "player": "Adem Bona",
+      "game": "Houston Rockets @ Philadelphia 76ers",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "philadelphia76ers"
+    },
+    {
+      "id": "20261223|1013359|zaccharierisacher|PRA|UNDER|17.5",
+      "player": "Zaccharie Risacher",
+      "game": "Dallas Mavericks @ Sacramento Kings",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "dallasmavericks"
+    },
+    {
+      "id": "20261223|1014109|rjbarrett|AST|OVER|3.5",
+      "player": "RJ Barrett",
+      "game": "Toronto Raptors @ Memphis Grizzlies",
+      "market": "AST",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "torontoraptors"
+    },
+    {
+      "id": "20261223|1013354|jaxsonhayes|PRA|OVER|15.5",
+      "player": "Jaxson Hayes",
+      "game": "Utah Jazz @ New York Knicks",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "utahjazz"
+    },
+    {
+      "id": "20261223|1013354|jalenbrunson|AST|OVER|5.5",
+      "player": "Jalen Brunson",
+      "game": "Utah Jazz @ New York Knicks",
+      "market": "AST",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "newyorkknicks"
+    },
+    {
+      "id": "20261223|1013489|anthonyblack|AST|OVER|4.0",
+      "player": "Anthony Black",
+      "game": "Charlotte Hornets @ Orlando Magic",
+      "market": "AST",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "orlandomagic"
+    },
+    {
+      "id": "20261223|1013836|mitchellrobinson|PRA|OVER|12.5",
+      "player": "Mitchell Robinson",
+      "game": "Portland Trail Blazers @ Boston Celtics",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "bostonceltics"
+    },
+    {
+      "id": "20261223|1015432|kevindurant|AST|OVER|3.5",
+      "player": "Kevin Durant",
+      "game": "Houston Rockets @ Philadelphia 76ers",
+      "market": "AST",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "houstonrockets"
+    },
+    {
+      "id": "20261223|1013489|ryankalkbrenner|PRA|UNDER|14.5",
+      "player": "Ryan Kalkbrenner",
+      "game": "Charlotte Hornets @ Orlando Magic",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "charlottehornets"
+    },
+    {
+      "id": "20261223|1013356|nicclaxton|PRA|UNDER|19.5",
+      "player": "Nic Claxton",
+      "game": "Chicago Bulls @ Miami Heat",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "chicagobulls"
+    },
+    {
+      "id": "20261223|1015451|osoighodaro|PRA|UNDER|15.5",
+      "player": "Oso Ighodaro",
+      "game": "Indiana Pacers @ Phoenix Suns",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "phoenixsuns"
+    },
+    {
+      "id": "20261223|1014109|zachedey|PRA|OVER|16.5",
+      "player": "Zach Edey",
+      "game": "Toronto Raptors @ Memphis Grizzlies",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "memphisgrizzlies"
+    },
+    {
+      "id": "20261223|1013836|jaysontatum|AST|OVER|6.0",
+      "player": "Jayson Tatum",
+      "game": "Portland Trail Blazers @ Boston Celtics",
+      "market": "AST",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "bostonceltics"
+    },
+    {
+      "id": "20261223|1013354|bricesensabaugh|PRA|OVER|17.5",
+      "player": "Brice Sensabaugh",
+      "game": "Utah Jazz @ New York Knicks",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "utahjazz"
+    },
+    {
+      "id": "20261223|1013355|devinvassell|PRA|OVER|17.5",
+      "player": "Devin Vassell",
+      "game": "San Antonio Spurs @ Brooklyn Nets",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "sanantoniospurs"
+    },
+    {
+      "id": "20261223|1013355|treymurphyiii|PRA|OVER|22.5",
+      "player": "Trey Murphy III",
+      "game": "San Antonio Spurs @ Brooklyn Nets",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "brooklynnets"
+    },
+    {
+      "id": "20261223|1015432|tyresemaxey|PRA|UNDER|35.5",
+      "player": "Tyrese Maxey",
+      "game": "Houston Rockets @ Philadelphia 76ers",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "philadelphia76ers"
+    },
+    {
+      "id": "20261223|1014109|jamalshead|PRA|UNDER|17.5",
+      "player": "Jamal Shead",
+      "game": "Toronto Raptors @ Memphis Grizzlies",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "torontoraptors"
+    },
+    {
+      "id": "20261223|1015431|jocklandale|PRA|OVER|11.5",
+      "player": "Jock Landale",
+      "game": "Detroit Pistons @ Atlanta Hawks",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "atlantahawks"
+    },
+    {
+      "id": "20261223|1015451|jordangoodwin|PRA|UNDER|16.5",
+      "player": "Jordan Goodwin",
+      "game": "Indiana Pacers @ Phoenix Suns",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "phoenixsuns"
+    },
+    {
+      "id": "20261223|1013355|dannywolf|PRA|OVER|15.5",
+      "player": "Danny Wolf",
+      "game": "San Antonio Spurs @ Brooklyn Nets",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "brooklynnets"
+    },
+    {
+      "id": "20261223|1013354|oganunoby|PRA|UNDER|26.5",
+      "player": "OG Anunoby",
+      "game": "Utah Jazz @ New York Knicks",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "newyorkknicks"
+    },
+    {
+      "id": "20261223|1013359|preciousachiuwa|PRA|UNDER|21.5",
+      "player": "Precious Achiuwa",
+      "game": "Dallas Mavericks @ Sacramento Kings",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "sacramentokings"
+    },
+    {
+      "id": "20261223|1013355|tobiasharris|PRA|OVER|16.5",
+      "player": "Tobias Harris",
+      "game": "San Antonio Spurs @ Brooklyn Nets",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "sanantoniospurs"
+    },
+    {
+      "id": "20261223|1014110|demarderozan|PTS|OVER|6.5",
+      "player": "DeMar DeRozan",
+      "game": "Denver Nuggets @ Los Angeles Lakers",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "denvernuggets"
+    },
+    {
+      "id": "20261223|1013354|jaxsonhayes|PTS|OVER|7.5",
+      "player": "Jaxson Hayes",
+      "game": "Utah Jazz @ New York Knicks",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "utahjazz"
+    },
+    {
+      "id": "20261223|1013355|noahclowney|PTS|OVER|5.5",
+      "player": "Noah Clowney",
+      "game": "San Antonio Spurs @ Brooklyn Nets",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "brooklynnets"
+    },
+    {
+      "id": "20261223|1013354|svimykhailiuk|3PM|OVER|1.5",
+      "player": "Svi Mykhailiuk",
+      "game": "Utah Jazz @ New York Knicks",
+      "market": "3PM",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "utahjazz"
+    },
+    {
+      "id": "20261223|1013354|svimykhailiuk|PTS|OVER|6.5",
+      "player": "Svi Mykhailiuk",
+      "game": "Utah Jazz @ New York Knicks",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "utahjazz"
+    },
+    {
+      "id": "20261223|1013357|terrenceshannon|PTS|OVER|11.5",
+      "player": "Terrence Shannon Jr.",
+      "game": "Minnesota Timberwolves @ Milwaukee Bucks",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "minnesotatimberwolves"
+    },
+    {
+      "id": "20261223|1014110|quentingrimes|PTS|OVER|9.5",
+      "player": "Quentin Grimes",
+      "game": "Denver Nuggets @ Los Angeles Lakers",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "losangeleslakers"
+    },
+    {
+      "id": "20261223|1013836|jordanwalsh|PTS|OVER|4.5",
+      "player": "Jordan Walsh",
+      "game": "Portland Trail Blazers @ Boston Celtics",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "bostonceltics"
+    },
+    {
+      "id": "20261223|1013836|samhauser|3PM|OVER|1.5",
+      "player": "Sam Hauser",
+      "game": "Portland Trail Blazers @ Boston Celtics",
+      "market": "3PM",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "bostonceltics"
+    },
+    {
+      "id": "20261223|1014109|jeramigrant|REB|UNDER|2.5",
+      "player": "Jerami Grant",
+      "game": "Toronto Raptors @ Memphis Grizzlies",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "memphisgrizzlies"
+    },
+    {
+      "id": "20261223|1013836|baylorscheierman|PTS|OVER|6.5",
+      "player": "Baylor Scheierman",
+      "game": "Portland Trail Blazers @ Boston Celtics",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "bostonceltics"
+    },
+    {
+      "id": "20261223|1013354|bricesensabaugh|PTS|OVER|10.5",
+      "player": "Brice Sensabaugh",
+      "game": "Utah Jazz @ New York Knicks",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "utahjazz"
+    },
+    {
+      "id": "20261223|1014109|jakobewalter|3PM|OVER|1.5",
+      "player": "Ja'Kobe Walter",
+      "game": "Toronto Raptors @ Memphis Grizzlies",
+      "market": "3PM",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "torontoraptors"
+    },
+    {
+      "id": "20261223|1014110|derrickjones|PTS|OVER|7.5",
+      "player": "Derrick Jones Jr.",
+      "game": "Denver Nuggets @ Los Angeles Lakers",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "denvernuggets"
+    },
+    {
+      "id": "20261223|1014110|ziairewilliams|PTS|OVER|6.5",
+      "player": "Ziaire Williams",
+      "game": "Denver Nuggets @ Los Angeles Lakers",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "losangeleslakers"
+    },
+    {
+      "id": "20261223|1015432|jaylenbrown|REB|UNDER|6.0",
+      "player": "Jaylen Brown",
+      "game": "Houston Rockets @ Philadelphia 76ers",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "philadelphia76ers"
+    },
+    {
+      "id": "20261223|1015432|tyresemaxey|3PM|UNDER|2.5",
+      "player": "Tyrese Maxey",
+      "game": "Houston Rockets @ Philadelphia 76ers",
+      "market": "3PM",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "philadelphia76ers"
+    },
+    {
+      "id": "20261223|1015432|anferneesimons|PTS|UNDER|10.5",
+      "player": "Anfernee Simons",
+      "game": "Houston Rockets @ Philadelphia 76ers",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "philadelphia76ers"
+    },
+    {
+      "id": "20261223|1014110|derrickjones|REB|OVER|3.5",
+      "player": "Derrick Jones Jr.",
+      "game": "Denver Nuggets @ Los Angeles Lakers",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "denvernuggets"
+    },
+    {
+      "id": "20261223|1013355|devinvassell|PTS|OVER|10.5",
+      "player": "Devin Vassell",
+      "game": "San Antonio Spurs @ Brooklyn Nets",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "sanantoniospurs"
+    },
+    {
+      "id": "20261223|1014232|craigporter|PTS|UNDER|4.5",
+      "player": "Craig Porter Jr.",
+      "game": "Cleveland Cavaliers @ Washington Wizards",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "clevelandcavaliers"
+    },
+    {
+      "id": "20261223|1013489|anthonyblack|REB|OVER|4.0",
+      "player": "Anthony Black",
+      "game": "Charlotte Hornets @ Orlando Magic",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "orlandomagic"
+    },
+    {
+      "id": "20261223|1015451|osoighodaro|PTS|UNDER|6.5",
+      "player": "Oso Ighodaro",
+      "game": "Indiana Pacers @ Phoenix Suns",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "phoenixsuns"
+    },
+    {
+      "id": "20261223|1015431|jocklandale|PTS|OVER|5.5",
+      "player": "Jock Landale",
+      "game": "Detroit Pistons @ Atlanta Hawks",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "atlantahawks"
+    },
+    {
+      "id": "20261223|1015451|osoighodaro|REB|UNDER|6.5",
+      "player": "Oso Ighodaro",
+      "game": "Indiana Pacers @ Phoenix Suns",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "phoenixsuns"
+    },
+    {
+      "id": "20261223|1015432|adembona|REB|UNDER|6.5",
+      "player": "Adem Bona",
+      "game": "Houston Rockets @ Philadelphia 76ers",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "philadelphia76ers"
+    },
+    {
+      "id": "20261223|1013356|nicclaxton|REB|UNDER|6.5",
+      "player": "Nic Claxton",
+      "game": "Chicago Bulls @ Miami Heat",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "chicagobulls"
+    },
+    {
+      "id": "20261223|1015451|obitoppin|PTS|OVER|10.5",
+      "player": "Obi Toppin",
+      "game": "Indiana Pacers @ Phoenix Suns",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "indianapacers"
+    },
+    {
+      "id": "20261223|1015451|pascalsiakam|REB|UNDER|5.5",
+      "player": "Pascal Siakam",
+      "game": "Indiana Pacers @ Phoenix Suns",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "indianapacers"
+    },
+    {
+      "id": "20261223|1013354|joshhart|REB|UNDER|7.5",
+      "player": "Josh Hart",
+      "game": "Utah Jazz @ New York Knicks",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "newyorkknicks"
+    },
+    {
+      "id": "20261223|1013355|dannywolf|PTS|OVER|7.5",
+      "player": "Danny Wolf",
+      "game": "San Antonio Spurs @ Brooklyn Nets",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "brooklynnets"
+    },
+    {
+      "id": "20261223|1013355|tobiasharris|PTS|OVER|9.5",
+      "player": "Tobias Harris",
+      "game": "San Antonio Spurs @ Brooklyn Nets",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "sanantoniospurs"
+    },
+    {
+      "id": "20261223|1013355|juliusrandle|PTS|OVER|19.5",
+      "player": "Julius Randle",
+      "game": "San Antonio Spurs @ Brooklyn Nets",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "brooklynnets"
+    },
+    {
+      "id": "20261223|1013355|treymurphyiii|PTS|OVER|15.5",
+      "player": "Trey Murphy III",
+      "game": "San Antonio Spurs @ Brooklyn Nets",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "brooklynnets"
+    },
+    {
+      "id": "20261223|1015451|jordangoodwin|REB|UNDER|5.5",
+      "player": "Jordan Goodwin",
+      "game": "Indiana Pacers @ Phoenix Suns",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "phoenixsuns"
+    },
+    {
+      "id": "20261223|1013359|zaccharierisacher|PTS|UNDER|10.5",
+      "player": "Zaccharie Risacher",
+      "game": "Dallas Mavericks @ Sacramento Kings",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "dallasmavericks"
+    },
+    {
+      "id": "20261223|1013354|acebailey|PTS|OVER|12.5",
+      "player": "Ace Bailey",
+      "game": "Utah Jazz @ New York Knicks",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "utahjazz"
+    },
+    {
+      "id": "20261223|1013836|mitchellrobinson|REB|OVER|6.5",
+      "player": "Mitchell Robinson",
+      "game": "Portland Trail Blazers @ Boston Celtics",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "bostonceltics"
+    },
+    {
+      "id": "20261223|1015432|kevindurant|REB|UNDER|5.0",
+      "player": "Kevin Durant",
+      "game": "Houston Rockets @ Philadelphia 76ers",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "houstonrockets"
+    },
+    {
+      "id": "20261223|1015432|dominickbarlow|REB|OVER|3.5",
+      "player": "Dominick Barlow",
+      "game": "Houston Rockets @ Philadelphia 76ers",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "philadelphia76ers"
+    },
+    {
+      "id": "20261223|1014109|immanuelquickley|PTS|UNDER|18.5",
+      "player": "Immanuel Quickley",
+      "game": "Toronto Raptors @ Memphis Grizzlies",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "torontoraptors"
+    },
+    {
+      "id": "20261223|1013354|oganunoby|PTS|UNDER|18.5",
+      "player": "OG Anunoby",
+      "game": "Utah Jazz @ New York Knicks",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "newyorkknicks"
+    },
+    {
+      "id": "20261223|1013354|keyontegeorge|PTS|OVER|17.5",
+      "player": "Keyonte George",
+      "game": "Utah Jazz @ New York Knicks",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "utahjazz"
+    },
+    {
+      "id": "20261223|1013356|nicclaxton|PTS|UNDER|10.5",
+      "player": "Nic Claxton",
+      "game": "Chicago Bulls @ Miami Heat",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "chicagobulls"
+    },
+    {
+      "id": "20261223|1013359|danielgafford|PTS|OVER|10.5",
+      "player": "Daniel Gafford",
+      "game": "Dallas Mavericks @ Sacramento Kings",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "dallasmavericks"
+    },
+    {
+      "id": "20261223|1013836|derrickwhite|PTS|OVER|13.5",
+      "player": "Derrick White",
+      "game": "Portland Trail Blazers @ Boston Celtics",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "bostonceltics"
+    },
+    {
+      "id": "20261223|1013359|preciousachiuwa|REB|UNDER|7.5",
+      "player": "Precious Achiuwa",
+      "game": "Dallas Mavericks @ Sacramento Kings",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "sacramentokings"
+    },
+    {
+      "id": "20261223|1014110|ruihachimura|REB|OVER|5.0",
+      "player": "Rui Hachimura",
+      "game": "Denver Nuggets @ Los Angeles Lakers",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "denvernuggets"
+    },
+    {
+      "id": "20261223|1013354|karlanthonytowns|PTS|UNDER|23.5",
+      "player": "Karl-Anthony Towns",
+      "game": "Utah Jazz @ New York Knicks",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "newyorkknicks"
+    },
+    {
+      "id": "20261223|1015431|paulreed|REB|UNDER|7.5",
+      "player": "Paul Reed",
+      "game": "Detroit Pistons @ Atlanta Hawks",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "detroitpistons"
+    },
+    {
+      "id": "20261223|1015431|nickeilalexanderwalker|PTS|UNDER|23.5",
+      "player": "Nickeil Alexander-Walker",
+      "game": "Detroit Pistons @ Atlanta Hawks",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "atlantahawks"
+    },
+    {
+      "id": "20261223|1013836|neemiasqueta|PTS|OVER|9.5",
+      "player": "Neemias Queta",
+      "game": "Portland Trail Blazers @ Boston Celtics",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "bostonceltics"
+    },
+    {
+      "id": "20261223|1015432|vjedgecombe|PTS|UNDER|15.5",
+      "player": "VJ Edgecombe",
+      "game": "Houston Rockets @ Philadelphia 76ers",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "philadelphia76ers"
+    },
+    {
+      "id": "20261223|1015451|kellyoubre|PTS|OVER|12.5",
+      "player": "Kelly Oubre Jr.",
+      "game": "Indiana Pacers @ Phoenix Suns",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "indianapacers"
+    },
+    {
+      "id": "20261223|1014232|peytonwatson|PTS|OVER|10.5",
+      "player": "Peyton Watson",
+      "game": "Cleveland Cavaliers @ Washington Wizards",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "clevelandcavaliers"
     }
   ]
 }
