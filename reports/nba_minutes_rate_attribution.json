@@ -17,7 +17,7 @@
   "excluded": {
     "identity_review": 36,
     "missing_or_ambiguous_actual_minutes": 208,
-    "pending": 34,
+    "pending": 122,
     "duplicate_same_line": 53
   },
   "overall": {
