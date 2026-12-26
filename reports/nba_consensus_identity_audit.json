@@ -1,8 +1,8 @@
 {
   "audit": "capture_identity_research_v1",
-  "total": 976,
+  "total": 995,
   "counts": {
-    "verified_from_available_logs": 976
+    "verified_from_available_logs": 995
   },
   "limitations": [
     "Verified means only consistency with available prior-season logs, not independently verified scheduled event or pregame eligibility.",
@@ -8793,6 +8793,177 @@
       "status": "verified_from_available_logs",
       "issues": [],
       "latest_prior_team": "clevelandcavaliers"
+    },
+    {
+      "id": "20261226|1023885|kevinhuerter|AST|OVER|3.0",
+      "player": "Kevin Huerter",
+      "game": "Detroit Pistons @ Chicago Bulls",
+      "market": "AST",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "detroitpistons"
+    },
+    {
+      "id": "20261226|1023893|yvesmissi|PRA|OVER|10.5",
+      "player": "Yves Missi",
+      "game": "New Orleans Pelicans @ Brooklyn Nets",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "neworleanspelicans"
+    },
+    {
+      "id": "20261226|1023885|isaacokoro|PRA|OVER|10.5",
+      "player": "Isaac Okoro",
+      "game": "Detroit Pistons @ Chicago Bulls",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "chicagobulls"
+    },
+    {
+      "id": "20261226|1023894|kevinporter|AST|OVER|2.5",
+      "player": "Kevin Porter Jr.",
+      "game": "Toronto Raptors @ Orlando Magic",
+      "market": "AST",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "orlandomagic"
+    },
+    {
+      "id": "20261226|1023885|trejones|PRA|OVER|17.5",
+      "player": "Tre Jones",
+      "game": "Detroit Pistons @ Chicago Bulls",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "chicagobulls"
+    },
+    {
+      "id": "20261226|1023894|jamisonbattle|PRA|OVER|12.5",
+      "player": "Jamison Battle",
+      "game": "Toronto Raptors @ Orlando Magic",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "torontoraptors"
+    },
+    {
+      "id": "20261226|1023893|dannywolf|PRA|OVER|14.5",
+      "player": "Danny Wolf",
+      "game": "New Orleans Pelicans @ Brooklyn Nets",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "brooklynnets"
+    },
+    {
+      "id": "20261226|1023893|saddiqbey|PRA|OVER|15.5",
+      "player": "Saddiq Bey",
+      "game": "New Orleans Pelicans @ Brooklyn Nets",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "neworleanspelicans"
+    },
+    {
+      "id": "20261226|1023885|danissjenkins|3PM|OVER|2.0",
+      "player": "Daniss Jenkins",
+      "game": "Detroit Pistons @ Chicago Bulls",
+      "market": "3PM",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "detroitpistons"
+    },
+    {
+      "id": "20261226|1023885|trejones|PTS|OVER|10.5",
+      "player": "Tre Jones",
+      "game": "Detroit Pistons @ Chicago Bulls",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "chicagobulls"
+    },
+    {
+      "id": "20261226|1023885|isaacokoro|PTS|OVER|6.5",
+      "player": "Isaac Okoro",
+      "game": "Detroit Pistons @ Chicago Bulls",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "chicagobulls"
+    },
+    {
+      "id": "20261226|1023885|kevinhuerter|PTS|OVER|9.5",
+      "player": "Kevin Huerter",
+      "game": "Detroit Pistons @ Chicago Bulls",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "detroitpistons"
+    },
+    {
+      "id": "20261226|1023894|anthonyblack|REB|OVER|4.0",
+      "player": "Anthony Black",
+      "game": "Toronto Raptors @ Orlando Magic",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "orlandomagic"
+    },
+    {
+      "id": "20261226|1023894|desmondbane|3PM|OVER|3.5",
+      "player": "Desmond Bane",
+      "game": "Toronto Raptors @ Orlando Magic",
+      "market": "3PM",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "orlandomagic"
+    },
+    {
+      "id": "20261226|1023893|derikqueen|REB|OVER|5.5",
+      "player": "Derik Queen",
+      "game": "New Orleans Pelicans @ Brooklyn Nets",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "neworleanspelicans"
+    },
+    {
+      "id": "20261226|1023893|dannywolf|PTS|OVER|7.5",
+      "player": "Danny Wolf",
+      "game": "New Orleans Pelicans @ Brooklyn Nets",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "brooklynnets"
+    },
+    {
+      "id": "20261226|1023895|khamanmaluach|PTS|UNDER|8.5",
+      "player": "Khaman Maluach",
+      "game": "Phoenix Suns @ Dallas Mavericks",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "phoenixsuns"
+    },
+    {
+      "id": "20261226|1023893|saddiqbey|PTS|OVER|10.5",
+      "player": "Saddiq Bey",
+      "game": "New Orleans Pelicans @ Brooklyn Nets",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "neworleanspelicans"
+    },
+    {
+      "id": "20261226|1023895|osoighodaro|PTS|UNDER|5.5",
+      "player": "Oso Ighodaro",
+      "game": "Phoenix Suns @ Dallas Mavericks",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "phoenixsuns"
     }
   ]
 }

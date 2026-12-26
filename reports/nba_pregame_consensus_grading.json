@@ -1,9 +1,9 @@
 {
   "status": "RESEARCH_ONLY_PENDING_MORE_GRADED_DATES",
-  "total_complete_pregame_snapshots": 976,
+  "total_complete_pregame_snapshots": 995,
   "graded_eligible": 945,
   "excluded": {
-    "pending": 31
+    "pending": 50
   },
   "points_graded": 346,
   "points_capture_dates": [
