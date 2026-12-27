@@ -1,8 +1,8 @@
 {
   "audit": "capture_identity_research_v1",
-  "total": 995,
+  "total": 1012,
   "counts": {
-    "verified_from_available_logs": 995
+    "verified_from_available_logs": 1012
   },
   "limitations": [
     "Verified means only consistency with available prior-season logs, not independently verified scheduled event or pregame eligibility.",
@@ -8964,6 +8964,159 @@
       "status": "verified_from_available_logs",
       "issues": [],
       "latest_prior_team": "phoenixsuns"
+    },
+    {
+      "id": "20261227|1028396|tarieason|PRA|OVER|16.5",
+      "player": "Tari Eason",
+      "game": "Oklahoma City Thunder @ Houston Rockets",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "houstonrockets"
+    },
+    {
+      "id": "20261227|1027455|brandinpodziemski|PRA|OVER|24.5",
+      "player": "Brandin Podziemski",
+      "game": "Minnesota Timberwolves @ Golden State Warriors",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "goldenstatewarriors"
+    },
+    {
+      "id": "20261227|1026629|jalenbrunson|AST|OVER|5.5",
+      "player": "Jalen Brunson",
+      "game": "Brooklyn Nets @ New York Knicks",
+      "market": "AST",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "newyorkknicks"
+    },
+    {
+      "id": "20261227|1028396|marcussmart|PRA|OVER|12.5",
+      "player": "Marcus Smart",
+      "game": "Oklahoma City Thunder @ Houston Rockets",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "houstonrockets"
+    },
+    {
+      "id": "20261227|1028396|reedsheppard|PRA|OVER|11.5",
+      "player": "Reed Sheppard",
+      "game": "Oklahoma City Thunder @ Houston Rockets",
+      "market": "PRA",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "houstonrockets"
+    },
+    {
+      "id": "20261227|1027455|brandinpodziemski|3PM|OVER|2.5",
+      "player": "Brandin Podziemski",
+      "game": "Minnesota Timberwolves @ Golden State Warriors",
+      "market": "3PM",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "goldenstatewarriors"
+    },
+    {
+      "id": "20261227|1028396|micahpeavy|PTS|UNDER|7.5",
+      "player": "Micah Peavy",
+      "game": "Oklahoma City Thunder @ Houston Rockets",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "oklahomacitythunder"
+    },
+    {
+      "id": "20261227|1027455|brandinpodziemski|PTS|OVER|15.5",
+      "player": "Brandin Podziemski",
+      "game": "Minnesota Timberwolves @ Golden State Warriors",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "goldenstatewarriors"
+    },
+    {
+      "id": "20261227|1028396|tarieason|PTS|OVER|9.5",
+      "player": "Tari Eason",
+      "game": "Oklahoma City Thunder @ Houston Rockets",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "houstonrockets"
+    },
+    {
+      "id": "20261227|1027455|ayodosunmu|REB|OVER|3.5",
+      "player": "Ayo Dosunmu",
+      "game": "Minnesota Timberwolves @ Golden State Warriors",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "minnesotatimberwolves"
+    },
+    {
+      "id": "20261227|1028396|reedsheppard|PTS|OVER|7.5",
+      "player": "Reed Sheppard",
+      "game": "Oklahoma City Thunder @ Houston Rockets",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "houstonrockets"
+    },
+    {
+      "id": "20261227|1028396|amenthompson|PTS|OVER|14.5",
+      "player": "Amen Thompson",
+      "game": "Oklahoma City Thunder @ Houston Rockets",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "houstonrockets"
+    },
+    {
+      "id": "20261227|1026629|joshhart|REB|UNDER|7.5",
+      "player": "Josh Hart",
+      "game": "Brooklyn Nets @ New York Knicks",
+      "market": "REB",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "newyorkknicks"
+    },
+    {
+      "id": "20261227|1026629|joshhart|PTS|OVER|8.5",
+      "player": "Josh Hart",
+      "game": "Brooklyn Nets @ New York Knicks",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "newyorkknicks"
+    },
+    {
+      "id": "20261227|1027455|jadenmcdaniels|PTS|UNDER|18.5",
+      "player": "Jaden McDaniels",
+      "game": "Minnesota Timberwolves @ Golden State Warriors",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "minnesotatimberwolves"
+    },
+    {
+      "id": "20261227|1028396|kenrichwilliams|PTS|UNDER|12.5",
+      "player": "Kenrich Williams",
+      "game": "Oklahoma City Thunder @ Houston Rockets",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "oklahomacitythunder"
+    },
+    {
+      "id": "20261227|1028396|marcussmart|PTS|OVER|7.5",
+      "player": "Marcus Smart",
+      "game": "Oklahoma City Thunder @ Houston Rockets",
+      "market": "PTS",
+      "status": "verified_from_available_logs",
+      "issues": [],
+      "latest_prior_team": "houstonrockets"
     }
   ]
 }
