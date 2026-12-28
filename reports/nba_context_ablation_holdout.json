@@ -1,131 +1,131 @@
 {
   "status": "RESEARCH_ONLY_NOT_PROMOTED",
   "split": {
-    "validation_from": "20251105",
-    "holdout_from": "20260227"
+    "validation_from": "20251106",
+    "holdout_from": "20260301"
   },
-  "validation_examples": 71440,
-  "holdout_examples": 74080,
+  "validation_examples": 71480,
+  "holdout_examples": 74940,
   "markets": {
     "PTS": {
-      "validation_n": 14288,
-      "test_n": 14816,
+      "validation_n": 14296,
+      "test_n": 14988,
       "selected_on_validation": "defense_0.45",
       "validation_mae": {
-        "challenger": 4.806,
-        "defense_0.15": 4.8019,
-        "defense_0.3": 4.799,
-        "defense_0.45": 4.7972,
-        "role_0.25": 4.8085,
-        "role_0.5": 4.8205
+        "challenger": 4.7938,
+        "defense_0.15": 4.7897,
+        "defense_0.3": 4.7868,
+        "defense_0.45": 4.7849,
+        "role_0.25": 4.7968,
+        "role_0.5": 4.8091
       },
       "test_mae": {
-        "challenger": 4.9106,
-        "defense_0.15": 4.9054,
-        "defense_0.3": 4.9015,
-        "defense_0.45": 4.8987,
-        "role_0.25": 4.9144,
-        "role_0.5": 4.9264
+        "challenger": 4.9156,
+        "defense_0.15": 4.9107,
+        "defense_0.3": 4.9071,
+        "defense_0.45": 4.9046,
+        "role_0.25": 4.9195,
+        "role_0.5": 4.9314
       },
-      "selected_test_mae": 4.8987,
-      "challenger_test_mae": 4.9106,
-      "improvement": 0.0119
+      "selected_test_mae": 4.9046,
+      "challenger_test_mae": 4.9156,
+      "improvement": 0.011
     },
     "REB": {
-      "validation_n": 14288,
-      "test_n": 14816,
+      "validation_n": 14296,
+      "test_n": 14988,
       "selected_on_validation": "defense_0.45",
       "validation_mae": {
-        "challenger": 1.9708,
-        "defense_0.15": 1.9685,
-        "defense_0.3": 1.9668,
-        "defense_0.45": 1.9657,
-        "role_0.25": 1.972,
-        "role_0.5": 1.9764
+        "challenger": 1.9675,
+        "defense_0.15": 1.9653,
+        "defense_0.3": 1.9636,
+        "defense_0.45": 1.9626,
+        "role_0.25": 1.9685,
+        "role_0.5": 1.9727
       },
       "test_mae": {
-        "challenger": 1.9604,
-        "defense_0.15": 1.9586,
-        "defense_0.3": 1.9573,
-        "defense_0.45": 1.9567,
-        "role_0.25": 1.9611,
-        "role_0.5": 1.9654
+        "challenger": 1.9591,
+        "defense_0.15": 1.9572,
+        "defense_0.3": 1.9559,
+        "defense_0.45": 1.9553,
+        "role_0.25": 1.96,
+        "role_0.5": 1.9645
       },
-      "selected_test_mae": 1.9567,
-      "challenger_test_mae": 1.9604,
-      "improvement": 0.0037
+      "selected_test_mae": 1.9553,
+      "challenger_test_mae": 1.9591,
+      "improvement": 0.0038
     },
     "AST": {
-      "validation_n": 14288,
-      "test_n": 14816,
+      "validation_n": 14296,
+      "test_n": 14988,
       "selected_on_validation": "defense_0.45",
       "validation_mae": {
-        "challenger": 1.4111,
-        "defense_0.15": 1.4096,
-        "defense_0.3": 1.4084,
-        "defense_0.45": 1.4076,
-        "role_0.25": 1.4104,
-        "role_0.5": 1.4114
+        "challenger": 1.4105,
+        "defense_0.15": 1.409,
+        "defense_0.3": 1.4078,
+        "defense_0.45": 1.407,
+        "role_0.25": 1.4097,
+        "role_0.5": 1.4106
       },
       "test_mae": {
-        "challenger": 1.4438,
-        "defense_0.15": 1.4422,
-        "defense_0.3": 1.4413,
-        "defense_0.45": 1.4409,
-        "role_0.25": 1.4429,
-        "role_0.5": 1.4439
+        "challenger": 1.4417,
+        "defense_0.15": 1.4402,
+        "defense_0.3": 1.4393,
+        "defense_0.45": 1.439,
+        "role_0.25": 1.4409,
+        "role_0.5": 1.4419
       },
-      "selected_test_mae": 1.4409,
-      "challenger_test_mae": 1.4438,
-      "improvement": 0.0029
+      "selected_test_mae": 1.439,
+      "challenger_test_mae": 1.4417,
+      "improvement": 0.0027
     },
     "3PM": {
-      "validation_n": 14288,
-      "test_n": 14816,
+      "validation_n": 14296,
+      "test_n": 14988,
       "selected_on_validation": "defense_0.45",
       "validation_mae": {
-        "challenger": 0.9514,
-        "defense_0.15": 0.9507,
-        "defense_0.3": 0.9503,
-        "defense_0.45": 0.9501,
-        "role_0.25": 0.9514,
-        "role_0.5": 0.9521
+        "challenger": 0.9504,
+        "defense_0.15": 0.9497,
+        "defense_0.3": 0.9493,
+        "defense_0.45": 0.9491,
+        "role_0.25": 0.9505,
+        "role_0.5": 0.9512
       },
       "test_mae": {
-        "challenger": 0.9489,
-        "defense_0.15": 0.9483,
-        "defense_0.3": 0.948,
-        "defense_0.45": 0.948,
-        "role_0.25": 0.9493,
-        "role_0.5": 0.9503
+        "challenger": 0.9497,
+        "defense_0.15": 0.9492,
+        "defense_0.3": 0.9489,
+        "defense_0.45": 0.9489,
+        "role_0.25": 0.9502,
+        "role_0.5": 0.9513
       },
-      "selected_test_mae": 0.948,
-      "challenger_test_mae": 0.9489,
-      "improvement": 0.0009
+      "selected_test_mae": 0.9489,
+      "challenger_test_mae": 0.9497,
+      "improvement": 0.0008
     },
     "PRA": {
-      "validation_n": 14288,
-      "test_n": 14816,
+      "validation_n": 14296,
+      "test_n": 14988,
       "selected_on_validation": "defense_0.45",
       "validation_mae": {
-        "challenger": 6.2594,
-        "defense_0.15": 6.2507,
-        "defense_0.3": 6.2444,
-        "defense_0.45": 6.24,
-        "role_0.25": 6.2608,
-        "role_0.5": 6.2801
+        "challenger": 6.2484,
+        "defense_0.15": 6.2397,
+        "defense_0.3": 6.2333,
+        "defense_0.45": 6.2288,
+        "role_0.25": 6.2503,
+        "role_0.5": 6.2699
       },
       "test_mae": {
-        "challenger": 6.3854,
-        "defense_0.15": 6.3757,
-        "defense_0.3": 6.3687,
-        "defense_0.45": 6.364,
-        "role_0.25": 6.3905,
-        "role_0.5": 6.4172
+        "challenger": 6.3889,
+        "defense_0.15": 6.3796,
+        "defense_0.3": 6.3729,
+        "defense_0.45": 6.3687,
+        "role_0.25": 6.394,
+        "role_0.5": 6.4206
       },
-      "selected_test_mae": 6.364,
-      "challenger_test_mae": 6.3854,
-      "improvement": 0.0214
+      "selected_test_mae": 6.3687,
+      "challenger_test_mae": 6.3889,
+      "improvement": 0.0202
     }
   },
   "limitations": [
