@@ -1,6 +1,6 @@
 {
   "status": "PROSPECTIVE_CAPTURED_RESEARCH_ONLY",
-  "generated_at": "2027-01-01T19:33:27.355419+00:00",
+  "generated_at": "2027-01-02T00:54:28.917695+00:00",
   "eligible_paired_snapshots": 972,
   "independent_capture_dates": 15,
   "excluded": {
@@ -412,44 +412,44 @@
   },
   "last_7_days": {
     "primary": {
-      "n": 84,
-      "independent_capture_dates": 2,
-      "mae": 4.7737,
-      "bias": -0.3411,
-      "median_absolute_error": 3.425,
-      "within_1_pct": 13.1,
-      "within_2_pct": 35.71,
-      "within_5_pct": 61.9
+      "n": 66,
+      "independent_capture_dates": 1,
+      "mae": 4.9553,
+      "bias": -0.8811,
+      "median_absolute_error": 3.72,
+      "within_1_pct": 13.64,
+      "within_2_pct": 36.36,
+      "within_5_pct": 60.61
     },
     "challenger": {
-      "n": 84,
-      "independent_capture_dates": 2,
-      "mae": 4.8353,
-      "bias": -0.5079,
-      "median_absolute_error": 3.3745,
-      "within_1_pct": 16.67,
-      "within_2_pct": 33.33,
-      "within_5_pct": 59.52
+      "n": 66,
+      "independent_capture_dates": 1,
+      "mae": 5.0217,
+      "bias": -1.0713,
+      "median_absolute_error": 3.8895,
+      "within_1_pct": 18.18,
+      "within_2_pct": 34.85,
+      "within_5_pct": 56.06
     },
     "v4": {
-      "n": 84,
-      "independent_capture_dates": 2,
-      "mae": 4.9066,
-      "bias": -0.342,
-      "median_absolute_error": 3.0157,
-      "within_1_pct": 15.48,
-      "within_2_pct": 36.9,
-      "within_5_pct": 59.52
+      "n": 66,
+      "independent_capture_dates": 1,
+      "mae": 5.1025,
+      "bias": -0.9449,
+      "median_absolute_error": 3.5156,
+      "within_1_pct": 18.18,
+      "within_2_pct": 36.36,
+      "within_5_pct": 56.06
     },
     "consensus": {
-      "n": 84,
-      "independent_capture_dates": 2,
-      "mae": 4.8269,
-      "bias": -0.397,
-      "median_absolute_error": 3.1716,
+      "n": 66,
+      "independent_capture_dates": 1,
+      "mae": 5.0117,
+      "bias": -0.9658,
+      "median_absolute_error": 3.3975,
       "within_1_pct": 16.67,
-      "within_2_pct": 34.52,
-      "within_5_pct": 60.71
+      "within_2_pct": 34.85,
+      "within_5_pct": 57.58
     }
   },
   "last_30_days": {
